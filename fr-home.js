@@ -84,6 +84,7 @@ function localize(){
   "fr/experiencias/angra-ilha-grande/",
   "fr/experiencias/arraial-do-cabo/",
   "fr/experiencias/rio-samba-bus/",
+  "fr/experiencias/buzios/",
   "fr/gastronomia/aipo-aipim-391/",
   "fr/gastronomia/aipo-aipim-605/",
   "fr/gastronomia/aipo-aipim-920/",
