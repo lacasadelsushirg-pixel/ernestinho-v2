@@ -180,6 +180,7 @@ function localize(){
   "fr/gastronomia/fast-food/",
   "fr/gastronomia/lanches-cariocas/",
   "fr/gastronomia/padarias/"
+  "fr/gastronomia/merci/"
 ]);
   for(const link of document.querySelectorAll('a[href]')){
     const raw=link.getAttribute('href');
