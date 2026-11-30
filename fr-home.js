@@ -140,7 +140,17 @@ function localize(){
   "fr/gastronomia/kilograma-centro/",
   "fr/gastronomia/koral/",
   "fr/gastronomia/la-fiorentina-ipanema/",
-  "fr/gastronomia/labuta-bar/"
+  "fr/gastronomia/labuta-bar/",
+  "fr/gastronomia/margutta-ipanema/",
+  "fr/gastronomia/mee/",
+  "fr/gastronomia/mocellin-steak/",
+  "fr/gastronomia/mosteiro/",
+  "fr/gastronomia/naga/",
+  "fr/gastronomia/nido-ristorante/",
+  "fr/gastronomia/nino-cucina-ipanema/",
+  "fr/gastronomia/noa-ipanema/",
+  "fr/gastronomia/ocya-leblon/",
+  "fr/gastronomia/praia-skol-copa/"
 ]);
   for(const link of document.querySelectorAll('a[href]')){
     const raw=link.getAttribute('href');
