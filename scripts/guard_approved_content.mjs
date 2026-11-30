@@ -32,7 +32,10 @@ const APPROVED_PAGE_COUNT = 586;
 // other protected HTML baselines remain unchanged. Owner-authorized 19 Nov 2026:\n// only two image src references on /quiero/ were changed (Carnaval and Mosteiro).\n// Preserve 10 img tags and the interactive map; all other approved baselines unchanged.\n// Any future edits require
 // a new explicit owner authorization and a new reviewed exact-blob pin.
 const OWNER_AUTHORIZED_ROUTE_BLOBS = Object.freeze({
-  "quiero/index.html": "77aee41730354b4a6031585d39966a4d1d2d4803"
+  "quiero/index.html": "77aee41730354b4a6031585d39966a4d1d2d4803",
+  // Owner-authorized 30 Nov 2026: replace two unavailable guide image URLs with existing Hostinger originals.
+  "guia/internet/index.html": "adc9aa2e1f2193db13e6083645486d53d7332ea8",
+  "guia/emergencias/index.html": "e2502aed2e1dff55659d502812644b625e263281"
 });
 
 function gitBlobHash(bytes) {

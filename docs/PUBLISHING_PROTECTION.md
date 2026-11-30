@@ -27,3 +27,12 @@ Para impedir que Work u otro agente eluda la barrera hay que configurar en GitHu
 
 ## Verificaciones de regresión adicionales
 Los hashes detectan sustitución/ausencia de contenido fuente, pero no garantizan que una foto remota responda HTTP 200, que el texto se vea bien en el navegador, ni que un componente compartido fuera de la lista no afecte la web. Acompañar con capturas visuales 1440/390 px, prueba de carga de fotos y enlaces, y revisión de las rutas regionales antes de su aprobación final.
+
+## Autorización de fotografías de Guía — 30 noviembre 2026
+
+El propietario solicitó revisar pérdidas de fotos e información de la Guía. La comprobación encontró dos respuestas HTTP 401 en `guia/internet/index.html` y `guia/emergencias/index.html`. Se autoriza únicamente cambiar cada `img[src]` por la fotografía correspondiente que ya existe y responde HTTP 200 en Hostinger:
+
+- `guia/internet/index.html` → `FOTOS/HOME/GUIA DE RIO/INTERNET Y E SIM/celular para abajo de titulo.jpg`.
+- `guia/emergencias/index.html` → `FOTOS/HOME/GUIA DE RIO/SEGURIDAD Y EMERGENCIAS/salud y emergrencias.jpeg`.
+
+Las referencias exactas quedan fijadas en `OWNER_AUTHORIZED_ROUTE_BLOBS`; no se actualizan los hashes históricos ni el snapshot de publicación. Esta autorización no sustituye la revisión humana obligatoria de la rama/PR ni la validación visual antes de publicar.
