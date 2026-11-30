@@ -100,7 +100,17 @@ function localize(){
   "fr/gastronomia/cabanna/",
   "fr/gastronomia/cachambeer/",
   "fr/gastronomia/cafe-do-alto/",
-  "fr/gastronomia/canton/"
+  "fr/gastronomia/canton/",
+  "fr/gastronomia/carretao-ipanema/",
+  "fr/gastronomia/casa-201/",
+  "fr/gastronomia/casa-cave/",
+  "fr/gastronomia/casa-do-sardo/",
+  "fr/gastronomia/casa-feijoada/",
+  "fr/gastronomia/casa-mohamed/",
+  "fr/gastronomia/casa-porto/",
+  "fr/gastronomia/cavalo-marinho/",
+  "fr/gastronomia/cervantes-copacabana/",
+  "fr/gastronomia/churrascaria-palace/"
 ]);
   for(const link of document.querySelectorAll('a[href]')){
     const raw=link.getAttribute('href');
