@@ -22,6 +22,17 @@
 .gastro-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.gastro-card{min-width:0;min-height:88px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;padding:18px;border:1px solid #d8c69e;border-radius:15px;background:#fff;color:#092522;text-decoration:none}.gastro-card:hover,.gastro-card:focus-visible{border-color:#94763b;box-shadow:0 4px 16px #09252216}.gastro-card strong{font:400 19px/1.3 Georgia,serif;overflow-wrap:anywhere}.gastro-card span{font-size:14px;color:#52635c}
 .gastro-faq{max-width:900px;margin:0 auto 42px;padding:0 20px}.gastro-faq details{padding:14px 0;border-bottom:1px solid #d8c69e}.gastro-faq summary{cursor:pointer;font-weight:700;color:#092522}.gastro-faq p{line-height:1.7;color:#53635d}
 @media(max-width:960px){.gastro-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.gastro-grid{grid-template-columns:1fr}.gastro-wrap{padding-left:16px;padding-right:16px}.gastro-card{min-height:72px}.gastro-list h2{font-size:26px}}
+/* Correction responsive mobile: navigation accessible et bandeau sans débordement. */
+
+@media(max-width:620px){
+.mini-strip{display:none}
+.topbar{height:auto;min-height:66px;padding:8px 16px;display:grid;grid-template-columns:44px minmax(0,1fr);grid-template-areas:"brand locales" "nav nav";gap:10px 12px}
+.topbar>.brand{grid-area:brand}
+.topbar>.ec-fr-locales{grid-area:locales;justify-self:end;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.topbar>nav{grid-area:nav;display:flex;flex-wrap:wrap;gap:8px 14px;min-width:0;padding-bottom:2px}
+.topbar>nav a{font-size:10px;letter-spacing:.05em}
+.hero h1{font-size:clamp(2.25rem,10vw,2.8rem);line-height:1.02}
+}
 </style></head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a><div class="mini-strip"><span class="badge"><strong>RIO</strong> guide local</span><span>RIO DE JANEIRO</span><span>Prévoyez moins. Profitez davantage.</span></div>
