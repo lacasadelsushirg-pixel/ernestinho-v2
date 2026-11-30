@@ -82,6 +82,7 @@ function localize(){
   "fr/vida-nocturna/",
   "fr/consejos/",
   "fr/consejos/errores-rio/",
+  "fr/consejos/electricidad-adaptadores/",
   "fr/experiencias/full-day-rio/",
   "fr/experiencias/cristo-city-tour/",
   "fr/experiencias/angra-ilha-grande/",
