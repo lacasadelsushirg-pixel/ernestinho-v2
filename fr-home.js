@@ -170,7 +170,13 @@ function localize(){
   "fr/gastronomia/quartinho/",
   "fr/gastronomia/rotisseria-sirio-libanesa/",
   "fr/gastronomia/ryu/",
-  "fr/gastronomia/shiso/"
+  "fr/gastronomia/shiso/",
+  "fr/gastronomia/spicy-fish/",
+  "fr/gastronomia/sud-passaro-verde/",
+  "fr/gastronomia/tacaca-do-norte/",
+  "fr/gastronomia/temperarte-bolivar/",
+  "fr/gastronomia/temperarte-posto6/",
+  "fr/gastronomia/venga-ipanema/"
 ]);
   for(const link of document.querySelectorAll('a[href]')){
     const raw=link.getAttribute('href');
