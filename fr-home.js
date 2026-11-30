@@ -90,7 +90,17 @@ function localize(){
   "fr/gastronomia/armazem-sao-thiago/",
   "fr/gastronomia/assador/",
   "fr/gastronomia/babbo-osteria/",
-  "fr/gastronomia/bafo-da-prainha/"
+  "fr/gastronomia/bafo-da-prainha/",
+  "fr/gastronomia/bb-lanches/",
+  "fr/gastronomia/belmonte-copa/",
+  "fr/gastronomia/belmonte-ipanema/",
+  "fr/gastronomia/boa-praca-ipanema/",
+  "fr/gastronomia/bracarense/",
+  "fr/gastronomia/brota/",
+  "fr/gastronomia/cabanna/",
+  "fr/gastronomia/cachambeer/",
+  "fr/gastronomia/cafe-do-alto/",
+  "fr/gastronomia/canton/"
 ]);
   for(const link of document.querySelectorAll('a[href]')){
     const raw=link.getAttribute('href');
