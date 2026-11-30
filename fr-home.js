@@ -81,6 +81,7 @@ function localize(){
   "fr/experiencias/",
   "fr/vida-nocturna/",
   "fr/consejos/",
+  "fr/consejos/errores-rio/",
   "fr/experiencias/full-day-rio/",
   "fr/experiencias/cristo-city-tour/",
   "fr/experiencias/angra-ilha-grande/",
