@@ -120,7 +120,17 @@ function localize(){
   "fr/gastronomia/corrientes-348/",
   "fr/gastronomia/ct-boucherie/",
   "fr/gastronomia/deck-buffet/",
-  "fr/gastronomia/delirio-tropical-rio-sul/"
+  "fr/gastronomia/delirio-tropical-rio-sul/",
+  "fr/gastronomia/don-camillo/",
+  "fr/gastronomia/dumare/",
+  "fr/gastronomia/elena/",
+  "fr/gastronomia/esquimo/",
+  "fr/gastronomia/faenza-copacabana/",
+  "fr/gastronomia/feira-sao-cristovao/",
+  "fr/gastronomia/fiorino/",
+  "fr/gastronomia/flor-do-ceu/",
+  "fr/gastronomia/fogo-de-chao-botafogo/",
+  "fr/gastronomia/garota-de-ipanema/"
 ]);
   for(const link of document.querySelectorAll('a[href]')){
     const raw=link.getAttribute('href');
