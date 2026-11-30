@@ -130,7 +130,17 @@ function localize(){
   "fr/gastronomia/fiorino/",
   "fr/gastronomia/flor-do-ceu/",
   "fr/gastronomia/fogo-de-chao-botafogo/",
-  "fr/gastronomia/garota-de-ipanema/"
+  "fr/gastronomia/garota-de-ipanema/",
+  "fr/gastronomia/ginga/",
+  "fr/gastronomia/giuseppe-mar/",
+  "fr/gastronomia/haru/",
+  "fr/gastronomia/jobi/",
+  "fr/gastronomia/jojo/",
+  "fr/gastronomia/k08/",
+  "fr/gastronomia/kilograma-centro/",
+  "fr/gastronomia/koral/",
+  "fr/gastronomia/la-fiorentina-ipanema/",
+  "fr/gastronomia/labuta-bar/"
 ]);
   for(const link of document.querySelectorAll('a[href]')){
     const raw=link.getAttribute('href');
