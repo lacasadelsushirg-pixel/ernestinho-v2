@@ -160,7 +160,17 @@ function localize(){
   "fr/gastronomia/bar-luiz/",
   "fr/gastronomia/bar-madrid/",
   "fr/gastronomia/bar-urca/",
-  "fr/gastronomia/basha/"
+  "fr/gastronomia/basha/",
+  "fr/gastronomia/ocya-ilha/",
+  "fr/gastronomia/otto/",
+  "fr/gastronomia/pavao-azul/",
+  "fr/gastronomia/pilograma-prime-grill/",
+  "fr/gastronomia/polvo-marisqueria/",
+  "fr/gastronomia/proa/",
+  "fr/gastronomia/quartinho/",
+  "fr/gastronomia/rotisseria-sirio-libanesa/",
+  "fr/gastronomia/ryu/",
+  "fr/gastronomia/shiso/"
 ]);
   for(const link of document.querySelectorAll('a[href]')){
     const raw=link.getAttribute('href');
