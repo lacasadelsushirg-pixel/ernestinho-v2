@@ -111,6 +111,17 @@ function localize(){
   "fr/gastronomia/cavalo-marinho/",
   "fr/gastronomia/cervantes-copacabana/",
   "fr/gastronomia/churrascaria-palace/"
+  "fr/gastronomia/churrascaria-palace/",
+  "fr/gastronomia/churrasqueira-rio/",
+  "fr/gastronomia/classico-beach-club-barra/",
+  "fr/gastronomia/classico-beach-club-urca/",
+  "fr/gastronomia/classico-leme/",
+  "fr/gastronomia/colombo-do-forte/",
+  "fr/gastronomia/confeitaria-colombo/",
+  "fr/gastronomia/corrientes-348/",
+  "fr/gastronomia/ct-boucherie/",
+  "fr/gastronomia/deck-buffet/",
+  "fr/gastronomia/delirio-tropical-rio-sul/"
 ]);
   for(const link of document.querySelectorAll('a[href]')){
     const raw=link.getAttribute('href');
