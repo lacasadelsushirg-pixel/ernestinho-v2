@@ -179,7 +179,7 @@ function localize(){
   "fr/gastronomia/venga-ipanema/",
   "fr/gastronomia/fast-food/",
   "fr/gastronomia/lanches-cariocas/",
-  "fr/gastronomia/padarias/"
+  "fr/gastronomia/padarias/",
   "fr/gastronomia/merci/"
 ]);
   for(const link of document.querySelectorAll('a[href]')){
