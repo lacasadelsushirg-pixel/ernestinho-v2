@@ -79,6 +79,8 @@ function localize(){
   "fr/hospedaje/nata/",
   "fr/hospedaje/casa-candida/",
   "fr/experiencias/",
+  "fr/vida-nocturna/",
+  "fr/consejos/",
   "fr/experiencias/full-day-rio/",
   "fr/experiencias/cristo-city-tour/",
   "fr/experiencias/angra-ilha-grande/",
