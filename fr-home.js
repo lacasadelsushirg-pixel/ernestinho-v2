@@ -176,7 +176,10 @@ function localize(){
   "fr/gastronomia/tacaca-do-norte/",
   "fr/gastronomia/temperarte-bolivar/",
   "fr/gastronomia/temperarte-posto6/",
-  "fr/gastronomia/venga-ipanema/"
+  "fr/gastronomia/venga-ipanema/",
+  "fr/gastronomia/fast-food/",
+  "fr/gastronomia/lanches-cariocas/",
+  "fr/gastronomia/padarias/"
 ]);
   for(const link of document.querySelectorAll('a[href]')){
     const raw=link.getAttribute('href');
