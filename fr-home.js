@@ -150,7 +150,17 @@ function localize(){
   "fr/gastronomia/nino-cucina-ipanema/",
   "fr/gastronomia/noa-ipanema/",
   "fr/gastronomia/ocya-leblon/",
-  "fr/gastronomia/praia-skol-copa/"
+  "fr/gastronomia/praia-skol-copa/",
+  "fr/gastronomia/bar-da-frente/",
+  "fr/gastronomia/bar-da-gema/",
+  "fr/gastronomia/bar-da-portuguesa/",
+  "fr/gastronomia/bar-do-mineiro/",
+  "fr/gastronomia/bar-do-momo/",
+  "fr/gastronomia/bar-do-omar/",
+  "fr/gastronomia/bar-luiz/",
+  "fr/gastronomia/bar-madrid/",
+  "fr/gastronomia/bar-urca/",
+  "fr/gastronomia/basha/"
 ]);
   for(const link of document.querySelectorAll('a[href]')){
     const raw=link.getAttribute('href');
