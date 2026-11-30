@@ -80,7 +80,17 @@ function localize(){
   "fr/experiencias/cristo-city-tour/",
   "fr/experiencias/angra-ilha-grande/",
   "fr/experiencias/arraial-do-cabo/",
-  "fr/experiencias/rio-samba-bus/"
+  "fr/experiencias/rio-samba-bus/",
+  "fr/gastronomia/aipo-aipim-391/",
+  "fr/gastronomia/aipo-aipim-605/",
+  "fr/gastronomia/aipo-aipim-920/",
+  "fr/gastronomia/amendoeira/",
+  "fr/gastronomia/amir/",
+  "fr/gastronomia/angu-do-gomes/",
+  "fr/gastronomia/armazem-sao-thiago/",
+  "fr/gastronomia/assador/",
+  "fr/gastronomia/babbo-osteria/",
+  "fr/gastronomia/bafo-da-prainha/"
 ]);
   for(const link of document.querySelectorAll('a[href]')){
     const raw=link.getAttribute('href');
