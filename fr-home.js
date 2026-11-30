@@ -110,7 +110,6 @@ function localize(){
   "fr/gastronomia/casa-porto/",
   "fr/gastronomia/cavalo-marinho/",
   "fr/gastronomia/cervantes-copacabana/",
-  "fr/gastronomia/churrascaria-palace/"
   "fr/gastronomia/churrascaria-palace/",
   "fr/gastronomia/churrasqueira-rio/",
   "fr/gastronomia/classico-beach-club-barra/",
