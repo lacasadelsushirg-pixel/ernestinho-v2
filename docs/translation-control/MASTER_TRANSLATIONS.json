@@ -156,7 +156,7 @@
     ],
     "next": "Do not promote PR128 from nested staging. Continue with a distinct source-recovered route; find/prepare faithful canonical-path QA without changing production/DNS."
   },
-  "languages_content_qa": "Not assessed globally. PR128 Kurt Leblon remains draft/noindex; nested staging path causes shared script to detect ES, so canonical /fr runtime QA remains pending. This run reviewed stored PR35 Adega dictionary (25 entries, 25 literal key matches in current source but not full coverage) and added 15 manual French text pairs to translation memory from current Hostinger copy. No HTML generated or deployed. Live FR sitemap remains 175/1196; no new public/indexable routes; GSC not checked. Adega da Velha: 27 manually drafted FR pairs plus the 25-entry PR35 dictionary cover all 33 extracted visible article/header text blocks by exact string, but the page HTML, metadata, image alts, navigation and assistant runtime are not yet fully translated/QA'd. No page published.",
+  "languages_content_qa": "Not assessed globally. PR128 Kurt Leblon remains draft/noindex; nested staging path causes shared script to detect ES, so canonical /fr runtime QA remains pending. This run reviewed stored PR35 Adega dictionary (25 entries, 25 literal key matches in current source but not full coverage) and added 15 manual French text pairs to translation memory from current Hostinger copy. No HTML generated or deployed. Live FR sitemap remains 175/1196; no new public/indexable routes; GSC not checked. Adega da Velha: 27 manually drafted FR pairs plus the 25-entry PR35 dictionary cover all 33 extracted visible article/header text blocks by exact string, but the page HTML, metadata, image alts, navigation and assistant runtime are not yet fully translated/QA'd. No page published. Adega da Velha: new draft PR129 from current source, with 27 manual pairs and 25 recovered PR35 dictionary strings covering 33 extracted article text blocks. Static structure preserves 16 image references, form, map iframe and scripts; noindex/follow and self-canonical/five hreflang. No visual/dynamic/canonical-path QA, no deployment, no indexable URL added.",
   "routes": [
     {
       "canonical_route": "/",
@@ -12161,7 +12161,7 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "draft translation memory now covers 33/33 extracted headings/paragraphs/figcaptions (27 manual pairs plus 25 recovered PR35 entries); title/description/nav/assistant controls/image alts and full runtime still need reconcile/QA"
+        "fr": "draft PR129 noindex; static extracted 33/33 article text blocks covered via memory/dictionary; metadata/nav/assistant and runtime QA pending"
       }
     },
     {
@@ -18614,26 +18614,64 @@
   },
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01",
-    "control_head_before": "3648bd084f843f554daebf48113b1c8a26c8d528",
+    "checked_at_utc": "2026-12-01T11:26:45Z",
+    "control_head_before": "a0047b6c4d641e874e58ca1fc1bd966a65fd0381",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "recovered_existing": "PR35 Adega dictionary 25 entries; 25/25 literal strings matched current Hostinger HTML but not full translation coverage",
-    "draft_translation": "23 current-source strings manually translated and saved in TRANSLATION_MEMORY; no HTML/page produced",
+    "route": "/gastronomia/adega-da-velha/",
+    "branch": "preview/fr-adega-da-velha-current-20261201",
+    "commit": "92af0624317391c3179af1f6fc1a0514c54f1d2a",
+    "pr": 129,
+    "pr_state": "open_draft",
+    "source": {
+      "hostinger_chars": 40516,
+      "hostinger_bytes": 40981,
+      "pr35_git_chars": 22366,
+      "pr35_dict_entries": 25,
+      "dict_literal_matches": "25/25"
+    },
+    "translation": {
+      "manual_pairs": 27,
+      "visible_heading_paragraph_figcaption_blocks": "33/33 covered together with PR35 dictionary",
+      "status": "draft_not_editorially_approved"
+    },
+    "static_qa": {
+      "images_preserved": "16/16 src refs",
+      "forms": 1,
+      "iframes": 1,
+      "scripts": 6,
+      "lang": "fr",
+      "robots": "noindex,follow",
+      "canonical": "self",
+      "hreflang": [
+        "fr",
+        "es",
+        "pt-BR",
+        "en",
+        "x-default"
+      ]
+    },
+    "live_sitemaps": {
+      "root": 3588,
+      "unique": 3588,
+      "canonical_groups": 1196,
+      "fr": 175,
+      "fr_unique": 175,
+      "adega_fr_present": false,
+      "kurt_fr_present": false
+    },
+    "preview": {
+      "created": false,
+      "canonical_runtime_qa": false
+    },
     "published": 0,
     "indexable": 0,
-    "production_unchanged": true,
+    "production_changed": false,
     "gsc": "not checked",
-    "next": "Reconcile metadata/nav/image alts and dynamic assistant from current source, create a noindex candidate and obtain canonical /fr runtime QA before promotion.",
-    "route_denominator": 1196,
-    "fr_sitemap": 175,
-    "fr_sitemap_percent": 14.63,
-    "adega_translation_pairs_saved": 23,
-    "adega_page_generated": false,
-    "pr128": "open draft/noindex",
-    "adega_manual_pairs": 27,
-    "adega_visible_text_blocks_covered": "33/33 combined with stored PR35 dictionary",
-    "adega_html_generated": false,
-    "production_urls_added": 0,
-    "indexable_added": 0
+    "blocker": "No valid canonical /fr runtime preview. Existing nested staging path triggers language fallback to ES; metadata/nav/assistant/assets and real image/form behavior not browser-tested.",
+    "next": "QA PR129/PR128 on a faithful /fr runtime; complete metadata/nav/assistant translations and browser checks before merging.",
+    "prepared_fr_pages": 1,
+    "published_fr_pages": 0,
+    "indexable_fr_pages_added": 0,
+    "production_unchanged": true
   }
 }
