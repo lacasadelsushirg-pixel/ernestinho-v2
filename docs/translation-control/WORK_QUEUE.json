@@ -67,7 +67,7 @@
         36,
         40
       ],
-      "status": "PR35 candidates checked against current Hostinger (7 routes). All 7 source files differ from the old Git source; old dictionary literal-key matches range 21/27–42/42, not proof of complete translated DOM. All 7 current sources have Carioc-IA/widget markers, one form and WhatsApp. Plage Café page has new temporary-closure facts missing from its dictionary.",
+      "status": "PR128 Kurt Leblon is an open one-file draft, deployed only to nested staging. Static candidate checks pass, but the staging prefix makes shared site.js detect ES and render Spanish shared UI; not valid /fr runtime QA. Adega da Velha source was reconciled independently; current source differs from PR35 snapshot and 25/25 dictionary key matches do not prove full coverage. No page published.",
       "translation_candidate_routes_not_in_fr_sitemap": [
         "/gastronomia/coisas-de-bamba/",
         "/gastronomia/iraja-redux/",
@@ -77,7 +77,7 @@
         "/gastronomia/talho-capixaba-ipanema/",
         "/gastronomia/adega-da-velha/"
       ],
-      "action": "Do not reuse the old preview builder as-is: it removes the assistant widget. Rebuild from exact current source, translate new text, preserve widget/form/WhatsApp, then QA the actual /fr route before index/sitemap.",
+      "action": "Keep PR128 draft/noindex until actual /fr path runtime and all lazy gallery photos are checked. Continue with an independent source-recovered route; never promote from nested staging.",
       "source_reconciliation": {
         "checked": "2026-12-01",
         "pr": 35,
@@ -343,39 +343,89 @@
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T09:38:33Z",
-    "control_branch_head_before": "d60e74f474d46ee8481f750a0c40bf979cd9131f",
-    "production_branch_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "pr94_head": "21d939d608723a8caa86fd817e900f374c750842",
-    "production_unchanged": true,
-    "hostinger_deployment": {
-      "fr_branch": "release/fr-public-initial-20261115",
-      "fr_directory": "fr",
-      "verified": true
+    "checked_at_utc": "2026-12-01T10:40:46Z",
+    "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+    "control_head_before": "d4fc762fa8fca8b5387fd9a1d4486d02d2f8ff94",
+    "pr128": {
+      "state": "open_draft",
+      "url": "https://github.com/lacasadelsushirg-pixel/ernestinho-v2/pull/128",
+      "branch": "preview/fr-kurt-leblon-live-source-20261201",
+      "commit": "eb55388574e64ac78ef8fde6e319744526752cfc",
+      "base": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "mergeable": true,
+      "route": "/gastronomia/kurt-leblon/"
+    },
+    "staging": {
+      "directory": "fr-qa-kurt-leblon-20261201",
+      "url": "https://www.ernestinhocarioca.com.br/fr-qa-kurt-leblon-20261201/fr/gastronomia/kurt-leblon/",
+      "page_loaded": true,
+      "http_numeric_status": "not captured",
+      "path_prefix_causes_site_js_language_detection": "es",
+      "canonical_path_runtime_qa": false,
+      "viewport_css_px": 340,
+      "document_width_css_px": 337,
+      "horizontal_overflow": false,
+      "photo_refs": 16,
+      "initial_photo_naturalwidth_loaded": "2/16; lazy images not scrolled/verified",
+      "form_count": 1,
+      "shared_ui": "Spanish nav/footer/assistant because staging prefix precedes /fr"
+    },
+    "static_candidate": {
+      "source_hostinger_chars": 33853,
+      "dictionary_blob": "5f1ad5c23f7c8d438c3556d517893d329119eeb0",
+      "dictionary_entries": 41,
+      "literal_key_matches": 41,
+      "candidate_blob": "042063a065eb653c53bb4b7bf80cb62fefcc75f4",
+      "image_refs_preserved": 16,
+      "form_preserved": true,
+      "robots": "noindex,follow",
+      "canonical_self": true,
+      "hreflang_count": 5,
+      "content_language": "fr"
+    },
+    "adega_triage": {
+      "route": "/gastronomia/adega-da-velha/",
+      "hostinger_source_chars": 40516,
+      "hostinger_size_bytes": 40981,
+      "pr35_source_chars": 22366,
+      "pr35_source_blob": "fa3cff2ed68f067b77680c2977366365ab7dd2aa",
+      "exact_source_match": false,
+      "dictionary_blob": "e43c351067c848d9bf7e9f75fd7cc0f5a8714adf",
+      "dictionary_entries": 25,
+      "literal_key_matches": 25,
+      "full_content_coverage": false,
+      "image_refs": 16,
+      "form_count": 1,
+      "carioc_ia_markers": 6,
+      "whatsapp": true,
+      "status": "recovered_source_drift_triaged_no_page_generated"
     },
     "live_sitemaps": {
-      "root_total": 3588,
-      "canonical_groups": 1196,
+      "root": 3588,
+      "unique_canonical_routes": 1196,
       "es": 1196,
       "pt_BR": 1196,
       "en": 1196,
       "fr": 175,
+      "fr_unique": 175,
       "fr_coverage_percent": 14.63,
-      "meaning": "sitemap presence only; not translation quality or Google indexation"
+      "kurt_present": false,
+      "adega_present": false
     },
-    "pages": {
-      "new_public": 0,
-      "new_indexable": 0,
-      "existing_route_reconciled": "/vida-nocturna/nosso/",
-      "status": "already published before this execution"
-    },
-    "blockers": [
-      "PR35's seven FR-missing gastronomia candidates have current Hostinger source drift versus the old PR snapshot",
-      "Gastronomy pages require preserving Carioc-IA, one form and WhatsApp; old preview builder loses widget",
-      "PR120 Studio remains fact-blocked/noindex"
-    ],
+    "production_urls_added": 0,
+    "indexable_urls_added": 0,
+    "production_changed": false,
     "gsc": "not checked",
-    "http_numeric_status": "not captured",
-    "next": "Gastronomy: choose one of the seven unique missing FR routes and rebuild from exact current Hostinger source; do not reuse stale preview output. Maintain noindex until live QA."
+    "blockers": [
+      "No root-path staging host available; Hostinger reports no subdomains. Existing nested staging prefix makes site.js identify language as ES, so it cannot validate canonical /fr runtime.",
+      "Kurt still needs proper /fr runtime and lazy-image checks before publication."
+    ],
+    "next": "Obtain faithful canonical-path QA or continue next unique route recovery. Do not mark PR128 ready based on prefixed staging.",
+    "control_branch_head_before": "d4fc762fa8fca8b5387fd9a1d4486d02d2f8ff94",
+    "production_branch_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+    "production_unchanged": true,
+    "prepared_fr": 1,
+    "published_fr": 0,
+    "indexable_fr": 0
   }
 }
