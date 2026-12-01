@@ -18669,7 +18669,7 @@
     "gsc": "not checked",
     "blocker": "No valid canonical /fr runtime preview. Existing nested staging path triggers language fallback to ES; metadata/nav/assistant/assets and real image/form behavior not browser-tested.",
     "next": "Build Oteque only from current Hostinger source; preserve its nine images, form, map, assistant and WhatsApp; runtime QA must use canonical /fr path.",
-    "prepared_fr_pages": 1,
+    "prepared_fr_pages": 0,
     "published_fr_pages": 0,
     "indexable_fr_pages_added": 0,
     "production_unchanged": true,
@@ -18686,6 +18686,11 @@
       "production_unchanged": true
     },
     "production_urls_added": 0,
-    "indexable_urls_added": 0
+    "indexable_urls_added": 0,
+    "prepared_translation_pairs_this_run": 14,
+    "existing_open_draft_prs": [
+      128,
+      129
+    ]
   }
 }
