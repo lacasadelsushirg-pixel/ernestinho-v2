@@ -158,7 +158,7 @@
       "Remote browser confirmed existing Confeitaria Colombo page still exposes Spanish fallback links/assistant and a blank map iframe; track as an existing-page QA fix, not a new translation/publication.",
       "New FR candidates still lack a faithful canonical /fr runtime preview; nested staging resolves shared UI as ES."
     ],
-    "next": "Continue with /gastronomia/iraja-redux/ from its current Hostinger source and saved dictionary; reconcile exact source/assets and branch/PR/sitemap first. Do not generate or deploy a new page until canonical /fr runtime, visual, image, form, navigation and responsive QA pass.",
+    "next": "Resume /gastronomia/iraja-redux/ using saved memory; reconcile current Hostinger source/hash, assets and matching PR/branch/sitemap. Do not generate or deploy until canonical /fr runtime, images, form/map behavior, navigation and responsive QA pass.",
     "confeitaria_colombo": {
       "branch_blob": "dae912484923d99faf4047fd37c50bbde8de084b",
       "hostinger_exact_match": true,
@@ -18764,5 +18764,5 @@
     "blocker": "A canonical /fr runtime preview for a new page is unavailable; nested staging detects ES. Dynamic assistant, form/map behavior, images at runtime, navigation and responsive remain unverified.",
     "next": "Next distinct source-aligned missing FR candidate after Coisas de Bamba; resume its saved memory and recheck PR/branch, Hostinger source/hash, route/sitemap before adding any text. Do not generate or publish until canonical runtime and route QA pass."
   },
-  "next": "Resume /gastronomia/coisas-de-bamba/ from saved current-source French memory; no open PR/branch, no release file, and route absent from FR sitemap were found this run. Use the existing 38 draft/shared pairs; recheck live source/asset hash and dynamic components, then generate only if canonical-path QA is possible. Otherwise log blocker and move on."
+  "next": "Resume /gastronomia/iraja-redux/ using saved memory; reconcile current Hostinger source/hash, assets and matching PR/branch/sitemap. Do not generate or deploy until canonical /fr runtime, images, form/map behavior, navigation and responsive QA pass."
 }
