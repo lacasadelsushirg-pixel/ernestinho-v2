@@ -373,7 +373,7 @@
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T21:44:49Z",
+    "checked_at_utc": "2026-12-01T21:51:00Z",
     "control_head_before": "c2ec975f48479f0d9b18b79350de1c562013c2a1",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "event": "boa-praca-leblon-source_recovery_manual_draft",
@@ -403,9 +403,13 @@
       "indexable_urls": 0,
       "production_changed": false
     },
-    "next": "Finish remaining shared UI and route mapping for /vida-nocturna/boa-praca-leblon/ using approved common memory where available. Keep drafts unapproved and do not generate/deploy without canonical /fr runtime QA."
+    "next": "Finish remaining shared UI and route mapping for /vida-nocturna/boa-praca-leblon/ using approved common memory where available. Keep drafts unapproved and do not generate/deploy without canonical /fr runtime QA.",
+    "shared_ui_drafts": 13,
+    "new_shared_ui_pairs": 7,
+    "reused_unapproved_pairs": 6,
+    "all_unapproved": true
   },
-  "next": "/vida-nocturna/boa-praca-leblon/: resume shared UI reuse/translation from approved memory and complete route mapping. Do not render or deploy while canonical /fr runtime QA is blocked.",
+  "next": "/vida-nocturna/boa-praca-leblon/: complete remaining visible text/interaction-state inventory, then keep blocked until canonical /fr runtime is testable; do not promote unapproved memory.",
   "root_deploy_blocker": {
     "hostinger_live_chars": 52146,
     "github_ref": "revision/rendimiento-traducciones-81a904c",
