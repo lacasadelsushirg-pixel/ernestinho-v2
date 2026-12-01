@@ -658,8 +658,12 @@
       "event": "scheduled-run-live-nosso-reconciliation",
       "date": "2026-12-01",
       "checked_at_utc": "2026-12-01T09:38:33Z",
-      "control_head_before": "9cded8486ee79ec8168fc8e44403e69b2d5474d3",
-      "control_doc_commits": {},
+      "control_head_before": "d60e74f474d46ee8481f750a0c40bf979cd9131f",
+      "control_doc_commits": {
+        "docs/translation-control/MASTER_TRANSLATIONS.json": "51d0305d7b51f67dfd52a0e28b11032c549710cc",
+        "docs/translation-control/TRANSLATION_MEMORY.json": "7d155d5528eeb9c47e79c2083ab5155a4c999dec",
+        "docs/translation-control/WORK_QUEUE.json": "b11d43efec215fb7372d080a4c3135df67d5e60e"
+      },
       "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
       "pr121": {
         "state": "merged",
@@ -711,7 +715,8 @@
       "production_urls_added": 0,
       "indexable_added": 0,
       "gsc": "not checked",
-      "next": "Proceed with an independent current-source gastronomy candidate; all seven PR35 FR-missing pages remain source-drift candidates."
+      "next": "Proceed with an independent current-source gastronomy candidate; all seven PR35 FR-missing pages remain source-drift candidates.",
+      "recorded_in_previous_log_commit": "e1d902e83d01a462bdf307327ff544f953c02b1d"
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
@@ -742,7 +747,8 @@
     "control_doc_commits": {
       "docs/translation-control/MASTER_TRANSLATIONS.json": "51d0305d7b51f67dfd52a0e28b11032c549710cc",
       "docs/translation-control/TRANSLATION_MEMORY.json": "7d155d5528eeb9c47e79c2083ab5155a4c999dec",
-      "docs/translation-control/WORK_QUEUE.json": "b11d43efec215fb7372d080a4c3135df67d5e60e"
+      "docs/translation-control/WORK_QUEUE.json": "b11d43efec215fb7372d080a4c3135df67d5e60e",
+      "docs/translation-control/DEPLOYMENT_LOG.json": "e1d902e83d01a462bdf307327ff544f953c02b1d"
     },
     "next": "Start a current-source gastronomy page; use PR35 dictionaries only after key/content reconciliation against current Hostinger HTML."
   },
