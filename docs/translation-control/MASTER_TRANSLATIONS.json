@@ -67,7 +67,7 @@
       "directory": "fr"
     },
     "date": "2026-12-01",
-    "notes": "Sitemaps vivos confirmados: raíz 3588 loc/1196 grupos ES-PT-BR-EN; /fr/sitemap.xml 175 rutas y /fr 175 HTML. PR127 contiene solo 3 previews noindex; no producción. Dos páginas hermanas bloqueadas por imágenes 401."
+    "notes": "Control-only runtime checkpoint for PR127. Root sitemap has 3,588 URLs grouped into 1,196 canonical routes for ES/PT-BR/EN; FR sitemap has 175 URLs and /fr has 175 HTML files. Staging checks displayed current French content for maletas-rio, rodizio and souvenirs. No public production files changed; Google Search Console not checked."
   },
   "languages_content_qa": "not assessed globally; only 3 PR127 candidates statically checked and visually inspected partially in staging; 0 production route changes in this run",
   "routes": [
@@ -18215,58 +18215,43 @@
   ],
   "execution_reconciliation": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T04:45:29Z",
-    "control_branch_head_before": "d56f501e54fd2c7afd46b518c51ace55b5df6a15",
+    "checked_at_utc": "2026-12-01T05:24:57Z",
     "production_branch_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "production_changed": false,
     "pr127": {
       "state": "open_draft",
       "head": "a04d5defb3582c1f0064118356d3dc111401ee09",
-      "base": "4126658edd859d5fc67d0b5023841316360bf8b3",
       "routes": [
         "/fr/consejos/maletas-rio/",
         "/fr/consejos/rodizio/",
         "/fr/consejos/souvenirs/"
       ],
       "production_published": 0,
-      "still_blocked_on": [
-        "exact responsive 390x/1440px",
-        "public /fr runtime lang validation"
-      ]
+      "robots": "noindex,follow"
     },
-    "hostinger_fr_tree": {
-      "file_entries_under_fr": 180,
-      "consejos_index_html_routes": [
-        "/fr/consejos/",
-        "/fr/consejos/20-consejos/",
-        "/fr/consejos/electricidad-adaptadores/",
-        "/fr/consejos/errores-rio/",
-        "/fr/consejos/revisar-alojamiento/"
+    "staging_runtime": {
+      "routes_checked": [
+        "/fr/consejos/maletas-rio/",
+        "/fr/consejos/rodizio/",
+        "/fr/consejos/souvenirs/"
       ],
-      "all_five_already_in_translation_memory": true,
-      "duplicate_candidate_skipped": "/consejos/errores-rio/"
+      "visible_french_titles_and_body": true,
+      "canonical_points_to_public_fr": true,
+      "html_lang": "es on staging-prefixed URLs",
+      "images": "some loaded; some lazy/empty source not confirmed",
+      "forms": "one GET form visible",
+      "css_viewport": 340,
+      "required_390_1440": false
     },
-    "candidate_triage": [
-      {
-        "route": "/consejos/trampas-turista/",
-        "source_match": false,
-        "preview_created": false,
-        "blocker": "source drift plus external image responses unverified"
-      },
-      {
-        "route": "/consejos/atardeceres-inolvidables/",
-        "source_match": false,
-        "preview_created": false,
-        "blocker": "source drift plus external image responses unverified"
-      },
-      {
-        "route": "/consejos/perfiles-viajero/",
-        "source_match": false,
-        "preview_created": false,
-        "blocker": "source drift plus external image responses unverified"
-      }
-    ],
-    "new_public_urls": 0,
-    "gsc": "not checked"
+    "sitemap_counts": {
+      "canonical_routes": 1196,
+      "es": 1196,
+      "pt_BR": 1196,
+      "en": 1196,
+      "fr": 175,
+      "fr_coverage_percent": 14.63
+    },
+    "gsc": "not checked",
+    "blocker": "Exact 390/1440 and public /fr runtime validation remain unavailable; do not publish or remove noindex."
   }
 }
