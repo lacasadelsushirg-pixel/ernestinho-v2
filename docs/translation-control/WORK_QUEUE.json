@@ -7,8 +7,32 @@
         94,
         120
       ],
-      "status": "AP805/AP1008 already published and in sitemap. AP805 26/26 gallery photos loaded live; AP1008 15/15 already verified. Only missing /hospedaje/estudio-1-1/ is PR120 draft/noindex and content-fact blocked.",
-      "action": "Keep PR120 noindex; no verified property facts beyond 1/1 and capacity for two guests, so do not invent copy or add sitemap. Continue only with a new lodging route when source/assets/details are verified."
+      "status": "AP805/AP1008 are already in the live FR sitemap; AP805 26/26 and AP1008 15/15 photos verified. Casa Cândida is live index/follow, in sitemap, and 11/11 photos load. PR94's Casa Cândida file is stale (noindex,nofollow, 15 refs); AP1008/Casa Cândida are absent from the release branch although live in Hostinger. PR120 Studio stays draft/noindex and fact-blocked.",
+      "action": "Do not merge PR94 whole or copy its stale Casa Cândida HTML; preserve live files in any narrow future release reconciliation. Keep PR120 noindex. Next visually check Casa Nata/Venti or move to the next genuinely missing route.",
+      "live_reconciliation": {
+        "date": "2026-12-01",
+        "ap1008": {
+          "robots": "index,follow",
+          "sitemap": true,
+          "photos": "15/15",
+          "pr94_live_match": true,
+          "release_branch_file": false
+        },
+        "casa_candida": {
+          "robots": "index,follow",
+          "sitemap": true,
+          "photos": "11/11",
+          "pr94_robots": "noindex,nofollow",
+          "pr94_photo_refs": 15,
+          "release_branch_file": false,
+          "live_equals_pr94": false
+        },
+        "casa_nata_venti": {
+          "robots": "index,follow",
+          "sitemap": true,
+          "visual_qa": "pending"
+        }
+      }
     },
     {
       "section": "gastronomia",
@@ -96,7 +120,7 @@
         126
       ],
       "status": "PR127: 3 previews draft/noindex con QA visual exacta pendiente; 2 rutas PR26 asset 401; 2 rutas adicionales recuperadas en triage, con source drift y revisión factual pendiente",
-      "action": "Mantener PR127 draft/noindex hasta QA exacta 390/1440 y runtime lang=fr en ruta pública. Las rutas sol-calor/lluvia siguen bloqueadas por imágenes Cloudinary 401. Próximas dos rutas seguro-viaje y estado-del-mar-playas ya tienen diccionarios recuperados, pero sus fuentes Hostinger difieren de PR26 (SHA registrados), coincidencia literal 24/26 y 46/48, y requieren revisión factual de seguro/INEA; no renderizar ni reemplazar texto hasta reconciliar. Seguir después con rutas Consejos que tengan fuente/datos/assets validados.",
+      "action": "PR127 remains draft/noindex with exact viewport/runtime checks pending. PR26 advice dictionaries are reusable only where current text is fully covered; atardeceres-inolvidables has a short incomplete dictionary and source drift, so do not render it yet. Continue with the next unlisted route whose full current copy, assets and dynamic UI can be preserved.",
       "recovered_candidates": [
         {
           "route": "/consejos/maletas-rio/",
@@ -179,6 +203,18 @@
           "external_image_refs": 0,
           "editorial_review_required": "PR26 manifest requires factual review of INEA/balneability and beach-safety claims.",
           "preview_commit": null
+        },
+        {
+          "route": "/consejos/atardeceres-inolvidables/",
+          "pr": 26,
+          "source_hash": "ef7c1c2b634e338d80fadd745f6d35abc70dec79",
+          "hostinger_html_chars": 28338,
+          "git_source_chars": 4978,
+          "hash_match": false,
+          "dictionary_entries": 25,
+          "missing": "main section headings/body, WhatsApp/widget copy, current runtime text",
+          "fr_sitemap": false,
+          "status": "dictionary_incomplete_source_drift_no_preview"
         }
       ],
       "preview": {
@@ -251,14 +287,15 @@
       "action": "siguiente después"
     }
   ],
-  "target_batch": "Resume the priority queue without duplicating live pages: PR120 Studio remains factual-blocked; AP805 gallery QA is complete 26/26; Babbo Osteria is already index/follow and in FR sitemap. The seven PR35 Gastronomy candidates have current-source drift plus widget/form preservation blockers. Next, select a route truly absent from live /fr/sitemap.xml and use a current-source method that preserves dynamic components; do not publish until route QA passes.",
+  "target_batch": "Aim for 10–30 recovered candidate routes when source match and QA permit. Do not force a quota. Reconcile Hostinger first; if source, dynamic components or assets block a route, record it and move to the next independent candidate.",
   "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push.",
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T07:48:32Z",
-    "control_branch_head_before": "fe50edf5d4553f78bb5abd86353d89aedf012971",
+    "checked_at_utc": "2026-12-01T08:41:16Z",
+    "control_branch_head_before": "09308c0a31de7c67993fea7e116bfcd130b11eaa",
     "production_branch_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+    "pr94_head": "21d939d608723a8caa86fd817e900f374c750842",
     "production_unchanged": true,
     "hostinger_deployment": {
       "fr_branch": "release/fr-public-initial-20261115",
@@ -277,15 +314,18 @@
     "pages": {
       "new_public": 0,
       "new_indexable": 0,
-      "ap805_photos_loaded": "26/26",
-      "babbo_osteria": "already live and in FR sitemap"
+      "ap1008_existing": "index/follow, sitemap, 15/15 photos",
+      "casa_candida_existing": "index/follow, sitemap, 11/11 photos",
+      "casa_nata_venti": "index/follow and sitemap present; visual QA not done"
     },
     "blockers": [
-      "PR120 Studio property facts insufficient; keep draft/noindex",
-      "PR35 Gastronomy current source differs; shared widget/form/WhatsApp require preservation and full DOM translation",
-      "No exact 390/1440 QA completed this run"
+      "Casa Cândida live page differs from PR94 noindex candidate; release branch lacks the route",
+      "AP1008 live page absent from release branch though PR94 page matches Hostinger",
+      "PR120 Studio factual information insufficient; keep noindex",
+      "PR26 atardeceres dictionary omits main headings/body and dynamic widget copy"
     ],
     "gsc": "not checked",
-    "next": "select a genuinely missing FR route with source and dynamic-component coverage"
+    "http_numeric_status": "not captured",
+    "next": "visually verify Casa Nata/Venti or recover the next source-complete FR-missing route"
   }
 }
