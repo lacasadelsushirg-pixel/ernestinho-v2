@@ -2569,12 +2569,11 @@
           "Sources : Boa Praça · établissement de Leblon · site officiel de Boteco Boa Praça."
         ]
       ],
-      "shared_ui_status": "not yet reconciled with approved common FR memory",
+      "shared_ui_status": "13 shared strings drafted/reused; all remain unapproved; behavior not runtime-tested",
       "untranslated_dynamic_ui": [
-        "site navigation and language selector",
-        "shared assistant greeting and suggested prompts",
-        "form labels/submission",
-        "footer/contact CTA"
+        "© 2026 Ernestinho Carioca. Todos los derechos reservados.",
+        "carousel controls and aria labels",
+        "unknown form validation/success states"
       ],
       "image_refs": 9,
       "form_count": 1,
@@ -2585,7 +2584,87 @@
       "published": false,
       "gsc_indexed": null,
       "editorial_approval": "not recorded",
-      "note": "Manual FR drafts only for page title/description, article sections, source link and four image captions. The 46-node inventory includes shared/dynamic UI not covered by these 21 pairs. Current page remains Spanish in Hostinger; no FR file exists and no canonical-path runtime validation has passed. Old PR17 snapshot is only 8,517 chars and its 16 used translations are English rather than exact ES-source strings; none were copied."
+      "note": "Manual FR drafts only for page title/description, article sections, source link and four image captions. The 46-node inventory includes shared/dynamic UI not covered by these 21 pairs. Current page remains Spanish in Hostinger; no FR file exists and no canonical-path runtime validation has passed. Old PR17 snapshot is only 8,517 chars and its 16 used translations are English rather than exact ES-source strings; none were copied. Shared UI strings are now mapped as draft/reused manual pairs, not approved; dynamic interaction states remain unverified.",
+      "shared_ui_pairs": [
+        {
+          "source": "Guía de Río",
+          "fr": "Guide de Rio",
+          "origin": "new manual draft for current Boa Praça source",
+          "approval": "not recorded"
+        },
+        {
+          "source": "Tours y Experiencias",
+          "fr": "Circuits et expériences",
+          "origin": "new manual draft for current Boa Praça source",
+          "approval": "not recorded"
+        },
+        {
+          "source": "Transportes",
+          "fr": "Transports",
+          "origin": "new manual draft for current Boa Praça source",
+          "approval": "not recorded"
+        },
+        {
+          "source": "Hospedaje",
+          "fr": "Hébergement",
+          "origin": "new manual draft for current Boa Praça source",
+          "approval": "not recorded"
+        },
+        {
+          "source": "Compras",
+          "fr": "Boutiques",
+          "origin": "new manual draft for current Boa Praça source",
+          "approval": "not recorded"
+        },
+        {
+          "source": "Consejos",
+          "fr": "Conseils",
+          "origin": "new manual draft for current Boa Praça source",
+          "approval": "not recorded"
+        },
+        {
+          "source": "¿QUIERES CONOCER RÍO CONMIGO?",
+          "fr": "ENVIE DE DÉCOUVRIR RIO AVEC MOI ?",
+          "origin": "new manual draft for current Boa Praça source",
+          "approval": "not recorded"
+        },
+        {
+          "source": "● HABLAR CON ERNESTINHO POR WHATSAPP",
+          "fr": "● PARLER À ERNESTINHO SUR WHATSAPP",
+          "origin": "new manual draft for current Boa Praça source",
+          "approval": "not recorded"
+        },
+        {
+          "source": "Quiero un tour",
+          "fr": "Je veux réserver une visite",
+          "origin": "new manual draft for current Boa Praça source",
+          "approval": "not recorded"
+        },
+        {
+          "source": "Necesito un traslado",
+          "fr": "J’ai besoin d’un transfert",
+          "origin": "new manual draft for current Boa Praça source",
+          "approval": "not recorded"
+        },
+        {
+          "source": "¿Dónde puedo comer?",
+          "fr": "Où puis-je manger ?",
+          "origin": "new manual draft for current Boa Praça source",
+          "approval": "not recorded"
+        },
+        {
+          "source": "¿Cómo me muevo por Río?",
+          "fr": "Comment me déplacer à Rio ?",
+          "origin": "new manual draft for current Boa Praça source",
+          "approval": "not recorded"
+        },
+        {
+          "source": "Enviar",
+          "fr": "Envoyer",
+          "origin": "new manual draft for current Boa Praça source",
+          "approval": "not recorded"
+        }
+      ]
     }
   ],
   "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive. Hostinger and GitHub source hashes must match before promoting; current route exists does not imply content is translation-complete.",
@@ -2859,5 +2938,5 @@
       "status": "source_recovered_and_14_FR_strings_drafted_no_page"
     }
   ],
-  "execution_note": "2026-12-01: Plage Café current source recovered (30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09); old PR35 dictionary 27 entries/21 literal matches. Added 10 current-source manual French draft pairs for missing article content; no page generated or deployed. Current run reconciled existing Confeitaria Colombo live page against Hostinger/release branch; no new translation strings were added and no page was generated. Do not count it as newly published. Next checkpoint: resume /gastronomia/coisas-de-bamba/ using existing source-aligned memory (38 draft/shared pairs; source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59); reconcile open PR/live sitemap first; don't retranslate from scratch. Root-source check: Hostinger ES source Confeitaria Colombo (52,146 chars) differs from revision/rendimiento-traducciones-81a904c blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); no root directory Git mapping in Hostinger repository list. No ES/PT-BR/EN write/deployment authorized from that stale snapshot. Cafe do Alto was found already live/indexable and in FR sitemap; exact source blob verified; no new translations or page generated. Next checkpoint: Coisas de Bamba (saved 38 pairs; no PR/branch or release file; absent from FR sitemap) and runtime QA gating. Reverified Coisas source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59 and saved 38 pair checkpoint; added 9 metadata/alt draft pairs; no page generated or deployed. Remote browser recheck 2026-12-01T19:33:26Z: existing Confeitaria Colombo is visibly French, but fallback section links and assistant remain Spanish and map iframe is about:blank; no numeric HTTP status captured, no changes made. Oteque current Hostinger HTML rechecked at 36,324 chars; PR35 dictionary 59/60 literal matches, with the unmatched © line absent from current source (stale key, not a translation gap); reused 47 saved draft pairs, added none. Existing audit branch audit/continuidad-50-oteque-20261114 contains only the Spanish source blob; no Oteque FR page, PR or FR sitemap entry found. No page generated/published. Talho Capixaba Ipanema source rechecked 2026-12-01T19:41:22Z: Hostinger HTML 34,725 chars and SHA-256 d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38 exactly matches saved source hash; PR35 dictionary 42/42 literal matches; existing memory 42 pairs and 0 saved unmapped nodes reused, no new translations. Hostinger file-content API returned HTTP 422 File does not exist; direct website route HTTP status was not tested; route absent from FR sitemap; no matching open PR/branch; static source has 17 images, 1 form, no iframe, WhatsApp. No HTML generated or deployed due canonical runtime QA blocker. Irajá Redux rechecked 2026-12-01T20:21:10Z: current Hostinger source 39,271 chars, SHA-256 8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1 exactly matches saved source; PR35 dictionary 62 entries, 61 literal matches, 61 saved pairs, zero saved unmapped nodes. Ten images, one form, one map iframe, WhatsApp and 30 Carioc-IA markers in saved/source inventory. FR file-manager lookup reports absent (not a website HTTP check); route absent from sitemap; no open PR/matching branch. No new translation/page; canonical runtime QA remains blocked. Current run 2026-12-01 21:37Z: reread Hostinger source (30,108 chars); FR file-manager API returned HTTP 422 missing, and live FR sitemap (175 URLs) excludes Plage Café. Saved source hash matches the hash verified earlier this run. Added 7 manual French draft pairs for unmatched visible strings (manual draft only; not approved); combined dictionary and saved memory now cover the identified visible strings. 11 images, 1 form, no iframe and WhatsApp in the current source inventory. No HTML generated or deployed because canonical /fr runtime remains untestable; route HTTP and GSC not checked. Current run 2026-12-01: verified Hostinger source for Boa Praça Leblon (28,734 chars, SHA-256 a6f9e852e98cec639849be4c84c810ef2f8ac54c9893be6d8accbef27c57ae21); 9 images, one form, no iframe, WhatsApp and Carioc-IA marker. FR file-manager lookup returns 422 missing; FR sitemap remains 175 URLs and excludes this route. PR17 old source file is 8,517 chars, differs from Hostinger; its 16 current keys carry English strings and none exactly match source. Added 21 manual FR draft pairs for page metadata/article/source/captions. Shared UI/dynamic strings remain uncovered; no page generated/deployed. Run totals 2026-12-01 21:44Z: 3 current Hostinger source routes reconciled (Plage Café, Coisas de Bamba, Boa Praça Leblon); added 28 manual FR draft pairs (7 Plage Café, 21 Boa Praça). All new pairs remain unapproved. No HTML or preview generated; no production changes. Canonical /fr runtime QA is still unavailable in nested staging."
+  "execution_note": "2026-12-01: Plage Café current source recovered (30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09); old PR35 dictionary 27 entries/21 literal matches. Added 10 current-source manual French draft pairs for missing article content; no page generated or deployed. Current run reconciled existing Confeitaria Colombo live page against Hostinger/release branch; no new translation strings were added and no page was generated. Do not count it as newly published. Next checkpoint: resume /gastronomia/coisas-de-bamba/ using existing source-aligned memory (38 draft/shared pairs; source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59); reconcile open PR/live sitemap first; don't retranslate from scratch. Root-source check: Hostinger ES source Confeitaria Colombo (52,146 chars) differs from revision/rendimiento-traducciones-81a904c blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); no root directory Git mapping in Hostinger repository list. No ES/PT-BR/EN write/deployment authorized from that stale snapshot. Cafe do Alto was found already live/indexable and in FR sitemap; exact source blob verified; no new translations or page generated. Next checkpoint: Coisas de Bamba (saved 38 pairs; no PR/branch or release file; absent from FR sitemap) and runtime QA gating. Reverified Coisas source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59 and saved 38 pair checkpoint; added 9 metadata/alt draft pairs; no page generated or deployed. Remote browser recheck 2026-12-01T19:33:26Z: existing Confeitaria Colombo is visibly French, but fallback section links and assistant remain Spanish and map iframe is about:blank; no numeric HTTP status captured, no changes made. Oteque current Hostinger HTML rechecked at 36,324 chars; PR35 dictionary 59/60 literal matches, with the unmatched © line absent from current source (stale key, not a translation gap); reused 47 saved draft pairs, added none. Existing audit branch audit/continuidad-50-oteque-20261114 contains only the Spanish source blob; no Oteque FR page, PR or FR sitemap entry found. No page generated/published. Talho Capixaba Ipanema source rechecked 2026-12-01T19:41:22Z: Hostinger HTML 34,725 chars and SHA-256 d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38 exactly matches saved source hash; PR35 dictionary 42/42 literal matches; existing memory 42 pairs and 0 saved unmapped nodes reused, no new translations. Hostinger file-content API returned HTTP 422 File does not exist; direct website route HTTP status was not tested; route absent from FR sitemap; no matching open PR/branch; static source has 17 images, 1 form, no iframe, WhatsApp. No HTML generated or deployed due canonical runtime QA blocker. Irajá Redux rechecked 2026-12-01T20:21:10Z: current Hostinger source 39,271 chars, SHA-256 8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1 exactly matches saved source; PR35 dictionary 62 entries, 61 literal matches, 61 saved pairs, zero saved unmapped nodes. Ten images, one form, one map iframe, WhatsApp and 30 Carioc-IA markers in saved/source inventory. FR file-manager lookup reports absent (not a website HTTP check); route absent from sitemap; no open PR/matching branch. No new translation/page; canonical runtime QA remains blocked. Current run 2026-12-01 21:37Z: reread Hostinger source (30,108 chars); FR file-manager API returned HTTP 422 missing, and live FR sitemap (175 URLs) excludes Plage Café. Saved source hash matches the hash verified earlier this run. Added 7 manual French draft pairs for unmatched visible strings (manual draft only; not approved); combined dictionary and saved memory now cover the identified visible strings. 11 images, 1 form, no iframe and WhatsApp in the current source inventory. No HTML generated or deployed because canonical /fr runtime remains untestable; route HTTP and GSC not checked. Current run 2026-12-01: verified Hostinger source for Boa Praça Leblon (28,734 chars, SHA-256 a6f9e852e98cec639849be4c84c810ef2f8ac54c9893be6d8accbef27c57ae21); 9 images, one form, no iframe, WhatsApp and Carioc-IA marker. FR file-manager lookup returns 422 missing; FR sitemap remains 175 URLs and excludes this route. PR17 old source file is 8,517 chars, differs from Hostinger; its 16 current keys carry English strings and none exactly match source. Added 21 manual FR draft pairs for page metadata/article/source/captions. Shared UI/dynamic strings remain uncovered; no page generated/deployed. Run totals 2026-12-01 21:44Z: 3 current Hostinger source routes reconciled (Plage Café, Coisas de Bamba, Boa Praça Leblon); added 28 manual FR draft pairs (7 Plage Café, 21 Boa Praça). All new pairs remain unapproved. No HTML or preview generated; no production changes. Canonical /fr runtime QA is still unavailable in nested staging. Added 13 shared UI labels/prompts to Boa Praça memory (6 reused from Plage manual drafts, 7 newly written in this checkpoint; all unapproved). Form behavior and assistant runtime remain untested."
 }
