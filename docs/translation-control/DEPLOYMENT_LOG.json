@@ -1675,65 +1675,98 @@
         "approval": "not recorded",
         "form_assistant_runtime_tested": false
       }
+    },
+    {
+      "type": "source_recovery_checkpoint",
+      "date": "2026-12-01",
+      "checked_at_utc": "2026-12-01T23:30:48Z",
+      "control_branch": "work/translation-control-master",
+      "previous_control_head": "3086b1b407797659bdd504fdc090006e0d5595a5",
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "route": "/vida-nocturna/boa-praca-leblon/",
+      "source": {
+        "chars": 28734,
+        "sha256": "a6f9e852e98cec639849be4c84c810ef2f8ac54c9893be6d8accbef27c57ae21",
+        "saved_hash_match": true
+      },
+      "recovery": {
+        "existing_body_draft_pairs": 21,
+        "shared_pairs_reused_from_unapproved_memory": 6,
+        "new_shared_pairs": 1,
+        "all_unapproved": true
+      },
+      "live": {
+        "fr_file_manager": "HTTP 422 File does not exist",
+        "fr_sitemap_urls": 175,
+        "route_in_sitemap": false,
+        "website_http_status": "not tested"
+      },
+      "outcome": {
+        "html_generated": false,
+        "production_changed": false,
+        "new_urls": 0,
+        "indexable_urls": 0
+      },
+      "blocker": "Canonical /fr runtime cannot be tested with nested staging; unresolved UI controls and form behavior.",
+      "next": "Advance to next unique missing route if its source/memory can be recovered; do not deploy until runtime QA passes.",
+      "counts": {
+        "route_denominator_verified": 1196,
+        "root_sitemap": {
+          "es": 1196,
+          "pt_BR": 1196,
+          "en": 1196
+        },
+        "fr_sitemap": 175,
+        "fr_sitemap_coverage_percent": 14.63,
+        "google_indexed": null,
+        "new_public_urls_this_run": 0,
+        "new_indexable_urls_this_run": 0,
+        "prepared_pages_this_run": 0,
+        "prepared_translation_pairs_this_run": 1,
+        "reused_draft_pairs_this_run": 6,
+        "recovered_dictionary_pairs_this_run": 0,
+        "source_routes_reconciled_this_run": 1,
+        "production_changed": false,
+        "note": "This run reverified one source/hash, reused six generic Plage French draft pairs and added one copyright draft. No page prepared/published; all draft text remains unapproved. Sitemap presence 175/1196; GSC not checked."
+      }
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
   "rules": "Append actual URLs, commit, timestamp, HTTP and QA evidence, deployment outcome, counts and blockers. Never mark indexed without GSC evidence.",
   "updated": "2026-12-01",
   "last_run": {
-    "type": "daily_run_checkpoint",
+    "type": "source_recovery_checkpoint",
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T21:44:49Z",
+    "checked_at_utc": "2026-12-01T23:30:48Z",
     "control_branch": "work/translation-control-master",
-    "previous_control_head": "c2ec975f48479f0d9b18b79350de1c562013c2a1",
+    "previous_control_head": "3086b1b407797659bdd504fdc090006e0d5595a5",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "route": "/vida-nocturna/boa-praca-leblon/",
     "source": {
-      "hostinger_path": "vida-nocturna/boa-praca-leblon/index.html",
       "chars": 28734,
       "sha256": "a6f9e852e98cec639849be4c84c810ef2f8ac54c9893be6d8accbef27c57ae21",
-      "language": "es",
-      "related_pr": 17,
-      "related_branch": "seo/lote3-gastronomia-vida-nocturna-20261102",
-      "pr17_snapshot_chars": 8517,
-      "source_exact_match": false,
-      "pr17_dictionary_used": false,
-      "fr_release_file_present": false
+      "saved_hash_match": true
     },
     "recovery": {
-      "visible_nodes": 46,
-      "english_pr17_keys_in_live_page": 16,
-      "exact_current_es_matches": 0,
-      "manual_fr_draft_pairs_added": 21,
-      "shared_ui_translated": false,
-      "editorial_approval": "not recorded"
+      "existing_body_draft_pairs": 21,
+      "shared_pairs_reused_from_unapproved_memory": 6,
+      "new_shared_pairs": 1,
+      "all_unapproved": true
     },
-    "assets": {
-      "images": 9,
-      "forms": 1,
-      "iframes": 0,
-      "carioc_ia_markers": 6,
-      "whatsapp": true
-    },
-    "fr": {
-      "file_manager": "HTTP 422 File does not exist",
-      "sitemap_count": 175,
+    "live": {
+      "fr_file_manager": "HTTP 422 File does not exist",
+      "fr_sitemap_urls": 175,
       "route_in_sitemap": false,
-      "website_route_http_status": "not tested",
-      "gsc": "not checked"
+      "website_http_status": "not tested"
     },
     "outcome": {
-      "html_pages_prepared": 0,
-      "preview_pages_created": 0,
-      "new_public_urls": 0,
-      "new_indexable_urls": 0,
-      "production_changed": false
+      "html_generated": false,
+      "production_changed": false,
+      "new_urls": 0,
+      "indexable_urls": 0
     },
-    "blocked_by": [
-      "Canonical /fr runtime QA unavailable; nested staging selects ES.",
-      "Shared UI, assistant, form, image loads and responsive checks remain incomplete."
-    ],
-    "next": "Continue the Boa Praça shared UI/source mapping using saved/approved FR memory; then revisit full QA when a faithful canonical-path preview is available.",
+    "blocker": "Canonical /fr runtime cannot be tested with nested staging; unresolved UI controls and form behavior.",
+    "next": "Advance to next unique missing route if its source/memory can be recovered; do not deploy until runtime QA passes.",
     "counts": {
       "route_denominator_verified": 1196,
       "root_sitemap": {
@@ -1747,34 +1780,12 @@
       "new_public_urls_this_run": 0,
       "new_indexable_urls_this_run": 0,
       "prepared_pages_this_run": 0,
-      "prepared_draft_urls_this_run": 0,
-      "prepared_translation_pairs_this_run": 35,
-      "reused_draft_pairs_this_run": 0,
+      "prepared_translation_pairs_this_run": 1,
+      "reused_draft_pairs_this_run": 6,
       "recovered_dictionary_pairs_this_run": 0,
-      "source_routes_reconciled_this_run": 3,
+      "source_routes_reconciled_this_run": 1,
       "production_changed": false,
-      "note": "This run added 35 manual French draft pairs total: 7 Plage Café, 21 Boa Praça body/metadata/captions and 7 new Boa Praça shared UI; 6 shared UI pairs reused from unapproved Plage drafts. None are approved pages. 3 current sources reconciled. No HTML/preview/deploy; FR sitemap 175/1196=14.63% presence only; GSC not checked."
-    },
-    "run_totals": {
-      "routes_reconciled": [
-        "/gastronomia/plage-cafe/",
-        "/gastronomia/coisas-de-bamba/",
-        "/vida-nocturna/boa-praca-leblon/"
-      ],
-      "source_routes_reconciled": 3,
-      "manual_fr_draft_pairs_added": 28,
-      "html_pages_prepared": 0,
-      "preview_pages_created": 0,
-      "public_urls": 0,
-      "indexable_urls": 0,
-      "production_changed": false
-    },
-    "shared_ui": {
-      "pairs_added_or_reused": 13,
-      "new_pairs": 7,
-      "reused_from_plage_drafts": 6,
-      "approval": "not recorded",
-      "form_assistant_runtime_tested": false
+      "note": "This run reverified one source/hash, reused six generic Plage French draft pairs and added one copyright draft. No page prepared/published; all draft text remains unapproved. Sitemap presence 175/1196; GSC not checked."
     }
   },
   "counts": {
@@ -1790,12 +1801,11 @@
     "new_public_urls_this_run": 0,
     "new_indexable_urls_this_run": 0,
     "prepared_pages_this_run": 0,
-    "prepared_draft_urls_this_run": 0,
-    "prepared_translation_pairs_this_run": 35,
-    "reused_draft_pairs_this_run": 0,
+    "prepared_translation_pairs_this_run": 1,
+    "reused_draft_pairs_this_run": 6,
     "recovered_dictionary_pairs_this_run": 0,
-    "source_routes_reconciled_this_run": 3,
+    "source_routes_reconciled_this_run": 1,
     "production_changed": false,
-    "note": "This run added 35 manual French draft pairs total: 7 Plage Café, 21 Boa Praça body/metadata/captions and 7 new Boa Praça shared UI; 6 shared UI pairs reused from unapproved Plage drafts. None are approved pages. 3 current sources reconciled. No HTML/preview/deploy; FR sitemap 175/1196=14.63% presence only; GSC not checked."
+    "note": "This run reverified one source/hash, reused six generic Plage French draft pairs and added one copyright draft. No page prepared/published; all draft text remains unapproved. Sitemap presence 175/1196; GSC not checked."
   }
 }
