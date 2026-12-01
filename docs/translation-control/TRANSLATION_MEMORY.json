@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "mode": "source registry; not extracted translation strings yet",
+  "sources": [
+    {
+      "pr": 26,
+      "section": "consejos",
+      "routes": 25,
+      "ref": "traduccion/consejos-fr-paralelo-20261110",
+      "manifest": "assets/js/translations/fr/consejos-paralelo-manifest.json"
+    },
+    {
+      "pr": 32,
+      "routes": 200,
+      "ref": "integration/fr-guia-20261113",
+      "status": "preview noindex"
+    },
+    {
+      "pr": 35,
+      "routes": 50,
+      "section": "gastronomia",
+      "ref": "work/france-continue-20261114"
+    },
+    {
+      "pr": 31,
+      "routes": 70,
+      "section": "cultura"
+    },
+    {
+      "pr": 29,
+      "routes": 33,
+      "section": "compras"
+    },
+    {
+      "pr": 27,
+      "routes": 13,
+      "section": "transportes"
+    },
+    {
+      "pr": 25,
+      "routes": 21,
+      "section": "guia"
+    },
+    {
+      "pr": 94,
+      "section": "hospedaje",
+      "ref": "work/motor-traduccion-gratuito-20261126",
+      "notes": "AP805 26 originals; 257 photo URLs checked in prior report; AP1008 pending"
+    },
+    {
+      "pr": 23,
+      "languages": [
+        "pt-BR",
+        "en"
+      ]
+    },
+    {
+      "pr": 13,
+      "languages": [
+        "pt-BR",
+        "en"
+      ],
+      "routes": 53
+    },
+    {
+      "pr": 37,
+      "routes": 13,
+      "languages": [
+        "pt-BR",
+        "en"
+      ]
+    },
+    {
+      "pr": 71,
+      "kind": "offline NMT candidate infrastructure",
+      "status": "unreviewed"
+    }
+  ],
+  "entries": [],
+  "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive."
+}
