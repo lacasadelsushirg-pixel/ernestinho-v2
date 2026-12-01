@@ -67,7 +67,7 @@
         36,
         40
       ],
-      "status": "Oteque: 87 unique visible text nodes matched against PR35 dictionary and draft memory; zero text-node translation gaps (proper nouns/codes/flags retained). PR35 dictionary 60 entries/59 literal matches; manual memory 47 pairs total (33 added this run), still draft/unapproved. Source SHA-256 4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e; no HTML candidate generated; no deployment.",
+      "status": "Today: Oteque source reconciled; Coisas de Bamba current Hostinger source 46,546 chars, SHA-256 af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59. PR35 dictionary: 60 entries/59 literal matches; reused 37 matching Oteque draft UI strings and added 1 current-source French pair. 80 unique visible text nodes, zero unmapped translatable nodes after reuse. Draft only; no HTML or deployment.",
       "translation_candidate_routes_not_in_fr_sitemap": [
         "/gastronomia/coisas-de-bamba/",
         "/gastronomia/iraja-redux/",
@@ -77,7 +77,7 @@
         "/gastronomia/talho-capixaba-ipanema/",
         "/gastronomia/adega-da-velha/"
       ],
-      "action": "Next: create only a noindex candidate from the exact current source after validating metadata, nav links, language switching, all image alts, map/form, assistant/widget, WhatsApp and scripts. Require canonical /fr runtime visual/functional QA before merge.",
+      "action": "Next recover another distinct current-source Gastronomy route; do not reuse stale HTML. Any page candidate must preserve all photos, form, map, assistant, WhatsApp, metadata and get canonical /fr visual/functional QA.",
       "source_reconciliation": {
         "checked": "2026-12-01",
         "pr": 35,
@@ -344,17 +344,20 @@
   "last_run": {
     "date": "2026-12-01",
     "checked_at_utc": "2026-12-01T13:33:58Z",
-    "route": "/gastronomia/oteque/",
-    "source_sha256": "4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e",
-    "source_literal_coverage": "87 unique visible text nodes; 0 untranslated except protected proper nouns/codes/flags",
-    "pr35_dictionary": "60 entries; 59 literal source matches",
-    "memory_pairs_total": 47,
-    "memory_pairs_added_this_run": 33,
+    "route": "/gastronomia/coisas-de-bamba/",
+    "source_sha256": "af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59",
+    "current_hostinger_chars": 46546,
+    "pr35_dictionary": "60 entries, 59 exact literal matches",
+    "reused_oteque_draft_pairs": 37,
+    "new_manual_pairs": 1,
+    "total_route_memory_pairs": 38,
+    "visible_text_nodes": 80,
+    "unmapped_translatable_nodes": 0,
     "html_generated": false,
     "published": 0,
     "indexable": 0,
     "production_unchanged": true,
-    "blocker": "Canonical /fr runtime staging unavailable; interactive and visual QA pending.",
-    "next": "Prepare noindex Oteque HTML candidate from exact source only after template/runtime can preserve all 9 images, map, form, Carioc-IA, WhatsApp, metadata and language-selector destinations; then QA canonical /fr."
+    "blocker": "Canonical /fr runtime QA unavailable; dynamic and visual checks pending.",
+    "next": "Recover next current-source Gastronomy route while preserving widget/form/WhatsApp; keep translations as draft, noindex until canonical /fr QA."
   }
 }
