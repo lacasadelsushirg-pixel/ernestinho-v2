@@ -174,9 +174,18 @@
       "missing_section_links": "fallback to root/ES",
       "production_changed": false,
       "gsc": "not checked"
+    },
+    "root_deployment_mapping": {
+      "hostinger_live_chars": 52146,
+      "github_ref": "revision/rendimiento-traducciones-81a904c",
+      "github_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
+      "github_file_blob": "2c47c51647f5819905445620f641b587040d74a5",
+      "github_file_chars": 28108,
+      "exact_match": false,
+      "root_git_deployment_mapping": "no repository targeting document-root directory appeared in Hostinger Git repository list; do not deploy ES/PT-BR/EN until the actual root publication mechanism is identified"
     }
   },
-  "languages_content_qa": "Plage Café source 30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09; PR35 dictionary 27 entries/21 matches; 13 manual French draft pairs added for source text. Closure/restoration claims from Nov 2026 were not fact-checked; page remains unpublished. Total today: 47 manual draft pairs added, 103 dictionary pairs recovered, 37 shared draft strings reused; zero HTML pages prepared/deployed. Production unchanged; FR sitemap 175/1196 (14.63% presence only), GSC not checked. Canonical /fr visual and interaction QA unavailable. Same-day live reconciliation: Confeitaria Colombo already exists in Hostinger /fr, byte-identical to release branch blob dae912484923d99faf4047fd37c50bbde8de084b; French lang, index/follow, self-canonical, five hreflang, sitemap inclusion, all 15 images loaded, 340px viewport/document 337px without overflow. Assistant remains Spanish; some links fall back to ES; map rendering and 1440px remain unverified. This was recovery/verification, not a new publication; no GSC confirmation.",
+  "languages_content_qa": "Plage Café source 30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09; PR35 dictionary 27 entries/21 matches; 13 manual French draft pairs added for source text. Closure/restoration claims from Nov 2026 were not fact-checked; page remains unpublished. Total today: 47 manual draft pairs added, 103 dictionary pairs recovered, 37 shared draft strings reused; zero HTML pages prepared/deployed. Production unchanged; FR sitemap 175/1196 (14.63% presence only), GSC not checked. Canonical /fr visual and interaction QA unavailable. Same-day live reconciliation: Confeitaria Colombo already exists in Hostinger /fr, byte-identical to release branch blob dae912484923d99faf4047fd37c50bbde8de084b; French lang, index/follow, self-canonical, five hreflang, sitemap inclusion, all 15 images loaded, 340px viewport/document 337px without overflow. Assistant remains Spanish; some links fall back to ES; map rendering and 1440px remain unverified. This was recovery/verification, not a new publication; no GSC confirmation. Root ES Confeitaria Colombo source also checked: live Hostinger file 52,146 chars differs from branch revision/rendimiento-traducciones-81a904c snapshot blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); Hostinger Git repository listing shows no document-root Git mapping. Do not deploy ES/PT-BR/EN via this stale/uncertain ref.",
   "routes": [
     {
       "canonical_route": "/",
@@ -18646,7 +18655,16 @@
       "hostinger_equals_release_exactly": true,
       "hostinger_chars": 33493,
       "root_es_source_chars": 52146,
-      "current_source_sha256": "not computed in this run"
+      "current_source_sha256": "not computed in this run",
+      "root_es_comparison": {
+        "hostinger_live_chars": 52146,
+        "github_ref": "revision/rendimiento-traducciones-81a904c",
+        "github_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
+        "github_file_blob": "2c47c51647f5819905445620f641b587040d74a5",
+        "github_file_chars": 28108,
+        "exact_match": false,
+        "root_git_deployment_mapping": "no repository targeting document-root directory appeared in Hostinger Git repository list; do not deploy ES/PT-BR/EN until the actual root publication mechanism is identified"
+      }
     },
     "sitemap": {
       "root_locs": 3588,
