@@ -155,6 +155,26 @@
       "status": "blocked_cloudinary_image_http_401",
       "source_blob_sha": "3d8ddf73c273d5fa4e3bd8ff0f7e7686f3c2f74d",
       "current_source_sha": "f7ce4c2f7798b67fa67c149c7b9b17e57322685d"
+    },
+    {
+      "pr": 26,
+      "route": "/consejos/seguro-viaje/",
+      "language": "fr",
+      "status": "source_drift_triaged_no_preview",
+      "branch": "traduccion/consejos-fr-paralelo-20261110",
+      "source_blob_sha": "3dd9266f4740ea2d7bed768791a624296c80c2d3",
+      "hostinger_current_sha": "30484a5e167ecbab46dccd80b2951ce77c762340",
+      "dictionary_blob_sha": "ce816ec69768b2de03180eaf4a801006fe91d5ae"
+    },
+    {
+      "pr": 26,
+      "route": "/consejos/estado-del-mar-playas/",
+      "language": "fr",
+      "status": "source_drift_triaged_no_preview",
+      "branch": "traduccion/consejos-fr-paralelo-20261110",
+      "source_blob_sha": "20cb802009b0fc42b7ef1f79e1d330a230ab8565",
+      "hostinger_current_sha": "beee8083a1c4034148692cbab243d5907c754632",
+      "dictionary_blob_sha": "4316d62b5bca9a8a0f66139476c8a8ea0cb77010"
     }
   ],
   "entries": [
@@ -532,6 +552,85 @@
         "action": "recuperar originais válidos sem retirar/substituir referências e revalidar"
       },
       "published": false
+    },
+    {
+      "route": "/consejos/seguro-viaje/",
+      "language": "fr",
+      "status": "dictionary_recovered_source_drift_triage_no_preview",
+      "translation_origin": {
+        "pr": 26,
+        "branch": "traduccion/consejos-fr-paralelo-20261110",
+        "dictionary": "assets/js/translations/fr/consejos-seguro-viaje-paralelo.json",
+        "dictionary_blob_sha": "ce816ec69768b2de03180eaf4a801006fe91d5ae",
+        "source_blob_sha": "3dd9266f4740ea2d7bed768791a624296c80c2d3",
+        "dictionary_entries": 26
+      },
+      "source_alignment": {
+        "hostinger_current_git_blob_sha": "30484a5e167ecbab46dccd80b2951ce77c762340",
+        "pr26_source_blob_sha": "3dd9266f4740ea2d7bed768791a624296c80c2d3",
+        "exact_match": false,
+        "hostinger_html_chars": 24055
+      },
+      "evidence": {
+        "raw_dictionary_keys_found_in_current_html": 24,
+        "total_dictionary_entries": 26,
+        "method": "literal substring spot-check; not full DOM coverage",
+        "missing_keys": [
+          "ERNESTINHO CARIOCA",
+          "Río no se visita. Se vive."
+        ],
+        "image_refs": 7,
+        "external_image_refs": 3,
+        "script_refs": [
+          "/assets/js/site.js"
+        ],
+        "static_form_count": 1,
+        "editorial_review_required": "PR26 manifest requires factual review of insurance coverage and emergency guidance.",
+        "preview_created": false,
+        "production_changed": false
+      },
+      "published": false,
+      "gsc_indexed": null
+    },
+    {
+      "route": "/consejos/estado-del-mar-playas/",
+      "language": "fr",
+      "status": "dictionary_recovered_source_drift_triage_no_preview",
+      "translation_origin": {
+        "pr": 26,
+        "branch": "traduccion/consejos-fr-paralelo-20261110",
+        "dictionary": "assets/js/translations/fr/consejos-estado-del-mar-playas-paralelo.json",
+        "dictionary_blob_sha": "4316d62b5bca9a8a0f66139476c8a8ea0cb77010",
+        "source_blob_sha": "20cb802009b0fc42b7ef1f79e1d330a230ab8565",
+        "dictionary_entries": 48
+      },
+      "source_alignment": {
+        "hostinger_current_git_blob_sha": "beee8083a1c4034148692cbab243d5907c754632",
+        "pr26_source_blob_sha": "20cb802009b0fc42b7ef1f79e1d330a230ab8565",
+        "exact_match": false,
+        "hostinger_html_chars": 27715
+      },
+      "evidence": {
+        "raw_dictionary_keys_found_in_current_html": 46,
+        "total_dictionary_entries": 48,
+        "method": "literal substring spot-check; not full DOM coverage",
+        "missing_keys": [
+          "ERNESTINHO CARIOCA",
+          "Río no se visita. Se vive."
+        ],
+        "image_refs": 4,
+        "external_image_refs": 0,
+        "script_refs": [
+          "/assets/js/site.js",
+          "/assets/js/rio-practical-page.js"
+        ],
+        "static_form_count": 1,
+        "editorial_review_required": "PR26 manifest requires factual review of INEA/balneability and beach-safety claims.",
+        "preview_created": false,
+        "production_changed": false
+      },
+      "published": false,
+      "gsc_indexed": null
     }
   ],
   "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive. Hostinger and GitHub source hashes must match before promoting; current route exists does not imply content is translation-complete.",

@@ -95,8 +95,8 @@
         125,
         126
       ],
-      "status": "3 páginas recuperadas en PR #127 draft/staging noindex; 2 rutas bloqueadas por Cloudinary 401; promoción de las 3 pendientes de responsive exacto y runtime dinámico",
-      "action": "Mantener #127 draft/noindex. Faltan QA exacta a 390 y 1440 px y validar html lang=fr bajo ruta /fr real (el prefijo del staging produce lang=es). Los menús ya enlazan Inicio/Guía/Experiencias/Transportes/Hospedaje/Consejos FR; otras secciones no publicadas siguen apuntando a ES con aviso. No promover mientras falten pruebas esenciales. Recuperar originales de imágenes para sol-calor y lluvia sin quitar referencias. Después avanzar /consejos/seguro-viaje/ y /consejos/estado-del-mar-playas/ con fuentes actuales y validación de assets; no repetir las tres páginas de PR127.",
+      "status": "PR127: 3 previews draft/noindex con QA visual exacta pendiente; 2 rutas PR26 asset 401; 2 rutas adicionales recuperadas en triage, con source drift y revisión factual pendiente",
+      "action": "Mantener PR127 draft/noindex hasta QA exacta 390/1440 y runtime lang=fr en ruta pública. Las rutas sol-calor/lluvia siguen bloqueadas por imágenes Cloudinary 401. Próximas dos rutas seguro-viaje y estado-del-mar-playas ya tienen diccionarios recuperados, pero sus fuentes Hostinger difieren de PR26 (SHA registrados), coincidencia literal 24/26 y 46/48, y requieren revisión factual de seguro/INEA; no renderizar ni reemplazar texto hasta reconciliar. Seguir después con rutas Consejos que tengan fuente/datos/assets validados.",
       "recovered_candidates": [
         {
           "route": "/consejos/maletas-rio/",
@@ -151,6 +151,34 @@
           "preview_commit": null,
           "failed_head_images": 7,
           "image_refs": 15
+        },
+        {
+          "route": "/consejos/seguro-viaje/",
+          "pr": 26,
+          "dictionary": "assets/js/translations/fr/consejos-seguro-viaje-paralelo.json",
+          "source_hash": "3dd9266f4740ea2d7bed768791a624296c80c2d3",
+          "hostinger_hash": "30484a5e167ecbab46dccd80b2951ce77c762340",
+          "hash_match": false,
+          "raw_key_spotcheck": "24/26",
+          "status": "source_drift_triaged_no_preview",
+          "image_refs": 7,
+          "external_image_refs": 3,
+          "editorial_review_required": "PR26 manifest requires factual review of insurance coverage and emergency guidance.",
+          "preview_commit": null
+        },
+        {
+          "route": "/consejos/estado-del-mar-playas/",
+          "pr": 26,
+          "dictionary": "assets/js/translations/fr/consejos-estado-del-mar-playas-paralelo.json",
+          "source_hash": "20cb802009b0fc42b7ef1f79e1d330a230ab8565",
+          "hostinger_hash": "beee8083a1c4034148692cbab243d5907c754632",
+          "hash_match": false,
+          "raw_key_spotcheck": "46/48",
+          "status": "source_drift_triaged_no_preview",
+          "image_refs": 4,
+          "external_image_refs": 0,
+          "editorial_review_required": "PR26 manifest requires factual review of INEA/balneability and beach-safety claims.",
+          "preview_commit": null
         }
       ],
       "preview": {
@@ -223,12 +251,12 @@
       "action": "siguiente después"
     }
   ],
-  "target_batch": "Finalizar QA de PR #127 con viewport real 390/1440 y runtime lang=fr bajo /fr; si el staging por prefijo no lo permite, conservarlo draft/noindex y avanzar en paralelo /consejos/seguro-viaje/ y /consejos/estado-del-mar-playas/ desde fuentes actuales. No tocar sol-calor/lluvia hasta recuperar assets 401.",
+  "target_batch": "Cerrar QA de PR127 (3 rutas noindex) con 390/1440 y runtime FR en /fr; si esos controles no son posibles, conservar draft y avanzar otra ruta desde fuente actual. No promover /consejos/seguro-viaje/ ni /estado-del-mar-playas/ hasta reconciliar source hashes, validar las cadenas nuevas y revisar hechos; no tocar /sol-calor/ ni /lluvia/ hasta recuperar imágenes 401.",
   "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push.",
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "control_branch_head_before": "054a639ff8cf10f0065c2444c5d5e24f9f6cf279",
+    "control_branch_head_before": "7c15c30281dbe2f72a240634bd9ccf5f95728024",
     "production_branch_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "preview_branch_head": "a04d5defb3582c1f0064118356d3dc111401ee09",
     "pr": 127,
@@ -284,6 +312,31 @@
       "Responsive exact 390/1440 unavailable: only 340 and 1363 CSS pixel views."
     ],
     "new_site_routes_published": 0,
-    "blocker": "Essential viewport and public-route dynamic language QA incomplete; retain PR draft/noindex. Two candidate routes have Cloudinary image HTTP 401."
+    "blocker": "PR127 waiting exact viewport/runtime; two image 401 routes; two additional candidates source drift/factual review.",
+    "additional_candidate_triage": [
+      {
+        "route": "/consejos/seguro-viaje/",
+        "pr26_source_sha": "3dd9266f4740ea2d7bed768791a624296c80c2d3",
+        "hostinger_sha": "30484a5e167ecbab46dccd80b2951ce77c762340",
+        "exact_match": false,
+        "dictionary": "assets/js/translations/fr/consejos-seguro-viaje-paralelo.json",
+        "dictionary_sha": "ce816ec69768b2de03180eaf4a801006fe91d5ae",
+        "raw_key_match": "24/26",
+        "preview_created": false,
+        "editorial_review_required": "PR26 manifest requires factual review of insurance coverage and emergency guidance."
+      },
+      {
+        "route": "/consejos/estado-del-mar-playas/",
+        "pr26_source_sha": "20cb802009b0fc42b7ef1f79e1d330a230ab8565",
+        "hostinger_sha": "beee8083a1c4034148692cbab243d5907c754632",
+        "exact_match": false,
+        "dictionary": "assets/js/translations/fr/consejos-estado-del-mar-playas-paralelo.json",
+        "dictionary_sha": "4316d62b5bca9a8a0f66139476c8a8ea0cb77010",
+        "raw_key_match": "46/48",
+        "preview_created": false,
+        "editorial_review_required": "PR26 manifest requires factual review of INEA/balneability and beach-safety claims."
+      }
+    ],
+    "staged_previews": 3
   }
 }

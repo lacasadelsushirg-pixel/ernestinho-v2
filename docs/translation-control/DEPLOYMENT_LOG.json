@@ -178,6 +178,47 @@
         "dynamic_language": "staging prefix causes html lang=es; production /fr not validated"
       },
       "indexation": "GSC not checked"
+    },
+    {
+      "event": "candidate-source-triage",
+      "date": "2026-12-01",
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "pr26_branch": "traduccion/consejos-fr-paralelo-20261110",
+      "candidates": [
+        {
+          "route": "/consejos/seguro-viaje/",
+          "source_sha_pr26": "3dd9266f4740ea2d7bed768791a624296c80c2d3",
+          "hostinger_current_sha": "30484a5e167ecbab46dccd80b2951ce77c762340",
+          "exact_source_match": false,
+          "dictionary": "assets/js/translations/fr/consejos-seguro-viaje-paralelo.json",
+          "dictionary_sha": "ce816ec69768b2de03180eaf4a801006fe91d5ae",
+          "dictionary_entries": 26,
+          "raw_key_matches": 24,
+          "hostinger_chars": 24055,
+          "image_refs": 7,
+          "external_image_refs": 3,
+          "preview_created": false,
+          "editorial_review_required": "PR26 manifest requires factual review of insurance coverage and emergency guidance."
+        },
+        {
+          "route": "/consejos/estado-del-mar-playas/",
+          "source_sha_pr26": "20cb802009b0fc42b7ef1f79e1d330a230ab8565",
+          "hostinger_current_sha": "beee8083a1c4034148692cbab243d5907c754632",
+          "exact_source_match": false,
+          "dictionary": "assets/js/translations/fr/consejos-estado-del-mar-playas-paralelo.json",
+          "dictionary_sha": "4316d62b5bca9a8a0f66139476c8a8ea0cb77010",
+          "dictionary_entries": 48,
+          "raw_key_matches": 46,
+          "hostinger_chars": 27715,
+          "image_refs": 4,
+          "external_image_refs": 0,
+          "preview_created": false,
+          "editorial_review_required": "PR26 manifest requires factual review of INEA/balneability and beach-safety claims."
+        }
+      ],
+      "published": 0,
+      "indexable": 0,
+      "reason": "source drift and required fact/assets review; no outdated HTML copied"
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
@@ -279,7 +320,7 @@
       },
       "status": "dictionaries recovered; no HTML generated; no visual/function QA; no deployment"
     },
-    "next": "Complete exact 390/1440 responsive QA and FR dynamic runtime test for PR127; keep draft/noindex if blocked; continue current-source recovery for /consejos/seguro-viaje/ and /consejos/estado-del-mar-playas/.",
+    "next": "Resolve PR127 visual/runtime QA; then reconcile current source + editorial facts for seguro-viaje and estado-del-mar-playas; keep other blockers out of production.",
     "indexation": {
       "gsc": "not checked",
       "count": null
@@ -306,7 +347,29 @@
       "/consejos/lluvia/": "7 image refs return 401"
     },
     "pages_newly_indexable_this_run": 0,
-    "google_indexation": "not checked"
+    "google_indexation": "not checked",
+    "additional_candidate_triage": [
+      {
+        "route": "/consejos/seguro-viaje/",
+        "source_pr26": "3dd9266f4740ea2d7bed768791a624296c80c2d3",
+        "hostinger_current": "30484a5e167ecbab46dccd80b2951ce77c762340",
+        "exact_match": false,
+        "dictionary": "assets/js/translations/fr/consejos-seguro-viaje-paralelo.json",
+        "dictionary_sha": "ce816ec69768b2de03180eaf4a801006fe91d5ae",
+        "keys": "24/26",
+        "preview": "not generated"
+      },
+      {
+        "route": "/consejos/estado-del-mar-playas/",
+        "source_pr26": "20cb802009b0fc42b7ef1f79e1d330a230ab8565",
+        "hostinger_current": "beee8083a1c4034148692cbab243d5907c754632",
+        "exact_match": false,
+        "dictionary": "assets/js/translations/fr/consejos-estado-del-mar-playas-paralelo.json",
+        "dictionary_sha": "4316d62b5bca9a8a0f66139476c8a8ea0cb77010",
+        "keys": "46/48",
+        "preview": "not generated"
+      }
+    ]
   },
   "counts": {
     "route_denominator_verified": 1196,

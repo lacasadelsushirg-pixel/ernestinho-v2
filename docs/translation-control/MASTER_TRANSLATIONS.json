@@ -1403,7 +1403,32 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "not_assessed"
+        "fr": "candidate_not_generated_source_drift_editorial_review_pending"
+      },
+      "fr_recovery": {
+        "status": "dictionary_recovered_but_current_source_drift_unvalidated",
+        "pr": 26,
+        "source_ref": "traduccion/consejos-fr-paralelo-20261110",
+        "source_blob_sha": "20cb802009b0fc42b7ef1f79e1d330a230ab8565",
+        "hostinger_current_blob_sha": "beee8083a1c4034148692cbab243d5907c754632",
+        "exact_source_match": false,
+        "dictionary": "assets/js/translations/fr/consejos-estado-del-mar-playas-paralelo.json",
+        "dictionary_blob_sha": "4316d62b5bca9a8a0f66139476c8a8ea0cb77010",
+        "dictionary_entries": 48,
+        "current_raw_key_matches": 46,
+        "raw_key_match_note": "Literal substring spot-check only; common brand/claim strings require glossary reconciliation; no DOM coverage asserted.",
+        "current_source_chars": 27715,
+        "image_refs": 4,
+        "external_image_refs": 0,
+        "static_form_count": 1,
+        "scripts": [
+          "/assets/js/site.js",
+          "/assets/js/rio-practical-page.js"
+        ],
+        "editorial_review_required": "PR26 manifest requires factual review of INEA/balneability and beach-safety claims.",
+        "published": false,
+        "preview_created": false,
+        "checked": "2026-12-01"
       }
     },
     {
@@ -1693,7 +1718,31 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "not_assessed"
+        "fr": "candidate_not_generated_source_drift_editorial_review_pending"
+      },
+      "fr_recovery": {
+        "status": "dictionary_recovered_but_current_source_drift_unvalidated",
+        "pr": 26,
+        "source_ref": "traduccion/consejos-fr-paralelo-20261110",
+        "source_blob_sha": "3dd9266f4740ea2d7bed768791a624296c80c2d3",
+        "hostinger_current_blob_sha": "30484a5e167ecbab46dccd80b2951ce77c762340",
+        "exact_source_match": false,
+        "dictionary": "assets/js/translations/fr/consejos-seguro-viaje-paralelo.json",
+        "dictionary_blob_sha": "ce816ec69768b2de03180eaf4a801006fe91d5ae",
+        "dictionary_entries": 26,
+        "current_raw_key_matches": 24,
+        "raw_key_match_note": "Literal substring spot-check only; common brand/claim strings require glossary reconciliation; no DOM coverage asserted.",
+        "current_source_chars": 24055,
+        "image_refs": 7,
+        "external_image_refs": 3,
+        "static_form_count": 1,
+        "scripts": [
+          "/assets/js/site.js"
+        ],
+        "editorial_review_required": "PR26 manifest requires factual review of insurance coverage and emergency guidance.",
+        "published": false,
+        "preview_created": false,
+        "checked": "2026-12-01"
       }
     },
     {
