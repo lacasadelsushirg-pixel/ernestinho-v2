@@ -347,7 +347,8 @@
     "gsc": "not checked",
     "staging_routes_checked": 3,
     "staging_runtime_lang": "es",
-    "exact_responsive_checked": false
+    "exact_responsive_checked": false,
+    "control_docs": "all four control JSON files updated after partial staging/runtime QA; no production files deployed"
   },
   "counts": {
     "route_denominator_verified": 1196,
