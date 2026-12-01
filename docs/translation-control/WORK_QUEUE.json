@@ -67,7 +67,7 @@
         36,
         40
       ],
-      "status": "Plage Café current source 30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09; PR35 dictionary 27/21 literal entries; 13 unmatched article strings manually drafted. Restoration claims dated Nov 2026 remain unverified. 11 images, form, 30 Carioc-IA markers, WhatsApp; no HTML. Confeitaria Colombo is already served at /fr/gastronomia/confeitaria-colombo/, included in the 175-URL FR sitemap, index/follow, self-canonical, five hreflang, 15/15 images loaded, and exact Hostinger/release-branch match. Runtime partial: assistant Spanish, fallback links to sections not yet FR, map render and 1440px not verified; not a new URL. Cafe do Alto already exists live in FR sitemap and exact-matches release branch blob a82518303798fb192ec12a68c120f00dd7062882; static-only checks, no new publication. Coisas de Bamba reverified: current source hash matches saved SHA; PR35 dictionary 59/60 exact keys; 38 existing draft/shared body pairs cover 80 nodes; 9 metadata/alt pairs added this run. Route absent from FR sitemap, no PR/branch.",
+      "status": "Plage Café current source 30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09; PR35 dictionary 27/21 literal entries; 13 unmatched article strings manually drafted. Restoration claims dated Nov 2026 remain unverified. 11 images, form, 30 Carioc-IA markers, WhatsApp; no HTML. Confeitaria Colombo is already served at /fr/gastronomia/confeitaria-colombo/, included in the 175-URL FR sitemap, index/follow, self-canonical, five hreflang, 15/15 images loaded, and exact Hostinger/release-branch match. Runtime partial: assistant Spanish, fallback links to sections not yet FR, map render and 1440px not verified; not a new URL. Cafe do Alto already exists live in FR sitemap and exact-matches release branch blob a82518303798fb192ec12a68c120f00dd7062882; static-only checks, no new publication. Coisas de Bamba reverified: current source hash matches saved SHA; PR35 dictionary 59/60 exact keys; 38 existing draft/shared body pairs cover 80 nodes; 9 metadata/alt pairs added this run. Route absent from FR sitemap, no PR/branch. Oteque rechecked from current Hostinger source (36,324 chars); PR35 dictionary has 59/60 literal hits, but unmatched copyright key is absent from current source; 47 saved draft pairs reused, no new pair/page; existing audit branch is ES source only, no FR PR/page/sitemap. Remote browser QA on existing Confeitaria Colombo confirmed Spanish fallback links/assistant and blank map iframe; no production edits.",
       "translation_candidate_routes_not_in_fr_sitemap": [
         "/gastronomia/coisas-de-bamba/",
         "/gastronomia/iraja-redux/",
@@ -372,51 +372,63 @@
   "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push.",
   "updated": "2026-12-01",
   "last_run": {
-    "event": "coisas-de-bamba-reverified-current-source-and-added-metadata-alt-memory",
+    "event": "rechecked-oteque-current-source-and-remote-qa-of-existing-confeitaria-colombo",
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T18:28:56Z",
-    "control_head_before": "b9b1bef00100968c318971b75d276cf7148fea49",
+    "checked_at_utc": "2026-12-01T19:33:26Z",
+    "control_head_before": "1011f81bc044b68e86e4244c99be4d8f096d5783",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/coisas-de-bamba/",
-    "source": {
-      "hostinger_path": "gastronomia/coisas-de-bamba/index.html",
-      "chars": 46546,
-      "sha256": "af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59",
-      "dictionary_blob": "a1392a2ccb0bafb141a85a8eb84fa0990b18364e",
-      "dictionary_entries": 60,
-      "current_literal_matches": "59/60",
-      "saved_visible_nodes": 80,
-      "saved_body_gaps": 0
+    "oteque": {
+      "route": "/gastronomia/oteque/",
+      "source": {
+        "hostinger_path": "gastronomia/oteque/index.html",
+        "chars": 36324,
+        "pr35_dictionary_entries": 60,
+        "literal_matches": "59/60",
+        "unmatched_dictionary_key": "© Ernestinho Carioca · Guía independiente de Río de Janeiro",
+        "interpretation": "stale dictionary string absent from current source, not a translation gap"
+      },
+      "recovery": {
+        "saved_manual_draft_pairs": 47,
+        "reused_pairs": 47,
+        "new_pairs": 0,
+        "editorial_approval": "not recorded"
+      },
+      "related_branch": {
+        "name": "audit/continuidad-50-oteque-20261114",
+        "contains_es_source_blob": "9129914e9b78ceaa06301cd7e5fcbe12326901f7",
+        "fr_html": false
+      },
+      "fr_state": {
+        "page_exists": false,
+        "live_file_http_status": 422,
+        "sitemap_present": false,
+        "open_oteque_pr": false
+      },
+      "outcome": {
+        "html_generated": false,
+        "preview_created": false,
+        "production_changed": false,
+        "new_public_urls": 0,
+        "indexable_urls": 0,
+        "gsc": "not checked"
+      },
+      "blocker": "Canonical /fr runtime QA for a new page remains unavailable; nested staging selects ES."
     },
-    "recovery": {
-      "existing_manual_body_pairs": 38,
-      "metadata_alt_pairs_added": 9,
-      "translation_status": "draft; not editorially approved"
+    "live_existing_page_qa": {
+      "route": "/gastronomia/confeitaria-colombo/",
+      "source": "remote browser AX tree and screenshot",
+      "observed": {
+        "article": "French",
+        "fallback_links": "Spanish",
+        "assistant": "Spanish",
+        "map_iframe": "about:blank",
+        "viewport_screenshot_css_width": 340
+      },
+      "numeric_http_status": "not captured",
+      "already_live_and_sitemap": true,
+      "new_page": false
     },
-    "assets": {
-      "images": 11,
-      "forms": 1,
-      "maps": 1,
-      "carioc_ia_markers": 30,
-      "whatsapp": true
-    },
-    "fr_state": {
-      "page_exists": false,
-      "sitemap_count": 175,
-      "route_in_fr_sitemap": false,
-      "open_pr": false,
-      "open_branch": false
-    },
-    "outcome": {
-      "html_generated": false,
-      "preview_created": false,
-      "new_urls_published": 0,
-      "indexable_added": 0,
-      "production_changed": false,
-      "gsc": "not checked"
-    },
-    "blocker": "A canonical /fr runtime preview for a new page is unavailable; nested staging detects ES. Dynamic assistant, form/map behavior, images at runtime, navigation and responsive remain unverified.",
-    "next": "Next distinct source-aligned missing FR candidate after Coisas de Bamba; resume its saved memory and recheck PR/branch, Hostinger source/hash, route/sitemap before adding any text. Do not generate or publish until canonical runtime and route QA pass."
+    "next": "Proceed to the distinct missing FR Gastronomy candidate /gastronomia/talho-capixaba-ipanema/: recheck current Hostinger hash, images, current translation memory, open PR/branches and live sitemap; use only exact current-source strings; do not generate/publish until canonical /fr runtime and QA gates pass."
   },
   "next": "Next distinct source-aligned missing FR candidate after Coisas de Bamba; resume its saved memory and recheck PR/branch, Hostinger source/hash, route/sitemap before adding any text. Do not generate or publish until canonical runtime and route QA pass.",
   "root_deploy_blocker": {
