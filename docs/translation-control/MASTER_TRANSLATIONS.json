@@ -156,7 +156,7 @@
     ],
     "next": "Do not promote PR128 from nested staging. Continue with a distinct source-recovered route; find/prepare faithful canonical-path QA without changing production/DNS."
   },
-  "languages_content_qa": "This run added translation-memory recovery for Talho Capixaba Ipanema: current Hostinger source 34,725 chars (SHA-256 d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38); PR35 dictionary 42/42 exact string matches; 60 visible text nodes reviewed with no unmapped translatable nodes, while proper names/codes are retained. Together this cycle's route work: Oteque 33 manual pairs new; Coisas de Bamba 1 manual pair plus 37 reused draft UI strings; Irajá Redux 61 dictionary pairs recovered; Talho 42 dictionary pairs recovered. No HTML pages or deployments. Production unchanged; live FR sitemap 175/1,196 presence only (14.63%), GSC not checked.",
+  "languages_content_qa": "Plage Café source 30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09; PR35 dictionary 27 entries/21 matches; 13 manual French draft pairs added for source text. Closure/restoration claims from Nov 2026 were not fact-checked; page remains unpublished. Total today: 47 manual draft pairs added, 103 dictionary pairs recovered, 37 shared draft strings reused; zero HTML pages prepared/deployed. Production unchanged; FR sitemap 175/1196 (14.63% presence only), GSC not checked. Canonical /fr visual and interaction QA unavailable.",
   "routes": [
     {
       "canonical_route": "/",
@@ -18614,41 +18614,42 @@
   },
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T15:23:45Z",
-    "control_head_before": "0d4489277365369a42ceaafa79068adf7baaa8a7",
+    "checked_at_utc": "2026-12-01T16:28:36Z",
+    "control_head_before": "93cda5d344d652607fb250dd4fefaa42b17b2d75",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/talho-capixaba-ipanema/",
+    "route": "/gastronomia/plage-cafe/",
     "source": {
-      "hostinger_chars": 34725,
-      "sha256": "d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38",
-      "pr35_chars": 16368,
-      "dictionary_blob": "b56403482d2f4ad7c39fb81ff77aad741dea8200",
-      "dictionary_entries": 42,
-      "literal_matches": "42/42"
+      "hostinger_chars": 30108,
+      "sha256": "56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09",
+      "pr35_chars": 4939,
+      "dictionary_blob": "9391fc0b79303ba331ba5f598612b0b5c3d47236",
+      "dictionary_entries": 27,
+      "literal_matches": "21/27"
     },
     "translation": {
-      "recovered_dictionary_pairs": 42,
-      "manual_pairs_added_this_run": 0,
-      "status": "source-matched dictionary strings; not approved"
+      "manual_draft_pairs_added": 13,
+      "dictionary_strings_recovered": 21,
+      "status": "draft only; factual freshness unchecked"
     },
     "coverage": {
-      "visible_text_nodes": 60,
-      "unmapped_translatable_nodes": 0,
-      "retained_proper_nouns": [
+      "visible_nodes": 56,
+      "manually_translated_unmatched_blocks": 13,
+      "protected": [
         "Búzios",
         "PT-BR",
-        "Carioc-IA",
-        "Ernestinho Carioca"
+        "JARDIM BOTÂNICO",
+        "Carioc-IA"
       ]
     },
     "structure": {
-      "images": 17,
+      "images": 11,
       "forms": 1,
-      "map_iframes": 0,
+      "maps": 0,
       "carioc_ia_markers": 30,
       "whatsapp": true
     },
     "qa": {
+      "factual_freshness": "not independently verified",
       "metadata": "pending",
       "image_alt_and_load": "pending",
       "assistant": "pending",
@@ -18662,6 +18663,7 @@
     "indexable": 0,
     "production_unchanged": true,
     "gsc": "not checked",
-    "next": "Continue with next current-source Gastronomy route; no HTML/publication until dynamic and canonical /fr QA is available."
+    "blocker": "No faithful canonical /fr runtime preview; page remains memory-only.",
+    "next": "Verify Plage Café restoration status against a current official source before any candidate; continue next independent route."
   }
 }
