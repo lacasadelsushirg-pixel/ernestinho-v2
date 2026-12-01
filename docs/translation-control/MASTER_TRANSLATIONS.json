@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "updated": "2026-11-30",
+  "languages": [
+    "es",
+    "pt-BR",
+    "en",
+    "fr"
+  ],
+  "inventory_complete": false,
+  "historical_target_per_language": 1196,
+  "denominator_verified": false,
+  "reported_fr_sitemap": 174,
+  "google_indexed": null,
+  "production_refs": {
+    "fr": "release/fr-public-initial-20261115",
+    "legacy": "produccion/hostinger"
+  },
+  "routes": [],
+  "instructions": "Populate unique canonical source routes from actual live sitemaps, repository and Hostinger. Keep per-route per-language status, source hash, translation origin, QA, deployment, indexation and blockers. Never infer translated from file existence."
+}
