@@ -18757,29 +18757,31 @@
     "gsc_checked": false
   },
   "last_run": {
-    "event": "adega-da-velha-current-source-and-dictionary-recovered",
+    "event": "adega-current-source-memory-recovered-pr129-qa_blocked",
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T23:30:48Z",
-    "control_head_before": "a6e8c6367bdb9f6865f0b030dda95d6c5fb2aafd",
+    "checked_at_utc": "2026-12-01T23:32:00Z",
+    "control_head_before": "0df72f614556637911d0b99de6605fa00e22732c",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "route": "/gastronomia/adega-da-velha/",
-    "source_chars": 40516,
     "source_sha256": "8075e43b59c07e5113c8414c5fd57e663f7d1a260b567df373a67dde57812c16",
-    "old_pr35_source_chars": 22366,
-    "source_drift": true,
-    "dictionary_entries": 25,
-    "current_literal_key_matches": 25,
-    "visible_nodes": 54,
-    "uncovered_visible_nodes": 38,
-    "images": 16,
-    "forms": 1,
-    "iframes": 1,
-    "whatsapp": true,
-    "fr_file_missing": true,
-    "sitemap_route_present": false,
-    "html_generated": false,
-    "production_changed": false,
-    "next": "Review the 25 recovered exact-key pairs and cover remaining current-source text before any HTML; canonical /fr QA remains prerequisite."
+    "dictionary_exact_keys": 25,
+    "manual_pairs_recovered": 27,
+    "visible_body_blocks_covered": "33/33 static headings/paragraphs/captions per existing PR129 QA",
+    "other_visible_nodes_unverified": 38,
+    "pr129": {
+      "url": "https://github.com/lacasadelsushirg-pixel/ernestinho-v2/pull/129",
+      "state": "open_draft",
+      "commit": "92af0624317391c3179af1f6fc1a0514c54f1d2a",
+      "base": "4126658edd859d5fc67d0b5023841316360bf8b3"
+    },
+    "hostinger_staging": "no root-path preview target; nested stage selects ES",
+    "outcome": {
+      "duplicate_pr": false,
+      "html_created_this_run": false,
+      "production_changed": false,
+      "public_urls": 0
+    },
+    "next": "Use existing PR129 only; do not create duplicate. Resume when canonical /fr runtime, shared UI, form, image loads and responsive QA can be validated."
   },
-  "next": "Adega da Velha has 25 recovered dictionary pairs exact against current source, but 38 visible nodes remain unmapped and runtime QA blocks generation. Continue recovery/translation without deploying."
+  "next": "PR129 already contains the current-source Adega FR draft, noindex and not in sitemap; 25 exact dictionary keys and 27 manual pairs are saved. Do not duplicate or merge until full runtime QA."
 }
