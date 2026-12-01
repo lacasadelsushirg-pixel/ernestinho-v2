@@ -132,8 +132,34 @@
         17,
         23
       ],
-      "status": "Fundição and other verified pages are already in FR sitemap; current production route inventory also marks Quadra do Salgueiro as present. Hostinger staging repository branches exist, but no new missing page was verified/published in this run.",
-      "action": "Do not duplicate already-listed nightlife pages. Continue with the next route absent from the live FR sitemap and verify its production source before translating."
+      "status": "PR121 Nosso already merged at 77f86c1e57e262cdd4463d1a2f856a4ad1265113 and live under /fr; exact live page and hub match production branch; six photos loaded, index/follow, self canonical, five hreflang; not a new URL this run.",
+      "action": "Do not duplicate Nosso, Fundição, or routes from merged PR111. Next return to Gastronomy priority: select a genuinely missing FR route from the seven PR35 candidates, translate from current Hostinger HTML, preserve current widget/form/WhatsApp, then QA.",
+      "live_reconciliation": {
+        "pr121": {
+          "merged": true,
+          "merge_commit": "77f86c1e57e262cdd4463d1a2f856a4ad1265113",
+          "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+          "merge_commit_ancestor": true,
+          "hostinger_file_exact_match": true,
+          "hub_exact_match": true,
+          "fr_sitemap_urls": 175,
+          "nosso_present": true,
+          "visual_qa": {
+            "lang": "fr",
+            "robots": "index,follow",
+            "canonical_self": true,
+            "hreflang_count": 5,
+            "viewport_css_px": 340,
+            "document_width_css_px": 337,
+            "photos": "6/6",
+            "official_booking": true,
+            "maps": true,
+            "instagram": true,
+            "forms": 0
+          },
+          "new_page_this_run": false
+        }
+      }
     },
     {
       "section": "consejos",
@@ -317,8 +343,8 @@
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T08:54:09Z",
-    "control_branch_head_before": "7ec81f9467a2e69044005028569bf10a68566890",
+    "checked_at_utc": "2026-12-01T09:38:33Z",
+    "control_branch_head_before": "d60e74f474d46ee8481f750a0c40bf979cd9131f",
     "production_branch_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "pr94_head": "21d939d608723a8caa86fd817e900f374c750842",
     "production_unchanged": true,
@@ -335,27 +361,21 @@
       "en": 1196,
       "fr": 175,
       "fr_coverage_percent": 14.63,
-      "meaning": "sitemap presence only; not translation QA or Google indexation"
+      "meaning": "sitemap presence only; not translation quality or Google indexation"
     },
     "pages": {
       "new_public": 0,
       "new_indexable": 0,
-      "existing_hospitality_visual_qa": {
-        "ap805": "26/26 photos",
-        "ap1008": "15/15 photos",
-        "casa_candida": "11/11 photos",
-        "casa_nata": "18/18 photos",
-        "casa_venti": "34/34 photos"
-      }
+      "existing_route_reconciled": "/vida-nocturna/nosso/",
+      "status": "already published before this execution"
     },
     "blockers": [
-      "PR94 Casa Cândida file stale noindex/nofollow compared with live page; do not merge or overwrite",
-      "AP1008 and Casa Cândida live files absent from release branch",
-      "PR120 Studio has insufficient verified property facts; keep noindex",
-      "PR26 atardeceres source drift and dictionary omits current headings/body and dynamic-widget copy"
+      "PR35's seven FR-missing gastronomia candidates have current Hostinger source drift versus the old PR snapshot",
+      "Gastronomy pages require preserving Carioc-IA, one form and WhatsApp; old preview builder loses widget",
+      "PR120 Studio remains fact-blocked/noindex"
     ],
     "gsc": "not checked",
     "http_numeric_status": "not captured",
-    "next": "Do not repeat existing lodging routes; select next genuinely missing FR route and verify current source/assets/runtime before creating a small candidate."
+    "next": "Gastronomy: choose one of the seven unique missing FR routes and rebuild from exact current Hostinger source; do not reuse stale preview output. Maintain noindex until live QA."
   }
 }
