@@ -156,7 +156,7 @@
     ],
     "next": "Do not promote PR128 from nested staging. Continue with a distinct source-recovered route; find/prepare faithful canonical-path QA without changing production/DNS."
   },
-  "languages_content_qa": "Oteque current-source French text mapping: 87 unique visible text nodes checked against the recovered PR35 dictionary (60 entries, 59 exact keys in source) plus 47 manual draft pairs (14 from prior run; 33 added this run); zero translatable text-node gaps remain, while brand/proper nouns, language labels/codes and flags are intentionally retained. This is literal source coverage only, not approved translation or rendered QA. No HTML candidate/PR/deployment/sitemap change. Production HEAD 4126658... unchanged; FR sitemap 175/1196 (14.63% presence), GSC not checked. Metadata, language selector destinations, assistant runtime, images, form, map, responsive and canonical /fr runtime remain pending.",
+  "languages_content_qa": "Today recovered two current-source FR text sets in Gastronomy, no pages generated/deployed. Oteque: Hostinger source SHA 4d8512a0…3c4a9e, 47 manual draft pairs (33 new this run), 87 unique visible text nodes with zero unmapped translatable nodes. Coisas de Bamba: Hostinger SHA af9b5c19…718f59, PR35 dictionary 60 entries/59 literal matches plus 37 reused draft UI pairs and 1 new manual pair; 80 unique visible text nodes, zero unmapped translatable nodes. These are draft string coverage checks, not approved translation or rendered QA. Noindex not changed; production HEAD 4126658... unchanged. Live sitemap 175/1196 (14.63% presence only); GSC not checked. Runtime, metadata, navigation, assistant, photos, forms and canonical-path responsive QA pending.",
   "routes": [
     {
       "canonical_route": "/",
@@ -18616,66 +18616,58 @@
     "date": "2026-12-01",
     "checked_at_utc": "2026-12-01T13:33:58Z",
     "control_head_before": "a92fe560eeb69387466ab07611aaa026525e388e",
-    "control_memory_commit": "37ee9ab72df853851656a4c51979e8b1f5408663",
+    "control_translation_memory_head": "ebc44812cb76199098fe8b308143e51036257673",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/oteque/",
+    "route": "/gastronomia/coisas-de-bamba/",
     "source": {
-      "hostinger_path": "gastronomia/oteque/index.html",
-      "chars": 36324,
-      "sha256": "4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e",
-      "pr35_source_chars": 18862,
-      "pr35_source_blob": "9129914e9b78ceaa06301cd7e5fcbe12326901f7"
+      "hostinger_path": "gastronomia/coisas-de-bamba/index.html",
+      "chars": 46546,
+      "sha256": "af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59",
+      "old_pr35_source_chars": 27387,
+      "dictionary_blob": "a1392a2ccb0bafb141a85a8eb84fa0990b18364e"
     },
-    "recovered_translation": {
-      "pr35_dictionary_blob": "ad5e04e02dcce39c3889d64a1c96d5cdf82ef05a",
-      "entries": 60,
+    "translation": {
+      "pr35_entries": 60,
       "literal_matches": "59/60",
-      "manual_pairs_before_run": 14,
-      "manual_pairs_added_this_run": 33,
-      "manual_pairs_total": 47,
-      "status": "draft manual memory; not approved"
+      "reused_draft_pairs_from_oteque": 37,
+      "new_manual_pairs": 1,
+      "total_route_pairs": 38,
+      "status": "draft only; not approved"
     },
     "coverage": {
-      "unique_visible_text_nodes": 87,
-      "translatable_nodes_unmapped": 0,
-      "retained_proper_nouns_language_codes_and_flags": [
+      "unique_visible_text_nodes": 80,
+      "unmapped_translatable_nodes": 0,
+      "remaining_protected": [
         "Búzios",
         "PT-BR",
-        "🇪🇸",
-        "🇧🇷",
-        "🇺🇸",
-        "ERNESTINHO",
-        "CARIOCA",
-        "Ernestinho Carioc-IA",
-        "Ernestinho Carioca"
+        "ERNESTINHO/CARIOCA",
+        "Carioc-IA"
       ]
     },
     "structure": {
-      "image_refs": 9,
-      "form_count": 1,
-      "map_iframe_count": 1,
-      "carioc_ia_markers": 6,
+      "images": 11,
+      "forms": 1,
+      "iframes": 1,
+      "carioc_ia_markers": 30,
       "whatsapp": true
     },
     "qa": {
-      "literal_text_mapping": "passed for current source DOM text nodes only",
-      "metadata": "pending",
-      "navigation_destinations": "pending",
+      "meta_social": "pending",
+      "aria_alt": "pending",
+      "navigation_and_language_links": "pending",
       "assistant_runtime": "pending",
       "image_loads": "pending",
       "form_behavior": "pending",
       "responsive": "pending",
-      "canonical_runtime": "pending"
+      "canonical_fr_runtime": "pending"
     },
     "pages_prepared": 0,
     "urls_published": 0,
     "indexable_urls_added": 0,
     "production_changed": false,
     "gsc": "not checked",
-    "blockers": [
-      "No canonical /fr runtime preview; existing nested staging prefix makes shared locale script identify ES.",
-      "No Oteque HTML candidate generated; dynamic, visual, metadata and interaction QA remain pending."
-    ],
-    "next": "Use source SHA for Oteque; produce a noindex candidate only after safe current-source HTML generation, then obtain canonical /fr runtime QA before publication."
+    "route_sitemap_present": false,
+    "blocker": "No canonical /fr runtime preview; nested staging path selects Spanish shared UI. Candidate not generated; visual and interactive checks pending.",
+    "next": "Continue with next independently recoverable current-source Gastronomy route; do not generate or publish before source strings/assets and canonical /fr runtime can be verified."
   }
 }
