@@ -822,7 +822,7 @@
       "source_bytes": 40981,
       "stored_dictionary_entries": 25,
       "literal_key_presence": "25/25",
-      "draft_pairs_saved": 15,
+      "draft_pairs_saved": 23,
       "html_generated": false,
       "preview_created": false,
       "production_url_added": 0
@@ -844,7 +844,7 @@
     "gsc": "not checked",
     "next": "Complete remaining Adega strings and dynamic UI using saved PR35 material; keep unapproved and out of sitemap. Resume PR128 only when canonical /fr runtime can be tested.",
     "prepared_pages": 0,
-    "translation_pairs_saved": 15,
+    "translation_pairs_saved": 23,
     "production_urls_added": 0,
     "indexable_added": 0,
     "fr_sitemap_total": 175
@@ -865,6 +865,6 @@
     "new_indexable_urls_this_run": 0,
     "prepared_draft_urls_this_run": 0,
     "production_changed": false,
-    "prepared_translation_pairs_this_run": 15
+    "prepared_translation_pairs_this_run": 23
   }
 }
