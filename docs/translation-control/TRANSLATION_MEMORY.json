@@ -2374,6 +2374,218 @@
         "gsc": null
       },
       "status_note": "Existing page, not newly translated or published."
+    },
+    {
+      "route": "/vida-nocturna/boa-praca-leblon/",
+      "language": "fr",
+      "status": "current_hostinger_es_source_manual_fr_body_draft_not_approved_pr17_source_drift",
+      "translation_origin": {
+        "source": "Hostinger current Spanish HTML, manually translated in this run",
+        "source_file": "vida-nocturna/boa-praca-leblon/index.html",
+        "related_pr": 17,
+        "related_branch": "seo/lote3-gastronomia-vida-nocturna-20261102",
+        "pr17_file_chars": 8517,
+        "pr17_source_exact_match": false,
+        "pr17_dictionary": "assets/js/translations/editorial-lote3.js",
+        "pr17_dictionary_values": "English; not used as FR or as exact current-source strings"
+      },
+      "source_hostinger_chars": 28734,
+      "source_hostinger_sha256": "a6f9e852e98cec639849be4c84c810ef2f8ac54c9893be6d8accbef27c57ae21",
+      "source_language": "es",
+      "fr_file_missing": true,
+      "fr_sitemap_present": false,
+      "visible_text_nodes": 46,
+      "pr17_used_keys": 16,
+      "pr17_exact_es_source_matches": 0,
+      "manual_pairs": [
+        [
+          "Boteco Boa Praça Leblon: música y gastronomía carioca",
+          "Boteco Boa Praça Leblon : cuisine brésilienne et musique carioca"
+        ],
+        [
+          "Boa Praça Leblon en Rua Dias Ferreira: ambiente de boteco, platos para compartir, posibles shows y consejos para tu noche en Río.",
+          "Boa Praça Leblon, Rua Dias Ferreira : ambiance de boteco, plats à partager, programmation musicale certains soirs et conseils pour votre soirée à Rio."
+        ],
+        [
+          "← Vida Nocturna",
+          "← Vie nocturne"
+        ],
+        [
+          "LEBLON · BOTECO Y MÚSICA",
+          "LEBLON · BOTECO ET MUSIQUE"
+        ],
+        [
+          "En una de las calles gastronómicas más conocidas de Leblon, Boa Praça invita a compartir comida de boteco, bebidas y conversaciones, con programación musical en noches seleccionadas.",
+          "Dans l’une des rues gastronomiques les plus connues de Leblon, Boa Praça invite à partager des plats de boteco, des boissons et de bons moments, avec une programmation musicale certains soirs."
+        ],
+        [
+          "Esta guía corresponde exclusivamente a Boa Praça Leblon, Rua Dias Ferreira, 12. Las otras unidades tienen programación propia.",
+          "Ce guide concerne uniquement le Boa Praça de Leblon, au 12 Rua Dias Ferreira. Les autres établissements ont leur propre programmation."
+        ],
+        [
+          "Un boteco para alargar la tarde en Leblon",
+          "Un boteco où prolonger l’après-midi à Leblon"
+        ],
+        [
+          "En Rua Dias Ferreira, 12, el Boteco Boa Praça propone el tipo de salida que los cariocas disfrutan cuando la tarde se alarga: una mesa para conversar, platos para compartir, bebidas frías y un ambiente conectado con la calle. Su ubicación junto a la Praça Cazuza permite conocer una parte especialmente animada de Leblon, con restaurantes, comercios y movimiento de vecinos. No es una sala silenciosa de alta gastronomía: su atractivo está en el clima informal y social.",
+          "Au 12 Rua Dias Ferreira, le Boteco Boa Praça propose le genre de sortie que les Cariocas apprécient quand l’après-midi se prolonge : une table pour discuter, des plats à partager, des boissons fraîches et une ambiance tournée vers la rue. Situé près de la Praça Cazuza, il permet de découvrir un secteur animé de Leblon, avec ses restaurants, ses commerces et la vie du quartier. Ce n’est pas un restaurant gastronomique feutré : son attrait tient à son atmosphère informelle et conviviale."
+        ],
+        [
+          "La unidad de Leblon no debe confundirse con la que la marca tiene en Ipanema, en Avenida Vieira Souto. La carta, los eventos y la disponibilidad de mesas pueden variar entre locales. Conviene comprobar la unidad correcta antes de seguir un enlace de reservas, especialmente si planeas un encuentro o llegas con un grupo numeroso.",
+          "L’établissement de Leblon ne doit pas être confondu avec celui de la marque à Ipanema, sur l’Avenida Vieira Souto. La carte, les événements et la disponibilité des tables peuvent varier d’un lieu à l’autre. Vérifiez l’adresse avant de suivre un lien de réservation, surtout si vous organisez une rencontre ou venez en grand groupe."
+        ],
+        [
+          "Qué comer y cómo disfrutar el ambiente",
+          "Que manger et profiter de l’ambiance"
+        ],
+        [
+          "La propuesta del grupo rescata recetas de boteco con un enfoque contemporáneo. Entre los ejemplos publicados aparecen dadinhos de tapioca, pequeñas porciones fritas, preparaciones para compartir y platos brasileños que pueden convertirse en una comida completa. El menú ofrece distintas bebidas y coctelería. Si no conoces la cocina de bar carioca, una buena idea es pedir dos o tres entradas para la mesa y descubrir sabores sin decidir inmediatamente por un plato principal.",
+          "Le groupe revisite des recettes de boteco avec une approche contemporaine. Parmi les exemples présentés figurent des dadinhos de tapioca, de petites bouchées frites, des assiettes à partager et des plats brésiliens pouvant composer un repas complet. La carte propose aussi différentes boissons et des cocktails. Si vous découvrez la cuisine des bars cariocas, vous pouvez commander deux ou trois entrées à partager et goûter plusieurs saveurs avant de choisir un plat principal."
+        ],
+        [
+          "La programación musical puede incluir samba y otros formatos de show, especialmente en fechas de fin de semana. Esto también puede significar un ambiente más ruidoso y posibles cargos por música en vivo o eventos especiales. Revisa la agenda y el precio completo antes de sentarte: una tarde común de boteco y una noche con espectáculo no necesariamente funcionan de la misma manera.",
+          "La programmation musicale peut inclure du samba et d’autres spectacles, notamment certains week-ends. L’ambiance peut alors être plus bruyante et des frais peuvent s’appliquer pour la musique live ou les événements spéciaux. Consultez le programme et le prix total avant de vous installer : un après-midi ordinaire au boteco et une soirée avec spectacle ne se déroulent pas forcément de la même façon."
+        ],
+        [
+          "Consejos para una noche en Dias Ferreira",
+          "Conseils pour une soirée Rua Dias Ferreira"
+        ],
+        [
+          "Para una primera visita, elige el horario según el tipo de ambiente que quieres: una comida relajada en la tarde o una noche más animada. En fines de semana la región puede tener mucha demanda, por lo que vale la pena confirmar si aceptan reservas y cómo manejan filas. Desde otras zonas de Río puedes llegar en metro hasta Leblon y completar el recorrido a pie, taxi o aplicación de transporte según tu punto de partida.",
+          "Pour une première visite, choisissez l’horaire selon l’ambiance recherchée : un repas tranquille l’après-midi ou une soirée plus animée. Le secteur peut être très fréquenté le week-end ; mieux vaut vérifier les réservations et la gestion de la file d’attente. Depuis d’autres quartiers de Rio, vous pouvez rejoindre Leblon en métro, puis terminer à pied, en taxi ou en voiture avec chauffeur selon votre point de départ."
+        ],
+        [
+          "Mi recomendación es no depender de un plato específico ni de un artista anunciado con mucha anticipación: ambos pueden cambiar. Consulta el menú y la agenda de la unidad de Leblon en los canales oficiales el mismo día. Si viajas en familia o prefieres música baja, pregunta por el horario y el tipo de evento antes de ir.",
+          "Je vous conseille de ne pas compter sur un plat précis ni sur un artiste annoncé longtemps à l’avance : les deux peuvent changer. Consultez le menu et le programme de l’établissement de Leblon sur ses canaux officiels le jour même. Si vous voyagez en famille ou préférez une musique discrète, renseignez-vous sur l’horaire et le type d’événement avant de partir."
+        ],
+        [
+          "Boteco Boa Praça · sitio oficial",
+          "Boteco Boa Praça · site officiel"
+        ],
+        [
+          "Boa Praça Leblon · foto 1",
+          "Boa Praça Leblon · photo 1"
+        ],
+        [
+          "Boa Praça Leblon · foto 2",
+          "Boa Praça Leblon · photo 2"
+        ],
+        [
+          "Boa Praça Leblon · foto 3",
+          "Boa Praça Leblon · photo 3"
+        ],
+        [
+          "Boa Praça Leblon · foto 4",
+          "Boa Praça Leblon · photo 4"
+        ],
+        [
+          "Fuentes: Boa Praça · unidad Leblon · Sitio oficial de Boteco Boa Praça .",
+          "Sources : Boa Praça · établissement de Leblon · site officiel de Boteco Boa Praça."
+        ]
+      ],
+      "draft_pairs": [
+        [
+          "Boteco Boa Praça Leblon: música y gastronomía carioca",
+          "Boteco Boa Praça Leblon : cuisine brésilienne et musique carioca"
+        ],
+        [
+          "Boa Praça Leblon en Rua Dias Ferreira: ambiente de boteco, platos para compartir, posibles shows y consejos para tu noche en Río.",
+          "Boa Praça Leblon, Rua Dias Ferreira : ambiance de boteco, plats à partager, programmation musicale certains soirs et conseils pour votre soirée à Rio."
+        ],
+        [
+          "← Vida Nocturna",
+          "← Vie nocturne"
+        ],
+        [
+          "LEBLON · BOTECO Y MÚSICA",
+          "LEBLON · BOTECO ET MUSIQUE"
+        ],
+        [
+          "En una de las calles gastronómicas más conocidas de Leblon, Boa Praça invita a compartir comida de boteco, bebidas y conversaciones, con programación musical en noches seleccionadas.",
+          "Dans l’une des rues gastronomiques les plus connues de Leblon, Boa Praça invite à partager des plats de boteco, des boissons et de bons moments, avec une programmation musicale certains soirs."
+        ],
+        [
+          "Esta guía corresponde exclusivamente a Boa Praça Leblon, Rua Dias Ferreira, 12. Las otras unidades tienen programación propia.",
+          "Ce guide concerne uniquement le Boa Praça de Leblon, au 12 Rua Dias Ferreira. Les autres établissements ont leur propre programmation."
+        ],
+        [
+          "Un boteco para alargar la tarde en Leblon",
+          "Un boteco où prolonger l’après-midi à Leblon"
+        ],
+        [
+          "En Rua Dias Ferreira, 12, el Boteco Boa Praça propone el tipo de salida que los cariocas disfrutan cuando la tarde se alarga: una mesa para conversar, platos para compartir, bebidas frías y un ambiente conectado con la calle. Su ubicación junto a la Praça Cazuza permite conocer una parte especialmente animada de Leblon, con restaurantes, comercios y movimiento de vecinos. No es una sala silenciosa de alta gastronomía: su atractivo está en el clima informal y social.",
+          "Au 12 Rua Dias Ferreira, le Boteco Boa Praça propose le genre de sortie que les Cariocas apprécient quand l’après-midi se prolonge : une table pour discuter, des plats à partager, des boissons fraîches et une ambiance tournée vers la rue. Situé près de la Praça Cazuza, il permet de découvrir un secteur animé de Leblon, avec ses restaurants, ses commerces et la vie du quartier. Ce n’est pas un restaurant gastronomique feutré : son attrait tient à son atmosphère informelle et conviviale."
+        ],
+        [
+          "La unidad de Leblon no debe confundirse con la que la marca tiene en Ipanema, en Avenida Vieira Souto. La carta, los eventos y la disponibilidad de mesas pueden variar entre locales. Conviene comprobar la unidad correcta antes de seguir un enlace de reservas, especialmente si planeas un encuentro o llegas con un grupo numeroso.",
+          "L’établissement de Leblon ne doit pas être confondu avec celui de la marque à Ipanema, sur l’Avenida Vieira Souto. La carte, les événements et la disponibilité des tables peuvent varier d’un lieu à l’autre. Vérifiez l’adresse avant de suivre un lien de réservation, surtout si vous organisez une rencontre ou venez en grand groupe."
+        ],
+        [
+          "Qué comer y cómo disfrutar el ambiente",
+          "Que manger et profiter de l’ambiance"
+        ],
+        [
+          "La propuesta del grupo rescata recetas de boteco con un enfoque contemporáneo. Entre los ejemplos publicados aparecen dadinhos de tapioca, pequeñas porciones fritas, preparaciones para compartir y platos brasileños que pueden convertirse en una comida completa. El menú ofrece distintas bebidas y coctelería. Si no conoces la cocina de bar carioca, una buena idea es pedir dos o tres entradas para la mesa y descubrir sabores sin decidir inmediatamente por un plato principal.",
+          "Le groupe revisite des recettes de boteco avec une approche contemporaine. Parmi les exemples présentés figurent des dadinhos de tapioca, de petites bouchées frites, des assiettes à partager et des plats brésiliens pouvant composer un repas complet. La carte propose aussi différentes boissons et des cocktails. Si vous découvrez la cuisine des bars cariocas, vous pouvez commander deux ou trois entrées à partager et goûter plusieurs saveurs avant de choisir un plat principal."
+        ],
+        [
+          "La programación musical puede incluir samba y otros formatos de show, especialmente en fechas de fin de semana. Esto también puede significar un ambiente más ruidoso y posibles cargos por música en vivo o eventos especiales. Revisa la agenda y el precio completo antes de sentarte: una tarde común de boteco y una noche con espectáculo no necesariamente funcionan de la misma manera.",
+          "La programmation musicale peut inclure du samba et d’autres spectacles, notamment certains week-ends. L’ambiance peut alors être plus bruyante et des frais peuvent s’appliquer pour la musique live ou les événements spéciaux. Consultez le programme et le prix total avant de vous installer : un après-midi ordinaire au boteco et une soirée avec spectacle ne se déroulent pas forcément de la même façon."
+        ],
+        [
+          "Consejos para una noche en Dias Ferreira",
+          "Conseils pour une soirée Rua Dias Ferreira"
+        ],
+        [
+          "Para una primera visita, elige el horario según el tipo de ambiente que quieres: una comida relajada en la tarde o una noche más animada. En fines de semana la región puede tener mucha demanda, por lo que vale la pena confirmar si aceptan reservas y cómo manejan filas. Desde otras zonas de Río puedes llegar en metro hasta Leblon y completar el recorrido a pie, taxi o aplicación de transporte según tu punto de partida.",
+          "Pour une première visite, choisissez l’horaire selon l’ambiance recherchée : un repas tranquille l’après-midi ou une soirée plus animée. Le secteur peut être très fréquenté le week-end ; mieux vaut vérifier les réservations et la gestion de la file d’attente. Depuis d’autres quartiers de Rio, vous pouvez rejoindre Leblon en métro, puis terminer à pied, en taxi ou en voiture avec chauffeur selon votre point de départ."
+        ],
+        [
+          "Mi recomendación es no depender de un plato específico ni de un artista anunciado con mucha anticipación: ambos pueden cambiar. Consulta el menú y la agenda de la unidad de Leblon en los canales oficiales el mismo día. Si viajas en familia o prefieres música baja, pregunta por el horario y el tipo de evento antes de ir.",
+          "Je vous conseille de ne pas compter sur un plat précis ni sur un artiste annoncé longtemps à l’avance : les deux peuvent changer. Consultez le menu et le programme de l’établissement de Leblon sur ses canaux officiels le jour même. Si vous voyagez en famille ou préférez une musique discrète, renseignez-vous sur l’horaire et le type d’événement avant de partir."
+        ],
+        [
+          "Boteco Boa Praça · sitio oficial",
+          "Boteco Boa Praça · site officiel"
+        ],
+        [
+          "Boa Praça Leblon · foto 1",
+          "Boa Praça Leblon · photo 1"
+        ],
+        [
+          "Boa Praça Leblon · foto 2",
+          "Boa Praça Leblon · photo 2"
+        ],
+        [
+          "Boa Praça Leblon · foto 3",
+          "Boa Praça Leblon · photo 3"
+        ],
+        [
+          "Boa Praça Leblon · foto 4",
+          "Boa Praça Leblon · photo 4"
+        ],
+        [
+          "Fuentes: Boa Praça · unidad Leblon · Sitio oficial de Boteco Boa Praça .",
+          "Sources : Boa Praça · établissement de Leblon · site officiel de Boteco Boa Praça."
+        ]
+      ],
+      "shared_ui_status": "not yet reconciled with approved common FR memory",
+      "untranslated_dynamic_ui": [
+        "site navigation and language selector",
+        "shared assistant greeting and suggested prompts",
+        "form labels/submission",
+        "footer/contact CTA"
+      ],
+      "image_refs": 9,
+      "form_count": 1,
+      "iframe_count": 0,
+      "carioc_ia_markers": 6,
+      "whatsapp": true,
+      "page_generated": false,
+      "published": false,
+      "gsc_indexed": null,
+      "editorial_approval": "not recorded",
+      "note": "Manual FR drafts only for page title/description, article sections, source link and four image captions. The 46-node inventory includes shared/dynamic UI not covered by these 21 pairs. Current page remains Spanish in Hostinger; no FR file exists and no canonical-path runtime validation has passed. Old PR17 snapshot is only 8,517 chars and its 16 used translations are English rather than exact ES-source strings; none were copied."
     }
   ],
   "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive. Hostinger and GitHub source hashes must match before promoting; current route exists does not imply content is translation-complete.",
@@ -2647,5 +2859,5 @@
       "status": "source_recovered_and_14_FR_strings_drafted_no_page"
     }
   ],
-  "execution_note": "2026-12-01: Plage Café current source recovered (30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09); old PR35 dictionary 27 entries/21 literal matches. Added 10 current-source manual French draft pairs for missing article content; no page generated or deployed. Current run reconciled existing Confeitaria Colombo live page against Hostinger/release branch; no new translation strings were added and no page was generated. Do not count it as newly published. Next checkpoint: resume /gastronomia/coisas-de-bamba/ using existing source-aligned memory (38 draft/shared pairs; source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59); reconcile open PR/live sitemap first; don't retranslate from scratch. Root-source check: Hostinger ES source Confeitaria Colombo (52,146 chars) differs from revision/rendimiento-traducciones-81a904c blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); no root directory Git mapping in Hostinger repository list. No ES/PT-BR/EN write/deployment authorized from that stale snapshot. Cafe do Alto was found already live/indexable and in FR sitemap; exact source blob verified; no new translations or page generated. Next checkpoint: Coisas de Bamba (saved 38 pairs; no PR/branch or release file; absent from FR sitemap) and runtime QA gating. Reverified Coisas source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59 and saved 38 pair checkpoint; added 9 metadata/alt draft pairs; no page generated or deployed. Remote browser recheck 2026-12-01T19:33:26Z: existing Confeitaria Colombo is visibly French, but fallback section links and assistant remain Spanish and map iframe is about:blank; no numeric HTTP status captured, no changes made. Oteque current Hostinger HTML rechecked at 36,324 chars; PR35 dictionary 59/60 literal matches, with the unmatched © line absent from current source (stale key, not a translation gap); reused 47 saved draft pairs, added none. Existing audit branch audit/continuidad-50-oteque-20261114 contains only the Spanish source blob; no Oteque FR page, PR or FR sitemap entry found. No page generated/published. Talho Capixaba Ipanema source rechecked 2026-12-01T19:41:22Z: Hostinger HTML 34,725 chars and SHA-256 d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38 exactly matches saved source hash; PR35 dictionary 42/42 literal matches; existing memory 42 pairs and 0 saved unmapped nodes reused, no new translations. Hostinger file-content API returned HTTP 422 File does not exist; direct website route HTTP status was not tested; route absent from FR sitemap; no matching open PR/branch; static source has 17 images, 1 form, no iframe, WhatsApp. No HTML generated or deployed due canonical runtime QA blocker. Irajá Redux rechecked 2026-12-01T20:21:10Z: current Hostinger source 39,271 chars, SHA-256 8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1 exactly matches saved source; PR35 dictionary 62 entries, 61 literal matches, 61 saved pairs, zero saved unmapped nodes. Ten images, one form, one map iframe, WhatsApp and 30 Carioc-IA markers in saved/source inventory. FR file-manager lookup reports absent (not a website HTTP check); route absent from sitemap; no open PR/matching branch. No new translation/page; canonical runtime QA remains blocked. Current run 2026-12-01 21:37Z: reread Hostinger source (30,108 chars); FR file-manager API returned HTTP 422 missing, and live FR sitemap (175 URLs) excludes Plage Café. Saved source hash matches the hash verified earlier this run. Added 7 manual French draft pairs for unmatched visible strings (manual draft only; not approved); combined dictionary and saved memory now cover the identified visible strings. 11 images, 1 form, no iframe and WhatsApp in the current source inventory. No HTML generated or deployed because canonical /fr runtime remains untestable; route HTTP and GSC not checked."
+  "execution_note": "2026-12-01: Plage Café current source recovered (30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09); old PR35 dictionary 27 entries/21 literal matches. Added 10 current-source manual French draft pairs for missing article content; no page generated or deployed. Current run reconciled existing Confeitaria Colombo live page against Hostinger/release branch; no new translation strings were added and no page was generated. Do not count it as newly published. Next checkpoint: resume /gastronomia/coisas-de-bamba/ using existing source-aligned memory (38 draft/shared pairs; source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59); reconcile open PR/live sitemap first; don't retranslate from scratch. Root-source check: Hostinger ES source Confeitaria Colombo (52,146 chars) differs from revision/rendimiento-traducciones-81a904c blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); no root directory Git mapping in Hostinger repository list. No ES/PT-BR/EN write/deployment authorized from that stale snapshot. Cafe do Alto was found already live/indexable and in FR sitemap; exact source blob verified; no new translations or page generated. Next checkpoint: Coisas de Bamba (saved 38 pairs; no PR/branch or release file; absent from FR sitemap) and runtime QA gating. Reverified Coisas source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59 and saved 38 pair checkpoint; added 9 metadata/alt draft pairs; no page generated or deployed. Remote browser recheck 2026-12-01T19:33:26Z: existing Confeitaria Colombo is visibly French, but fallback section links and assistant remain Spanish and map iframe is about:blank; no numeric HTTP status captured, no changes made. Oteque current Hostinger HTML rechecked at 36,324 chars; PR35 dictionary 59/60 literal matches, with the unmatched © line absent from current source (stale key, not a translation gap); reused 47 saved draft pairs, added none. Existing audit branch audit/continuidad-50-oteque-20261114 contains only the Spanish source blob; no Oteque FR page, PR or FR sitemap entry found. No page generated/published. Talho Capixaba Ipanema source rechecked 2026-12-01T19:41:22Z: Hostinger HTML 34,725 chars and SHA-256 d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38 exactly matches saved source hash; PR35 dictionary 42/42 literal matches; existing memory 42 pairs and 0 saved unmapped nodes reused, no new translations. Hostinger file-content API returned HTTP 422 File does not exist; direct website route HTTP status was not tested; route absent from FR sitemap; no matching open PR/branch; static source has 17 images, 1 form, no iframe, WhatsApp. No HTML generated or deployed due canonical runtime QA blocker. Irajá Redux rechecked 2026-12-01T20:21:10Z: current Hostinger source 39,271 chars, SHA-256 8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1 exactly matches saved source; PR35 dictionary 62 entries, 61 literal matches, 61 saved pairs, zero saved unmapped nodes. Ten images, one form, one map iframe, WhatsApp and 30 Carioc-IA markers in saved/source inventory. FR file-manager lookup reports absent (not a website HTTP check); route absent from sitemap; no open PR/matching branch. No new translation/page; canonical runtime QA remains blocked. Current run 2026-12-01 21:37Z: reread Hostinger source (30,108 chars); FR file-manager API returned HTTP 422 missing, and live FR sitemap (175 URLs) excludes Plage Café. Saved source hash matches the hash verified earlier this run. Added 7 manual French draft pairs for unmatched visible strings (manual draft only; not approved); combined dictionary and saved memory now cover the identified visible strings. 11 images, 1 form, no iframe and WhatsApp in the current source inventory. No HTML generated or deployed because canonical /fr runtime remains untestable; route HTTP and GSC not checked. Current run 2026-12-01: verified Hostinger source for Boa Praça Leblon (28,734 chars, SHA-256 a6f9e852e98cec639849be4c84c810ef2f8ac54c9893be6d8accbef27c57ae21); 9 images, one form, no iframe, WhatsApp and Carioc-IA marker. FR file-manager lookup returns 422 missing; FR sitemap remains 175 URLs and excludes this route. PR17 old source file is 8,517 chars, differs from Hostinger; its 16 current keys carry English strings and none exactly match source. Added 21 manual FR draft pairs for page metadata/article/source/captions. Shared UI/dynamic strings remain uncovered; no page generated/deployed."
 }
