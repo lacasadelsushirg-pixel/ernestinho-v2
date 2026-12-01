@@ -18758,7 +18758,7 @@
   },
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T21:44:49Z",
+    "checked_at_utc": "2026-12-01T21:51:00Z",
     "control_head_before": "c2ec975f48479f0d9b18b79350de1c562013c2a1",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "event": "boa-praca-leblon-source-recovered-and-french-draft-created",
@@ -18802,7 +18802,7 @@
       "gsc": "not checked"
     },
     "blocker": "Canonical /fr runtime QA unavailable; nested staging selects ES. Shared navigation, assistant, form behavior, image loads and responsive coverage remain unverified.",
-    "next": "Complete the remaining shared UI translations for Boa Praça only from existing approved memory when available; retain all 21 new body drafts as unapproved. No HTML/deploy until canonical runtime QA.",
+    "next": "Complete remaining Boa Praça text/interaction mapping and wait for canonical /fr runtime QA; drafts are not approved or published.",
     "run_totals": {
       "current_source_routes_reconciled": 3,
       "routes": [
@@ -18817,7 +18817,13 @@
       "new_indexable_urls": 0,
       "production_changed": false,
       "gsc": "not checked"
-    }
+    },
+    "shared_ui_draft_pairs": 13,
+    "new_shared_ui_pairs": 7,
+    "reused_unapproved_shared_pairs": 6,
+    "editorial_approval": "not recorded",
+    "production_changed": false,
+    "html_generated": false
   },
-  "next": "Continue missing French content in navigation order; Boa Praça Leblon source and 21 route-specific FR drafts are saved but not approved. Complete/reuse shared UI translations and wait for canonical /fr QA before generating HTML."
+  "next": "Boa Praça current-source draft now includes article and shared labels. Validate remaining runtime-dependent states; no HTML/deploy until faithful canonical /fr QA passes."
 }
