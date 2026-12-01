@@ -112,6 +112,49 @@
       "language": "fr",
       "status": "merged_hotfix",
       "merge_commit": "4126658edd859d5fc67d0b5023841316360bf8b3"
+    },
+    {
+      "pr": 127,
+      "route": "/consejos/maletas-rio/",
+      "language": "fr",
+      "status": "draft_noindex_staging_visual_partial",
+      "branch": "preview/fr-consejos-lote1-20261201",
+      "commit": "a04d5defb3582c1f0064118356d3dc111401ee09",
+      "base": "4126658edd859d5fc67d0b5023841316360bf8b3"
+    },
+    {
+      "pr": 127,
+      "route": "/consejos/rodizio/",
+      "language": "fr",
+      "status": "draft_noindex_staging_visual_partial",
+      "branch": "preview/fr-consejos-lote1-20261201",
+      "commit": "a04d5defb3582c1f0064118356d3dc111401ee09",
+      "base": "4126658edd859d5fc67d0b5023841316360bf8b3"
+    },
+    {
+      "pr": 127,
+      "route": "/consejos/souvenirs/",
+      "language": "fr",
+      "status": "draft_noindex_staging_visual_partial",
+      "branch": "preview/fr-consejos-lote1-20261201",
+      "commit": "a04d5defb3582c1f0064118356d3dc111401ee09",
+      "base": "4126658edd859d5fc67d0b5023841316360bf8b3"
+    },
+    {
+      "pr": 26,
+      "route": "/consejos/sol-calor/",
+      "language": "fr",
+      "status": "blocked_cloudinary_image_http_401",
+      "source_blob_sha": "34e68c0930deebdf716466f5bac39449c241db9e",
+      "current_source_sha": "b56390e7a8d76d444a21fdab5c0a2432c5a2af89"
+    },
+    {
+      "pr": 26,
+      "route": "/consejos/lluvia/",
+      "language": "fr",
+      "status": "blocked_cloudinary_image_http_401",
+      "source_blob_sha": "3d8ddf73c273d5fa4e3bd8ff0f7e7686f3c2f74d",
+      "current_source_sha": "f7ce4c2f7798b67fa67c149c7b9b17e57322685d"
     }
   ],
   "entries": [
@@ -242,18 +285,22 @@
     {
       "route": "/consejos/maletas-rio/",
       "language": "fr",
-      "status": "dictionary_recovered_source_drift_preview_pending",
+      "status": "pr127_draft_noindex_staging_visual_partial",
       "translation_origin": {
         "pr": 26,
         "branch": "traduccion/consejos-fr-paralelo-20261110",
         "dictionary": "assets/js/translations/fr/consejos-maletas-rio-paralelo.json",
         "source_blob_sha": "b6d4b9d87b4ca1b4571b449ab137fcd3e1e88a4b",
-        "dictionary_entries": 51
+        "dictionary_entries": 51,
+        "common_glossary": "piloto-rio.json (PR #35)",
+        "manual_supplements": true,
+        "editorial_approval": false
       },
       "source_alignment": {
         "hostinger_current_blob_sha": "682618cb4d5bad3e5e5c3d5ca3dbfbbe15668f7f",
         "exact_match": false,
-        "live_html_chars": 28054
+        "live_html_chars": 28054,
+        "translation_built_from_current_hostinger_source": true
       },
       "evidence": {
         "dictionary_keys_found_in_live_raw_html": 49,
@@ -262,26 +309,57 @@
           "ERNESTINHO CARIOCA",
           "Río no se visita. Se vive."
         ],
-        "key_check": "raw substring spot-check only; not full DOM audit"
+        "key_check": "raw substring spot-check only; not full DOM audit",
+        "raw_dictionary_key_spotcheck": "49/51",
+        "current_source_strings": "covered after route dictionary + common glossary + manual supplements",
+        "static_qa": "lang=fr, unique FR canonical, 5 alternates, noindex follow; original scripts and image refs preserved",
+        "image_head_failures": 0,
+        "staging": {
+          "directory": "fr-qa-consejos-lote1-20261201",
+          "url": "https://www.ernestinhocarioca.com.br/fr-qa-consejos-lote1-20261201/fr/consejos/maletas-rio/",
+          "loaded": true
+        },
+        "visual_viewports_css_px": [
+          340,
+          1363
+        ],
+        "required_viewports_390_1440": "not verified",
+        "dynamic_lang": "staging prefix causes site.js to set lang=es; production path runtime still unverified",
+        "menu": "links to existing FR routes fixed; unavailable sections retain ES notice",
+        "forms": "none",
+        "assistant": "site assistant remains Spanish; CTA fallback unchanged"
       },
       "status_note": "Current Hostinger HTML differs by hash from reviewed PR26 snapshot; do not publish stale rendered page. Build from current source and complete DOM/visual QA first.",
-      "gsc_indexed": null
+      "gsc_indexed": null,
+      "preview": {
+        "pr": 127,
+        "branch": "preview/fr-consejos-lote1-20261201",
+        "commit": "a04d5defb3582c1f0064118356d3dc111401ee09",
+        "base": "4126658edd859d5fc67d0b5023841316360bf8b3",
+        "robots": "noindex,follow",
+        "sitemap": false
+      },
+      "published": false
     },
     {
       "route": "/consejos/rodizio/",
       "language": "fr",
-      "status": "dictionary_recovered_source_drift_preview_pending",
+      "status": "pr127_draft_noindex_staging_visual_partial",
       "translation_origin": {
         "pr": 26,
         "branch": "traduccion/consejos-fr-paralelo-20261110",
         "dictionary": "assets/js/translations/fr/consejos-rodizio-paralelo.json",
         "source_blob_sha": "b3ae12f8e944f8e93a7f0d26156791b8d223be83",
-        "dictionary_entries": 35
+        "dictionary_entries": 35,
+        "common_glossary": "piloto-rio.json (PR #35)",
+        "manual_supplements": true,
+        "editorial_approval": false
       },
       "source_alignment": {
         "hostinger_current_blob_sha": "11d9421857657093f711e71adff1a05c51a88dfa",
         "exact_match": false,
-        "live_html_chars": 24230
+        "live_html_chars": 24230,
+        "translation_built_from_current_hostinger_source": true
       },
       "evidence": {
         "dictionary_keys_found_in_live_raw_html": 33,
@@ -290,26 +368,57 @@
           "ERNESTINHO CARIOCA",
           "Río no se visita. Se vive."
         ],
-        "key_check": "raw substring spot-check only; not full DOM audit"
+        "key_check": "raw substring spot-check only; not full DOM audit",
+        "raw_dictionary_key_spotcheck": "33/35",
+        "current_source_strings": "covered after route dictionary + common glossary + manual supplements",
+        "static_qa": "lang=fr, unique FR canonical, 5 alternates, noindex follow; original scripts and image refs preserved",
+        "image_head_failures": 0,
+        "staging": {
+          "directory": "fr-qa-consejos-lote1-20261201",
+          "url": "https://www.ernestinhocarioca.com.br/fr-qa-consejos-lote1-20261201/fr/consejos/rodizio/",
+          "loaded": true
+        },
+        "visual_viewports_css_px": [
+          340,
+          1363
+        ],
+        "required_viewports_390_1440": "not verified",
+        "dynamic_lang": "staging prefix causes site.js to set lang=es; production path runtime still unverified",
+        "menu": "links to existing FR routes fixed; unavailable sections retain ES notice",
+        "forms": "none",
+        "assistant": "site assistant remains Spanish; CTA fallback unchanged"
       },
       "status_note": "Current Hostinger HTML differs by hash from reviewed PR26 snapshot; do not publish stale rendered page. Build from current source and complete DOM/visual QA first.",
-      "gsc_indexed": null
+      "gsc_indexed": null,
+      "preview": {
+        "pr": 127,
+        "branch": "preview/fr-consejos-lote1-20261201",
+        "commit": "a04d5defb3582c1f0064118356d3dc111401ee09",
+        "base": "4126658edd859d5fc67d0b5023841316360bf8b3",
+        "robots": "noindex,follow",
+        "sitemap": false
+      },
+      "published": false
     },
     {
       "route": "/consejos/souvenirs/",
       "language": "fr",
-      "status": "dictionary_recovered_source_drift_preview_pending",
+      "status": "pr127_draft_noindex_staging_visual_partial",
       "translation_origin": {
         "pr": 26,
         "branch": "traduccion/consejos-fr-paralelo-20261110",
         "dictionary": "assets/js/translations/fr/consejos-souvenirs-paralelo.json",
         "source_blob_sha": "3f713f69a0c57a6eb54f77d34bae0c576bb3d800",
-        "dictionary_entries": 37
+        "dictionary_entries": 37,
+        "common_glossary": "piloto-rio.json (PR #35)",
+        "manual_supplements": true,
+        "editorial_approval": false
       },
       "source_alignment": {
         "hostinger_current_blob_sha": "07b25ebd89407f30f7ac0ab6e07fee1ba55dfc57",
         "exact_match": false,
-        "live_html_chars": 24105
+        "live_html_chars": 24105,
+        "translation_built_from_current_hostinger_source": true
       },
       "evidence": {
         "dictionary_keys_found_in_live_raw_html": 35,
@@ -318,15 +427,42 @@
           "ERNESTINHO CARIOCA",
           "Río no se visita. Se vive."
         ],
-        "key_check": "raw substring spot-check only; not full DOM audit"
+        "key_check": "raw substring spot-check only; not full DOM audit",
+        "raw_dictionary_key_spotcheck": "35/37",
+        "current_source_strings": "covered after route dictionary + common glossary + manual supplements",
+        "static_qa": "lang=fr, unique FR canonical, 5 alternates, noindex follow; original scripts and image refs preserved",
+        "image_head_failures": 0,
+        "staging": {
+          "directory": "fr-qa-consejos-lote1-20261201",
+          "url": "https://www.ernestinhocarioca.com.br/fr-qa-consejos-lote1-20261201/fr/consejos/souvenirs/",
+          "loaded": true
+        },
+        "visual_viewports_css_px": [
+          340,
+          1363
+        ],
+        "required_viewports_390_1440": "not verified",
+        "dynamic_lang": "staging prefix causes site.js to set lang=es; production path runtime still unverified",
+        "menu": "links to existing FR routes fixed; unavailable sections retain ES notice",
+        "forms": "none",
+        "assistant": "site assistant remains Spanish; CTA fallback unchanged"
       },
       "status_note": "Current Hostinger HTML differs by hash from reviewed PR26 snapshot; do not publish stale rendered page. Build from current source and complete DOM/visual QA first.",
-      "gsc_indexed": null
+      "gsc_indexed": null,
+      "preview": {
+        "pr": 127,
+        "branch": "preview/fr-consejos-lote1-20261201",
+        "commit": "a04d5defb3582c1f0064118356d3dc111401ee09",
+        "base": "4126658edd859d5fc67d0b5023841316360bf8b3",
+        "robots": "noindex,follow",
+        "sitemap": false
+      },
+      "published": false
     },
     {
       "route": "/consejos/sol-calor/",
       "language": "fr",
-      "status": "dictionary_recovered_source_drift_preview_pending",
+      "status": "blocked_cloudinary_image_http_401",
       "translation_origin": {
         "pr": 26,
         "branch": "traduccion/consejos-fr-paralelo-20261110",
@@ -349,12 +485,21 @@
         "key_check": "raw substring spot-check only; not full DOM audit"
       },
       "status_note": "Current Hostinger HTML differs by hash from reviewed PR26 snapshot; do not publish stale rendered page. Build from current source and complete DOM/visual QA first.",
-      "gsc_indexed": null
+      "gsc_indexed": null,
+      "asset_blocker": {
+        "image_refs_in_source": 13,
+        "failed_head_refs": 10,
+        "response": "401",
+        "source_refs_preserved": true,
+        "production_changed": false,
+        "action": "recuperar originais válidos sem retirar/substituir referências e revalidar"
+      },
+      "published": false
     },
     {
       "route": "/consejos/lluvia/",
       "language": "fr",
-      "status": "dictionary_recovered_source_drift_preview_pending",
+      "status": "blocked_cloudinary_image_http_401",
       "translation_origin": {
         "pr": 26,
         "branch": "traduccion/consejos-fr-paralelo-20261110",
@@ -377,7 +522,16 @@
         "key_check": "raw substring spot-check only; not full DOM audit"
       },
       "status_note": "Current Hostinger HTML differs by hash from reviewed PR26 snapshot; do not publish stale rendered page. Build from current source and complete DOM/visual QA first.",
-      "gsc_indexed": null
+      "gsc_indexed": null,
+      "asset_blocker": {
+        "image_refs_in_source": 15,
+        "failed_head_refs": 7,
+        "response": "401",
+        "source_refs_preserved": true,
+        "production_changed": false,
+        "action": "recuperar originais válidos sem retirar/substituir referências e revalidar"
+      },
+      "published": false
     }
   ],
   "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive. Hostinger and GitHub source hashes must match before promoting; current route exists does not imply content is translation-complete.",

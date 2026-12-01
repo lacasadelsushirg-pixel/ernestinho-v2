@@ -78,14 +78,114 @@
       "generated_pages": 0,
       "deployment": "none",
       "blocker": "Source drift plus unavailable local preview runtime; no production files changed."
+    },
+    {
+      "pr": 127,
+      "commit": "a04d5defb3582c1f0064118356d3dc111401ee09",
+      "route": "/fr/consejos/maletas-rio/",
+      "status": "draft noindex; staging loaded; not deployed to production",
+      "production_url": "https://www.ernestinhocarioca.com.br/fr/consejos/maletas-rio/",
+      "preview_url": "https://www.ernestinhocarioca.com.br/fr-qa-consejos-lote1-20261201/fr/consejos/maletas-rio/",
+      "hostinger_staging_directory": "fr-qa-consejos-lote1-20261201",
+      "base_production": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "robots": "noindex,follow",
+      "sitemap_present": false,
+      "hostinger_production_file_present": false,
+      "http_status": null,
+      "http_note": "Browser displayed French candidate on isolated staging; numeric HTTP status not instrumented; production not deployed",
+      "source_hash": "b6d4b9d87b4ca1b4571b449ab137fcd3e1e88a4b",
+      "hostinger_source_hash": "682618cb4d5bad3e5e5c3d5ca3dbfbbe15668f7f",
+      "visual_qa": "partial: CSS viewport 340 and 1363; exact 390/1440 and public route runtime pending",
+      "gsc_indexed": null
+    },
+    {
+      "pr": 127,
+      "commit": "a04d5defb3582c1f0064118356d3dc111401ee09",
+      "route": "/fr/consejos/rodizio/",
+      "status": "draft noindex; staging loaded; not deployed to production",
+      "production_url": "https://www.ernestinhocarioca.com.br/fr/consejos/rodizio/",
+      "preview_url": "https://www.ernestinhocarioca.com.br/fr-qa-consejos-lote1-20261201/fr/consejos/rodizio/",
+      "hostinger_staging_directory": "fr-qa-consejos-lote1-20261201",
+      "base_production": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "robots": "noindex,follow",
+      "sitemap_present": false,
+      "hostinger_production_file_present": false,
+      "http_status": null,
+      "http_note": "Browser displayed French candidate on isolated staging; numeric HTTP status not instrumented; production not deployed",
+      "source_hash": "b3ae12f8e944f8e93a7f0d26156791b8d223be83",
+      "hostinger_source_hash": "11d9421857657093f711e71adff1a05c51a88dfa",
+      "visual_qa": "partial: CSS viewport 340 and 1363; exact 390/1440 and public route runtime pending",
+      "gsc_indexed": null
+    },
+    {
+      "pr": 127,
+      "commit": "a04d5defb3582c1f0064118356d3dc111401ee09",
+      "route": "/fr/consejos/souvenirs/",
+      "status": "draft noindex; staging loaded; not deployed to production",
+      "production_url": "https://www.ernestinhocarioca.com.br/fr/consejos/souvenirs/",
+      "preview_url": "https://www.ernestinhocarioca.com.br/fr-qa-consejos-lote1-20261201/fr/consejos/souvenirs/",
+      "hostinger_staging_directory": "fr-qa-consejos-lote1-20261201",
+      "base_production": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "robots": "noindex,follow",
+      "sitemap_present": false,
+      "hostinger_production_file_present": false,
+      "http_status": null,
+      "http_note": "Browser displayed French candidate on isolated staging; numeric HTTP status not instrumented; production not deployed",
+      "source_hash": "3f713f69a0c57a6eb54f77d34bae0c576bb3d800",
+      "hostinger_source_hash": "07b25ebd89407f30f7ac0ab6e07fee1ba55dfc57",
+      "visual_qa": "partial: CSS viewport 340 and 1363; exact 390/1440 and public route runtime pending",
+      "gsc_indexed": null
+    },
+    {
+      "event": "pr127-staging-checkpoint",
+      "date": "2026-12-01",
+      "pr": 127,
+      "preview_branch": "preview/fr-consejos-lote1-20261201",
+      "preview_commit": "a04d5defb3582c1f0064118356d3dc111401ee09",
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "staging_directory": "fr-qa-consejos-lote1-20261201",
+      "prepared_routes": [
+        "/fr/consejos/maletas-rio/",
+        "/fr/consejos/rodizio/",
+        "/fr/consejos/souvenirs/"
+      ],
+      "prepared_noindex": 3,
+      "prod_published": 0,
+      "prod_sitemap_entries_added": 0,
+      "blocked_routes": [
+        {
+          "route": "/consejos/sol-calor/",
+          "failed_image_refs": 10,
+          "response": "401",
+          "references_preserved": true
+        },
+        {
+          "route": "/consejos/lluvia/",
+          "failed_image_refs": 7,
+          "response": "401",
+          "references_preserved": true
+        }
+      ],
+      "qa": {
+        "static": true,
+        "staging_visible": true,
+        "nav_fixed": true,
+        "viewports_seen_css_px": [
+          340,
+          1363
+        ],
+        "exact_390_1440": false,
+        "dynamic_language": "staging prefix causes html lang=es; production /fr not validated"
+      },
+      "indexation": "GSC not checked"
     }
   ],
-  "indexation": "not verified in Google Search Console. Sitemap presence is not indexation.",
+  "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
   "rules": "Append actual URLs, commit, timestamp, HTTP and QA evidence, deployment outcome, counts and blockers. Never mark indexed without GSC evidence.",
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "control_branch_head_before": "3ecb164bbe64155a305ee7b670045731e63c12a5",
+    "control_branch_head_before": "054a639ff8cf10f0065c2444c5d5e24f9f6cf279",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "hostinger_sitemaps": {
       "root_loc_count": 3588,
@@ -179,11 +279,34 @@
       },
       "status": "dictionaries recovered; no HTML generated; no visual/function QA; no deployment"
     },
-    "next": "Generate noindex preview from current Hostinger source for the five Consejos routes; verify DOM, interactions and responsive before a small publication PR.",
+    "next": "Complete exact 390/1440 responsive QA and FR dynamic runtime test for PR127; keep draft/noindex if blocked; continue current-source recovery for /consejos/seguro-viaje/ and /consejos/estado-del-mar-playas/.",
     "indexation": {
       "gsc": "not checked",
       "count": null
-    }
+    },
+    "preview_branch_head": "a04d5defb3582c1f0064118356d3dc111401ee09",
+    "pr": 127,
+    "pages_prepared_this_run": 3,
+    "pr127": {
+      "branch": "preview/fr-consejos-lote1-20261201",
+      "commit": "a04d5defb3582c1f0064118356d3dc111401ee09",
+      "staging_directory": "fr-qa-consejos-lote1-20261201",
+      "routes": [
+        "/fr/consejos/maletas-rio/",
+        "/fr/consejos/rodizio/",
+        "/fr/consejos/souvenirs/"
+      ],
+      "state": "draft/noindex",
+      "nav_corrected": true,
+      "visual_partial": "340 and 1363 CSS px; exact target sizes not available",
+      "runtime_language_stage": "es due directory prefix"
+    },
+    "blocked_routes": {
+      "/consejos/sol-calor/": "10 image refs return 401",
+      "/consejos/lluvia/": "7 image refs return 401"
+    },
+    "pages_newly_indexable_this_run": 0,
+    "google_indexation": "not checked"
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -197,6 +320,6 @@
     "fr_file_count": 175,
     "google_indexed": null,
     "new_public_urls_this_run": 0,
-    "note": "Sitemap/HTML presence is not GSC indexation or route-level translation QA"
+    "note": "Sitemap presence is not translation review or Google indexation; PR127 remains noindex draft, no production changes."
   }
 }

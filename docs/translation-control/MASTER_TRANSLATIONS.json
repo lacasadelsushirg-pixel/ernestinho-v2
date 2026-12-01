@@ -21,18 +21,18 @@
         "pt-BR": 1196,
         "en": 1196
       },
-      "checked": "2026-11-30"
+      "checked": "2026-12-01"
     },
     {
       "hostinger_path": "/fr/sitemap.xml",
       "url_count": 175,
       "unique_routes": 175,
-      "checked": "2026-11-30"
+      "checked": "2026-12-01"
     },
     {
       "hostinger_path": "/fr",
       "index_html_files": 175,
-      "checked": "2026-11-30"
+      "checked": "2026-12-01"
     }
   ],
   "route_prefixes": {
@@ -54,22 +54,22 @@
     "meaning": "presencia en sitemap; no equivale a traducción revisada ni indexación Google"
   },
   "google_indexed": null,
-  "gsc_last_checked": null,
+  "gsc_last_checked": "not checked",
   "production_refs": {
     "fr": "release/fr-public-initial-20261115",
     "legacy": "Hostinger root sitemap"
   },
   "last_reconciled": {
-    "control_head": "3ecb164bbe64155a305ee7b670045731e63c12a5",
+    "control_head": "054a639ff8cf10f0065c2444c5d5e24f9f6cf279",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "hostinger_fr_deploy": {
       "branch": "release/fr-public-initial-20261115",
       "directory": "fr"
     },
     "date": "2026-12-01",
-    "notes": "Reconciled PR35/PR26 source drift and current live source; no site files changed."
+    "notes": "Sitemaps vivos confirmados: raíz 3588 loc/1196 grupos ES-PT-BR-EN; /fr/sitemap.xml 175 rutas y /fr 175 HTML. PR127 contiene solo 3 previews noindex; no producción. Dos páginas hermanas bloqueadas por imágenes 401."
   },
-  "languages_content_qa": "not assessed for all routes; sitemap presence never implies translation completion or Google indexation",
+  "languages_content_qa": "not assessed globally; only 3 PR127 candidates statically checked and visually inspected partially in staging; 0 production route changes in this run",
   "routes": [
     {
       "canonical_route": "/",
@@ -1418,10 +1418,10 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "not_assessed"
+        "fr": "blocked_assets_401_not_publishable"
       },
       "fr_recovery": {
-        "status": "dictionary_recovered_source_drift_preview_pending",
+        "status": "blocked_cloudinary_401",
         "source_ref": "traduccion/consejos-fr-paralelo-20261110",
         "pr": 26,
         "source_blob_sha": "3d8ddf73c273d5fa4e3bd8ff0f7e7686f3c2f74d",
@@ -1434,7 +1434,11 @@
         "raw_key_spotcheck_note": "Dos cadenas comunes de marca/claim no aparecen como cadenas independientes en HTML actual; muestra preliminar, no DOM QA.",
         "content_qa": "not_assessed",
         "published": false,
-        "checked": "2026-12-01"
+        "checked": "2026-12-01",
+        "raw_key_spotcheck": "45/47",
+        "preserved_image_refs": 15,
+        "failed_head_image_refs": 7,
+        "production_file_changed": false
       }
     },
     {
@@ -1449,12 +1453,12 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "not_assessed"
+        "fr": "preview_partial_not_publishable_exact_responsive_and_dynamic_language_pending"
       },
       "fr_recovery": {
-        "status": "dictionary_recovered_source_drift_preview_pending",
+        "status": "pr127_draft_noindex_visual_partial_pending",
         "source_ref": "traduccion/consejos-fr-paralelo-20261110",
-        "pr": 26,
+        "pr": 127,
         "source_blob_sha": "b6d4b9d87b4ca1b4571b449ab137fcd3e1e88a4b",
         "hostinger_source_blob_sha": "682618cb4d5bad3e5e5c3d5ca3dbfbbe15668f7f",
         "exact_source_match": false,
@@ -1465,7 +1469,29 @@
         "raw_key_spotcheck_note": "Dos cadenas comunes de marca/claim no aparecen como cadenas independientes en HTML actual; muestra preliminar, no DOM QA.",
         "content_qa": "not_assessed",
         "published": false,
-        "checked": "2026-12-01"
+        "checked": "2026-12-01",
+        "raw_key_spotcheck": "49/51",
+        "current_source_translation_coverage": "all current source strings covered using route dictionary, common PR35 glossary, and manual supplements; output not editorially approved",
+        "preview_branch": "preview/fr-consejos-lote1-20261201",
+        "preview_commit": "a04d5defb3582c1f0064118356d3dc111401ee09",
+        "staging_directory": "fr-qa-consejos-lote1-20261201",
+        "preserved_image_refs": 6,
+        "failed_head_image_refs": 0,
+        "preserved_scripts": [
+          "/assets/js/site.js",
+          "/assets/js/bounce-integration.js"
+        ],
+        "canonical_hreflang_noindex_static_qa": "passed",
+        "navigation_links_fixed": "existing FR targets in live /fr tree",
+        "visual_viewports_css_px": [
+          340,
+          1363
+        ],
+        "exact_required_viewports_passed": false,
+        "dynamic_stage_language": "html lang becomes es because staging prefix is not /fr; FR route runtime not validated",
+        "staging_pages_loaded_in_browser": true,
+        "forms": "none on these pages",
+        "gsc_indexed": null
       }
     },
     {
@@ -1615,12 +1641,12 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "not_assessed"
+        "fr": "preview_partial_not_publishable_exact_responsive_and_dynamic_language_pending"
       },
       "fr_recovery": {
-        "status": "dictionary_recovered_source_drift_preview_pending",
+        "status": "pr127_draft_noindex_visual_partial_pending",
         "source_ref": "traduccion/consejos-fr-paralelo-20261110",
-        "pr": 26,
+        "pr": 127,
         "source_blob_sha": "b3ae12f8e944f8e93a7f0d26156791b8d223be83",
         "hostinger_source_blob_sha": "11d9421857657093f711e71adff1a05c51a88dfa",
         "exact_source_match": false,
@@ -1631,7 +1657,28 @@
         "raw_key_spotcheck_note": "Dos cadenas comunes de marca/claim no aparecen como cadenas independientes en HTML actual; muestra preliminar, no DOM QA.",
         "content_qa": "not_assessed",
         "published": false,
-        "checked": "2026-12-01"
+        "checked": "2026-12-01",
+        "raw_key_spotcheck": "33/35",
+        "current_source_translation_coverage": "all current source strings covered using route dictionary, common PR35 glossary, and manual supplements; output not editorially approved",
+        "preview_branch": "preview/fr-consejos-lote1-20261201",
+        "preview_commit": "a04d5defb3582c1f0064118356d3dc111401ee09",
+        "staging_directory": "fr-qa-consejos-lote1-20261201",
+        "preserved_image_refs": 4,
+        "failed_head_image_refs": 0,
+        "preserved_scripts": [
+          "/assets/js/site.js"
+        ],
+        "canonical_hreflang_noindex_static_qa": "passed",
+        "navigation_links_fixed": "existing FR targets in live /fr tree",
+        "visual_viewports_css_px": [
+          340,
+          1363
+        ],
+        "exact_required_viewports_passed": false,
+        "dynamic_stage_language": "html lang becomes es because staging prefix is not /fr; FR route runtime not validated",
+        "staging_pages_loaded_in_browser": true,
+        "forms": "none on these pages",
+        "gsc_indexed": null
       }
     },
     {
@@ -1676,10 +1723,10 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "not_assessed"
+        "fr": "blocked_assets_401_not_publishable"
       },
       "fr_recovery": {
-        "status": "dictionary_recovered_source_drift_preview_pending",
+        "status": "blocked_cloudinary_401",
         "source_ref": "traduccion/consejos-fr-paralelo-20261110",
         "pr": 26,
         "source_blob_sha": "34e68c0930deebdf716466f5bac39449c241db9e",
@@ -1692,7 +1739,11 @@
         "raw_key_spotcheck_note": "Dos cadenas comunes de marca/claim no aparecen como cadenas independientes en HTML actual; muestra preliminar, no DOM QA.",
         "content_qa": "not_assessed",
         "published": false,
-        "checked": "2026-12-01"
+        "checked": "2026-12-01",
+        "raw_key_spotcheck": "42/44",
+        "preserved_image_refs": 13,
+        "failed_head_image_refs": 10,
+        "production_file_changed": false
       }
     },
     {
@@ -1707,12 +1758,12 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "not_assessed"
+        "fr": "preview_partial_not_publishable_exact_responsive_and_dynamic_language_pending"
       },
       "fr_recovery": {
-        "status": "dictionary_recovered_source_drift_preview_pending",
+        "status": "pr127_draft_noindex_visual_partial_pending",
         "source_ref": "traduccion/consejos-fr-paralelo-20261110",
-        "pr": 26,
+        "pr": 127,
         "source_blob_sha": "3f713f69a0c57a6eb54f77d34bae0c576bb3d800",
         "hostinger_source_blob_sha": "07b25ebd89407f30f7ac0ab6e07fee1ba55dfc57",
         "exact_source_match": false,
@@ -1723,7 +1774,28 @@
         "raw_key_spotcheck_note": "Dos cadenas comunes de marca/claim no aparecen como cadenas independientes en HTML actual; muestra preliminar, no DOM QA.",
         "content_qa": "not_assessed",
         "published": false,
-        "checked": "2026-12-01"
+        "checked": "2026-12-01",
+        "raw_key_spotcheck": "35/37",
+        "current_source_translation_coverage": "all current source strings covered using route dictionary, common PR35 glossary, and manual supplements; output not editorially approved",
+        "preview_branch": "preview/fr-consejos-lote1-20261201",
+        "preview_commit": "a04d5defb3582c1f0064118356d3dc111401ee09",
+        "staging_directory": "fr-qa-consejos-lote1-20261201",
+        "preserved_image_refs": 4,
+        "failed_head_image_refs": 0,
+        "preserved_scripts": [
+          "/assets/js/site.js"
+        ],
+        "canonical_hreflang_noindex_static_qa": "passed",
+        "navigation_links_fixed": "existing FR targets in live /fr tree",
+        "visual_viewports_css_px": [
+          340,
+          1363
+        ],
+        "exact_required_viewports_passed": false,
+        "dynamic_stage_language": "html lang becomes es because staging prefix is not /fr; FR route runtime not validated",
+        "staging_pages_loaded_in_browser": true,
+        "forms": "none on these pages",
+        "gsc_indexed": null
       }
     },
     {

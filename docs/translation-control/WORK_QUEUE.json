@@ -95,8 +95,8 @@
         125,
         126
       ],
-      "status": "25 diccionarios PR26 recuperados; 3 rutas ya públicas; 5 nuevas candidatas con muestra de claves positiva, hash fuente distinto y preview pendiente",
-      "action": "Siguiente lote: /consejos/maletas-rio/, /consejos/rodizio/, /consejos/souvenirs/, /consejos/sol-calor/ y /consejos/lluvia/. Diccionarios muestran coincidencia textual preliminar; hash actual distinto. Generar preview noindex desde Hostinger actual, comprobar cobertura DOM completa, fotos, enlaces, scripts/formulario y vistas 390/1440 antes de hacer indexable. No duplicar /revisar-alojamiento/, /electricidad-adaptadores/ ni /errores-rio/.",
+      "status": "3 páginas recuperadas en PR #127 draft/staging noindex; 2 rutas bloqueadas por Cloudinary 401; promoción de las 3 pendientes de responsive exacto y runtime dinámico",
+      "action": "Mantener #127 draft/noindex. Faltan QA exacta a 390 y 1440 px y validar html lang=fr bajo ruta /fr real (el prefijo del staging produce lang=es). Los menús ya enlazan Inicio/Guía/Experiencias/Transportes/Hospedaje/Consejos FR; otras secciones no publicadas siguen apuntando a ES con aviso. No promover mientras falten pruebas esenciales. Recuperar originales de imágenes para sol-calor y lluvia sin quitar referencias. Después avanzar /consejos/seguro-viaje/ y /consejos/estado-del-mar-playas/ con fuentes actuales y validación de assets; no repetir las tres páginas de PR127.",
       "recovered_candidates": [
         {
           "route": "/consejos/maletas-rio/",
@@ -105,7 +105,8 @@
           "hostinger_hash": "682618cb4d5bad3e5e5c3d5ca3dbfbbe15668f7f",
           "hash_match": false,
           "raw_key_spotcheck": "49/51",
-          "status": "preview_pending_noindex"
+          "status": "pr127_draft_noindex_staging_visual_partial",
+          "preview_commit": "a04d5defb3582c1f0064118356d3dc111401ee09"
         },
         {
           "route": "/consejos/rodizio/",
@@ -114,7 +115,8 @@
           "hostinger_hash": "11d9421857657093f711e71adff1a05c51a88dfa",
           "hash_match": false,
           "raw_key_spotcheck": "33/35",
-          "status": "preview_pending_noindex"
+          "status": "pr127_draft_noindex_staging_visual_partial",
+          "preview_commit": "a04d5defb3582c1f0064118356d3dc111401ee09"
         },
         {
           "route": "/consejos/souvenirs/",
@@ -123,7 +125,8 @@
           "hostinger_hash": "07b25ebd89407f30f7ac0ab6e07fee1ba55dfc57",
           "hash_match": false,
           "raw_key_spotcheck": "35/37",
-          "status": "preview_pending_noindex"
+          "status": "pr127_draft_noindex_staging_visual_partial",
+          "preview_commit": "a04d5defb3582c1f0064118356d3dc111401ee09"
         },
         {
           "route": "/consejos/sol-calor/",
@@ -132,7 +135,10 @@
           "hostinger_hash": "b56390e7a8d76d444a21fdab5c0a2432c5a2af89",
           "hash_match": false,
           "raw_key_spotcheck": "42/44",
-          "status": "preview_pending_noindex"
+          "status": "blocked_cloudinary_401_no_refs_removed",
+          "preview_commit": null,
+          "failed_head_images": 10,
+          "image_refs": 13
         },
         {
           "route": "/consejos/lluvia/",
@@ -141,9 +147,27 @@
           "hostinger_hash": "f7ce4c2f7798b67fa67c149c7b9b17e57322685d",
           "hash_match": false,
           "raw_key_spotcheck": "45/47",
-          "status": "preview_pending_noindex"
+          "status": "blocked_cloudinary_401_no_refs_removed",
+          "preview_commit": null,
+          "failed_head_images": 7,
+          "image_refs": 15
         }
-      ]
+      ],
+      "preview": {
+        "pr": 127,
+        "branch": "preview/fr-consejos-lote1-20261201",
+        "commit": "a04d5defb3582c1f0064118356d3dc111401ee09",
+        "staging_directory": "fr-qa-consejos-lote1-20261201",
+        "routes": [
+          "/consejos/maletas-rio/",
+          "/consejos/rodizio/",
+          "/consejos/souvenirs/"
+        ],
+        "base_production": "4126658edd859d5fc67d0b5023841316360bf8b3",
+        "production_changes": 0,
+        "robots": "noindex,follow",
+        "sitemap_entries_added": 0
+      }
     },
     {
       "section": "experiencias",
@@ -199,16 +223,26 @@
       "action": "siguiente después"
     }
   ],
-  "target_batch": "5 rutas estáticas FR de Consejos recuperadas; construir preview noindex desde fuente Hostinger actual. Requiere cobertura completa de DOM, assets, navegación/formularios, responsive 390/1440, canonical/hreflang, HTTP, sitemap y robots antes de promocionar.",
+  "target_batch": "Finalizar QA de PR #127 con viewport real 390/1440 y runtime lang=fr bajo /fr; si el staging por prefijo no lo permite, conservarlo draft/noindex y avanzar en paralelo /consejos/seguro-viaje/ y /consejos/estado-del-mar-playas/ desde fuentes actuales. No tocar sol-calor/lluvia hasta recuperar assets 401.",
   "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push.",
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "control_branch_head_before": "3ecb164bbe64155a305ee7b670045731e63c12a5",
+    "control_branch_head_before": "054a639ff8cf10f0065c2444c5d5e24f9f6cf279",
     "production_branch_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+    "preview_branch_head": "a04d5defb3582c1f0064118356d3dc111401ee09",
+    "pr": 127,
+    "pr_state": "open draft",
     "hostinger_git_fr": {
       "branch": "release/fr-public-initial-20261115",
-      "directory": "fr"
+      "directory": "fr",
+      "production_updated": false
+    },
+    "hostinger_staging": {
+      "directory": "fr-qa-consejos-lote1-20261201",
+      "branch": "preview/fr-consejos-lote1-20261201",
+      "deploy_success": true,
+      "three_routes_loaded": true
     },
     "route_inventory": {
       "canonical_routes": 1196,
@@ -220,33 +254,36 @@
       "fr_sitemap_coverage_percent": 14.63,
       "gsc_indexation": "not checked"
     },
-    "checked_pr35_routes": [
-      "/gastronomia/coisas-de-bamba/",
-      "/gastronomia/iraja-redux/",
-      "/gastronomia/kurt-leblon/",
-      "/gastronomia/oteque/",
-      "/gastronomia/plage-cafe/",
-      "/gastronomia/talho-capixaba-ipanema/",
-      "/gastronomia/adega-da-velha/"
-    ],
-    "checked_pr26_routes": [
-      "/consejos/revisar-alojamiento/",
-      "/consejos/electricidad-adaptadores/",
+    "pr127_routes": [
       "/consejos/maletas-rio/",
       "/consejos/rodizio/",
-      "/consejos/souvenirs/",
-      "/consejos/seguro-viaje/",
-      "/consejos/sol-calor/",
-      "/consejos/lluvia/",
-      "/consejos/estado-del-mar-playas/",
-      "/consejos/errores-rio/"
+      "/consejos/souvenirs/"
     ],
+    "prepared_noindex": 3,
+    "production_published": 0,
+    "indexable_added": 0,
+    "blocked_assets": {
+      "/consejos/sol-calor/": 10,
+      "/consejos/lluvia/": 7
+    },
+    "visual_qa": {
+      "remote_viewport": 340,
+      "desktop_viewport": 1363,
+      "required": [
+        390,
+        1440
+      ],
+      "required_exact_sizes_verified": false,
+      "runtime_lang_on_staging": "es due staging prefix; public /fr runtime not verified"
+    },
     "findings": [
-      "PR35: 7/7 reviewed source snapshots match the manifest, but 0/7 current Hostinger sources match; current files are longer.",
-      "PR26: 10 routes checked; /revisar-alojamiento/, /electricidad-adaptadores/ and /errores-rio/ already public; 5 new candidates have preliminary raw key matches (two common strings absent), but source hashes differ.",
-      "Current site.js has a data-ec-fr-page static branch that exits before normal language/widget initialization; previews need explicit selector and assistant fallback QA."
+      "Static checks passed for the three candidate pages: lang=fr in source, canonical unique, 5 hreflang, noindex, all current translated strings covered; images/scripts preserved.",
+      "Navigation rewrites to existing published FR targets; Shopping, Café Rio and Búzios remain on Spanish routes with availability notice.",
+      "Browser showed three French page titles/texts and the selector in French on isolated staging.",
+      "Staging runtime changes html lang to es because the staging directory prefix is not /fr; this cannot validate the public /fr runtime.",
+      "Responsive exact 390/1440 unavailable: only 340 and 1363 CSS pixel views."
     ],
     "new_site_routes_published": 0,
-    "blocker": "Local build/preview environment unavailable during this cycle; no HTML generated or deployed. Route content_qa remains not_assessed."
+    "blocker": "Essential viewport and public-route dynamic language QA incomplete; retain PR draft/noindex. Two candidate routes have Cloudinary image HTTP 401."
   }
 }
