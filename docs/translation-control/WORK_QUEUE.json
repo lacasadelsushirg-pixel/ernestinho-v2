@@ -373,7 +373,7 @@
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T21:45:00Z",
+    "checked_at_utc": "2026-12-01T21:44:49Z",
     "control_head_before": "c2ec975f48479f0d9b18b79350de1c562013c2a1",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "event": "boa-praca-leblon-source_recovery_manual_draft",
@@ -394,7 +394,16 @@
     "fr_file_missing": true,
     "html_generated": false,
     "production_changed": false,
-    "blocker": "Nested staging detects Spanish; canonical /fr runtime, shared UI, form, images and responsive QA still pending."
+    "blocker": "Nested staging detects Spanish; canonical /fr runtime, shared UI, form, images and responsive QA still pending.",
+    "run_totals": {
+      "source_routes_reconciled": 3,
+      "manual_draft_pairs_added": 28,
+      "prepared_pages": 0,
+      "published_urls": 0,
+      "indexable_urls": 0,
+      "production_changed": false
+    },
+    "next": "Finish remaining shared UI and route mapping for /vida-nocturna/boa-praca-leblon/ using approved common memory where available. Keep drafts unapproved and do not generate/deploy without canonical /fr runtime QA."
   },
   "next": "/vida-nocturna/boa-praca-leblon/: resume shared UI reuse/translation from approved memory and complete route mapping. Do not render or deploy while canonical /fr runtime QA is blocked.",
   "root_deploy_blocker": {
