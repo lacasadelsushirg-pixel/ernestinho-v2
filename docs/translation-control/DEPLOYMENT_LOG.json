@@ -485,6 +485,83 @@
       "indexable_added": 0,
       "gsc_indexed_added": null,
       "note": "Updated durable records only; no production files, pages, sitemap, or robots directives changed."
+    },
+    {
+      "event": "scheduled-run-lodging-live-state-and-pr26-triage",
+      "date": "2026-12-01",
+      "checked_at_utc": "2026-12-01T08:41:16Z",
+      "control_head_before": "09308c0a31de7c67993fea7e116bfcd130b11eaa",
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "pr94": {
+        "state": "open",
+        "draft": false,
+        "head": "21d939d608723a8caa86fd817e900f374c750842",
+        "base": "revision/rendimiento-traducciones-81a904c",
+        "mergeable": true,
+        "whole_pr_merged": false
+      },
+      "hostinger_git_target": {
+        "branch": "release/fr-public-initial-20261115",
+        "directory": "fr",
+        "unchanged": true
+      },
+      "sitemaps": {
+        "root_total": 3588,
+        "es": 1196,
+        "pt_BR": 1196,
+        "en": 1196,
+        "canonical_routes": 1196,
+        "fr_total": 175,
+        "fr_sitemap_percent": 14.63,
+        "percent_scope": "FR sitemap presence only; not translation completeness or Google indexing"
+      },
+      "hospitality": {
+        "new_pages": 0,
+        "ap1008": {
+          "already_live": true,
+          "sitemap": true,
+          "robots": "index,follow",
+          "photos_loaded": "15/15",
+          "viewport": "340px; document 337px; no overflow",
+          "release_branch_file_present": false,
+          "pr94_target_blob_sha": "c2ed5dcb00461712b52277f81478a6d1f0c1baad",
+          "hostinger_equals_pr94": true
+        },
+        "casa_candida": {
+          "already_live": true,
+          "sitemap": true,
+          "robots": "index,follow",
+          "photos_loaded": "11/11",
+          "viewport": "340px; document 337px; no overflow",
+          "release_branch_file_present": false,
+          "pr94_target_blob_sha": "ec4196f1192b62a094a16bf8dfa0bcc17ca68d83",
+          "pr94_target_robots": "noindex,nofollow",
+          "pr94_target_photo_refs": 15,
+          "hostinger_live_photo_count": 11,
+          "hostinger_equals_pr94": false
+        },
+        "casa_nata_venti": {
+          "robots": "index,follow",
+          "sitemap": true,
+          "visual_qa_pending": true
+        }
+      },
+      "pr26_atardeceres": {
+        "fr_sitemap": false,
+        "source_manifest_sha": "ef7c1c2b634e338d80fadd745f6d35abc70dec79",
+        "revision_source_sha_matches": true,
+        "hostinger_html_chars": 28338,
+        "revision_html_chars": 4978,
+        "dictionary_entries": 25,
+        "main_text_coverage": "incomplete",
+        "generated": false,
+        "published": false
+      },
+      "production_urls_added": 0,
+      "indexable_added": 0,
+      "gsc": "not checked",
+      "http_numeric_status": "not captured",
+      "next": "Do not merge PR94 whole; reconcile only live-compatible files or proceed to next missing route after complete content/runtime QA."
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
@@ -492,9 +569,10 @@
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T07:48:32Z",
-    "control_head_before": "fe50edf5d4553f78bb5abd86353d89aedf012971",
+    "checked_at_utc": "2026-12-01T08:41:16Z",
+    "control_head_before": "09308c0a31de7c67993fea7e116bfcd130b11eaa",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+    "pr94_head": "21d939d608723a8caa86fd817e900f374c750842",
     "pr": null,
     "hostinger": {
       "production_branch": "release/fr-public-initial-20261115",
@@ -510,19 +588,24 @@
     },
     "production_urls_added": 0,
     "indexable_added": 0,
-    "ap805_gallery": "26/26 photos individually loaded, natural size 1200x1600; viewport 340/337 no overflow; exact 390/1440 not checked",
-    "babbo_osteria": "already live, index/follow, canonical self, five hreflang, present in FR sitemap; no new publication",
-    "pr120": "draft/noindex; factual blocker",
-    "gastronomy_recovery": "7 PR35 routes checked; source drift/current components prevent safe rendering",
+    "existing_live_routes_verified": [
+      "/fr/hospedaje/1008/",
+      "/fr/hospedaje/casa-candida/"
+    ],
+    "ap1008": "index/follow, self canonical, five hreflang, 15/15 photos, no overflow at 340px; release file absent",
+    "casa_candida": "index/follow, self canonical, five hreflang, 11/11 photos, no overflow at 340px; live differs from PR94 noindex target and release file absent",
+    "casa_nata_venti": "index/follow and sitemap present by Hostinger HTML/sitemap; visual QA pending",
+    "pr26_atardeceres": "25-key dictionary incomplete for live main body; not generated",
     "gsc": "not checked",
     "http_numeric_status": "not captured",
     "production_unchanged": true,
-    "next": "identify missing FR route with current matching source and widget/form-safe QA",
+    "next": "Visually reconcile remaining lodging routes and then select a genuinely missing FR route with complete current source/runtime coverage",
     "control_doc_commits": {
-      "docs/translation-control/MASTER_TRANSLATIONS.json": "7c05133c4b06428625b7ba8fae2cfcef0626c061",
-      "docs/translation-control/TRANSLATION_MEMORY.json": "19932fdda383efb046af0276c18faaa5e41ea5ed",
-      "docs/translation-control/WORK_QUEUE.json": "3f1cdb89ecc7d241e3b2bbeeacb654e7a74864af"
-    }
+      "docs/translation-control/MASTER_TRANSLATIONS.json": "8ca77c1bb61c6e126f385ee1747e1ceb104e8d02",
+      "docs/translation-control/TRANSLATION_MEMORY.json": "976ac826147b66a20be4c7899a47d09166edca4b",
+      "docs/translation-control/WORK_QUEUE.json": "aa1dec4b1a9ec432422ab96fc161daa9d5c7187e"
+    },
+    "control_head_before_deployment_log": "aa1dec4b1a9ec432422ab96fc161daa9d5c7187e"
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -536,7 +619,7 @@
     "fr_file_count": null,
     "google_indexed": null,
     "new_public_urls_this_run": 0,
-    "note": "Sitemap presence is not translation coverage or Google indexation; the number of HTML files in /fr was not recounted in this run.",
+    "note": "Sitemap presence is not translation completeness or Google indexation; HTML file count not separately recounted.",
     "new_indexable_urls_this_run": 0
   }
 }
