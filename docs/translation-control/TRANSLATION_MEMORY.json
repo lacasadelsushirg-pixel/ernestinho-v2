@@ -1465,6 +1465,291 @@
       "page_generated": false,
       "published": false,
       "gsc_indexed": null
+    },
+    {
+      "route": "/gastronomia/iraja-redux/",
+      "language": "fr",
+      "status": "recovered_pr35_dictionary_current_source_strings_covered_memory_only_not_approved",
+      "translation_origin": {
+        "pr": 35,
+        "branch": "work/france-continue-20261114",
+        "dictionary_path": "assets/js/translations/fr/gastronomia-iraja-redux-paralelo.json",
+        "dictionary_blob": "ba73c9b252ebd1cb8318279c884296cbc36ca7ba",
+        "dictionary_entries": 62,
+        "literal_key_matches": 61,
+        "editorial_review": "not claimed"
+      },
+      "source_hostinger_chars": 39271,
+      "source_hostinger_sha256": "8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1",
+      "old_pr35_source_chars": 21673,
+      "source_drift": true,
+      "visible_text_nodes_unique": 87,
+      "unmapped_translatable_nodes": 0,
+      "protected_untranslated_literals": [
+        "Búzios",
+        "PT-BR",
+        "ERNESTINHO/CARIOCA",
+        "Carioc-IA"
+      ],
+      "image_refs": 10,
+      "form_count": 1,
+      "iframe_count": 1,
+      "carioc_ia_markers": 30,
+      "whatsapp": true,
+      "draft_pairs": [
+        {
+          "es": "Irajá Redux: guía completa | Ernestinho Carioca",
+          "fr": "Irajá Redux : guide complet | Ernestinho Carioca"
+        },
+        {
+          "es": "Guía editorial de Irajá Redux: identidad, historia, recomendaciones, horarios, transporte y mapa en Río.",
+          "fr": "Guide éditorial d’Irajá Redux : identité, histoire, conseils, horaires, transports et carte à Rio."
+        },
+        {
+          "es": "Ernestinho Carioca — Río en tu mano",
+          "fr": "Ernestinho Carioca — Rio à portée de main"
+        },
+        {
+          "es": "← Volver a Gastronomía",
+          "fr": "← Retour à la gastronomie"
+        },
+        {
+          "es": "Ernestinho Carioca · Botafogo",
+          "fr": "Ernestinho Carioca · Botafogo"
+        },
+        {
+          "es": "Irajá Redux",
+          "fr": "Irajá Redux"
+        },
+        {
+          "es": "Cocina brasileña contemporánea en formato de centro comercial, con memoria y lenguaje actual.",
+          "fr": "Cuisine brésilienne contemporaine au cœur d’un centre commercial, entre mémoire et expression actuelle."
+        },
+        {
+          "es": "Identidad y ambiente visual",
+          "fr": "Identité et ambiance"
+        },
+        {
+          "es": "Irajá Redux mezcla referencias nostálgicas con un ambiente actual. Las fotos muestran una sala informal y platos que buscan sorprender sin perder cercanía.",
+          "fr": "Irajá Redux mêle des références nostalgiques à une ambiance actuelle. Les photos montrent une salle décontractée et des plats qui surprennent tout en restant accessibles."
+        },
+        {
+          "es": "Fotografía 1 de Irajá Redux.",
+          "fr": "Irajá Redux — photo 1."
+        },
+        {
+          "es": "Historia y propuesta",
+          "fr": "Histoire et formule"
+        },
+        {
+          "es": "La casa lleva al RioSul parte del repertorio del Irajá original, reinterpretado para un espacio de centro comercial y un público diverso.",
+          "fr": "L’établissement reprend au RioSul une partie du répertoire de l’Irajá d’origine, réinterprété pour un centre commercial et un public varié."
+        },
+        {
+          "es": "Conviene confirmar horarios, carta y disponibilidad antes de ir.",
+          "fr": "Vérifiez les horaires, la carte et les disponibilités avant de partir."
+        },
+        {
+          "es": "Fotografía 2 de Irajá Redux.",
+          "fr": "Irajá Redux — photo 2."
+        },
+        {
+          "es": "Mi lectura personal como Ernestinho",
+          "fr": "Mon avis d’Ernestinho"
+        },
+        {
+          "es": "Yo lo elegiría cuando quiero una comida brasileña contemporánea con logística fácil, especialmente en un día de compras o lluvia.",
+          "fr": "Je le choisirais pour découvrir une cuisine brésilienne contemporaine dans un cadre pratique, surtout un jour de shopping ou de pluie."
+        },
+        {
+          "es": "Qué pedir y por qué",
+          "fr": "Que commander et pourquoi"
+        },
+        {
+          "es": "Preguntaría por los platos de identidad del grupo Irajá y escogería una entrada para compartir. El menú ejecutivo puede ser la puerta de entrada más práctica.",
+          "fr": "Je demanderais quels plats représentent le mieux le groupe Irajá et choisirais une entrée à partager. Le menu du midi peut être la formule la plus pratique pour une première visite."
+        },
+        {
+          "es": "Fotografía 3 de Irajá Redux.",
+          "fr": "Irajá Redux — photo 3."
+        },
+        {
+          "es": "Experiencia según el momento del día",
+          "fr": "L’expérience selon l’heure"
+        },
+        {
+          "es": "El almuerzo concentra familias y visitantes del centro comercial; la tarde es cómoda para una pausa. La cena permite más calma, pero depende del horario del centro comercial.",
+          "fr": "Le déjeuner attire familles et visiteurs du centre commercial ; l’après-midi convient à une pause. Le dîner est plus tranquille, selon les horaires du centre commercial."
+        },
+        {
+          "es": "Fotografía 4 de Irajá Redux.",
+          "fr": "Irajá Redux — photo 4."
+        },
+        {
+          "es": "Mi consejo específico",
+          "fr": "Mon conseil sur place"
+        },
+        {
+          "es": "Yo confirmaría el piso, el local y el cierre del centro comercial antes de ir. La dirección del restaurante no debe confundirse con el Irajá de Leblon.",
+          "fr": "Je vérifierais l’étage, l’emplacement du restaurant et les horaires de fermeture du centre commercial avant de partir. Ne confondez pas cette adresse avec l’Irajá de Leblon."
+        },
+        {
+          "es": "Si eliges Irajá Redux, comprueba el centro comercial, el piso y el local exacto antes de salir. Pregunta por el menú vigente y por las preparaciones disponibles en el turno elegido, porque una misma carta puede cambiar entre almuerzo y cena.",
+          "fr": "Si vous choisissez Irajá Redux, vérifiez le centre commercial, l’étage et l’emplacement exact avant de partir. Consultez le menu en vigueur et les plats proposés au service choisi, car l’offre peut varier entre le déjeuner et le dîner."
+        },
+        {
+          "es": "Qué combinar cerca",
+          "fr": "Que faire à proximité ?"
+        },
+        {
+          "es": "Combinaría la comida con las tiendas del RioSul o con la Praia de Botafogo, según el clima y el tiempo disponible.",
+          "fr": "Je combinerais le repas avec les boutiques du RioSul ou une promenade à Praia de Botafogo, selon la météo et le temps disponible."
+        },
+        {
+          "es": "Esta comida se puede sumar a una jornada de compras o paseo por el entorno. Verifica los horarios tanto del restaurante como del edificio que lo alberga: no siempre coinciden.",
+          "fr": "Ce repas peut s’intégrer à une journée de shopping ou de promenade dans le quartier. Vérifiez les horaires du restaurant et ceux du centre qui l’abrite : ils ne coïncident pas toujours."
+        },
+        {
+          "es": "Información práctica",
+          "fr": "Informations pratiques"
+        },
+        {
+          "es": "Dirección",
+          "fr": "Adresse"
+        },
+        {
+          "es": "Shopping RioSul, Avenida Lauro Sodré, 445 — Botafogo",
+          "fr": "Shopping RioSul, Avenida Lauro Sodré, 445 — Botafogo"
+        },
+        {
+          "es": "Barrio y zona",
+          "fr": "Quartier et secteur"
+        },
+        {
+          "es": "Horarios",
+          "fr": "Horaires"
+        },
+        {
+          "es": "Conviene confirmar horarios y último pedido.",
+          "fr": "Vérifiez les horaires et l’heure de la dernière commande."
+        },
+        {
+          "es": "Precios",
+          "fr": "Tarifs"
+        },
+        {
+          "es": "Consultar carta vigente.",
+          "fr": "Consultez la carte actuelle."
+        },
+        {
+          "es": "Tipo de servicio",
+          "fr": "Type de service"
+        },
+        {
+          "es": "Contacto",
+          "fr": "Contacto"
+        },
+        {
+          "es": "Sitio y redes oficiales del restaurante.",
+          "fr": "Site et réseaux officiels du restaurant."
+        },
+        {
+          "es": "Reservas",
+          "fr": "Réservations"
+        },
+        {
+          "es": "Confirmar según día y tamaño del grupo.",
+          "fr": "À confirmer selon le jour et la taille du groupe."
+        },
+        {
+          "es": "Accesibilidad",
+          "fr": "Accessibilité"
+        },
+        {
+          "es": "Accesibilidad no verificada.",
+          "fr": "Accessibilité à vérifier."
+        },
+        {
+          "es": "Transporte",
+          "fr": "Transporte"
+        },
+        {
+          "es": "Metro, autobús, taxi o aplicación según ubicación.",
+          "fr": "Métro, bus, taxi ou application selon votre point de départ."
+        },
+        {
+          "es": "🌐 Sitio oficial",
+          "fr": "🌐 Site officiel"
+        },
+        {
+          "es": "🗺️ Google Maps",
+          "fr": "🗺️ Google Maps"
+        },
+        {
+          "es": "🚗 Waze",
+          "fr": "🚗 Waze"
+        },
+        {
+          "es": "Fotografía 5 de Irajá Redux.",
+          "fr": "Irajá Redux — photo 5."
+        },
+        {
+          "es": "Cómo llegar y mapa",
+          "fr": "Accès et carte"
+        },
+        {
+          "es": "El local está dentro del RioSul, Avenida Lauro Sodré, 445, Botafogo. Usa taxi, autobús o metro Botafogo con conexión; confirma el piso.",
+          "fr": "Le restaurant se trouve dans le RioSul, Avenida Lauro Sodré, 445, Botafogo. Taxi, bus ou métro jusqu’à Botafogo avec correspondance sont possibles ; vérifiez l’étage."
+        },
+        {
+          "es": "Mapa de Irajá Redux",
+          "fr": "Carte d’Irajá Redux"
+        },
+        {
+          "es": "Galería completa",
+          "fr": "Galerie complète"
+        },
+        {
+          "es": "Galería completa de Irajá Redux.",
+          "fr": "Galerie complète d’Irajá Redux."
+        },
+        {
+          "es": "Fotografía 6 de Irajá Redux.",
+          "fr": "Irajá Redux — photo 6."
+        },
+        {
+          "es": "Notas adicionales de la guía V2",
+          "fr": "Notes complémentaires du guide V2"
+        },
+        {
+          "es": "Recetas contemporáneas y uno de los postres de chocolate más famosos del barrio.",
+          "fr": "Recettes contemporaines et l’un des desserts au chocolat les plus célèbres du quartier."
+        },
+        {
+          "es": "Esta síntesis procede de la ficha editorial recuperada para Irajá Redux. Sirve como orientación inicial sobre el tipo de lugar; no sustituye la carta ni confirma la operación actual.",
+          "fr": "Cette synthèse reprend la fiche éditoriale récupérée d’Irajá Redux. Elle donne un premier aperçu de l’établissement, sans remplacer son menu ni confirmer son activité actuelle."
+        },
+        {
+          "es": "El barrio, las categorías y el rango de precio reflejan el registro disponible y pueden haber cambiado. Confirma dirección exacta, horarios, carta, valores y necesidad de reserva en los canales actuales del establecimiento.",
+          "fr": "Le quartier, les catégories et les prix correspondent aux informations relevées à l’époque et peuvent avoir changé. Vérifiez l’adresse exacte, les horaires, la carte, les tarifs et la réservation auprès des canaux actuels du restaurant."
+        },
+        {
+          "es": "Información adicional conservada de la ficha V2",
+          "fr": "Informations complémentaires de la fiche V2"
+        },
+        {
+          "es": "Brasileña contemporánea",
+          "fr": "Cuisine brésilienne contemporaine"
+        }
+      ],
+      "reused_shared_ui_memory_from": [
+        "/gastronomia/oteque/",
+        "/gastronomia/coisas-de-bamba/"
+      ],
+      "page_generated": false,
+      "published": false,
+      "gsc_indexed": null,
+      "note": "Recovered dictionary key-value strings matching current source only; not editorially approved. Dynamic UI, metadata, assets, links and responsive QA pending."
     }
   ],
   "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive. Hostinger and GitHub source hashes must match before promoting; current route exists does not imply content is translation-complete.",
@@ -1738,5 +2023,5 @@
       "status": "source_recovered_and_14_FR_strings_drafted_no_page"
     }
   ],
-  "execution_note": "2026-12-01: recovered current Hostinger Coisas de Bamba (46,546 chars; SHA-256 af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59) before translation. Reused 37 matching draft UI strings from Oteque memory plus one manually drafted Cadastur line; PR35 dictionary has 60 entries and 59 literal matches. No HTML generated or published; draft only."
+  "execution_note": "2026-12-01: Irajá Redux source recovered from Hostinger (39271 chars; SHA-256 8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1); PR35 dictionary 62 entries, 61 literal source matches; saved 61 recovered pairs with provenance; 87 visible text nodes mapped, with proper nouns retained. No HTML/deployment; draft only."
 }
