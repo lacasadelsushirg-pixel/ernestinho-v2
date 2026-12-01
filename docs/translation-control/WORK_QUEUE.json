@@ -402,11 +402,12 @@
       "whatsapp": true
     },
     "fr_state": {
-      "file_http_422_missing": true,
       "sitemap_count": 175,
       "route_in_sitemap": false,
       "matching_pr": false,
-      "matching_branch": false
+      "matching_branch": false,
+      "hostinger_file_api_missing_response": true,
+      "website_route_http_status": "not tested"
     },
     "outcome": {
       "html_generated": false,
