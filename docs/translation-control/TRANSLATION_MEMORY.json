@@ -212,7 +212,26 @@
         "exact_match": false,
         "note": "La ficha FR ya contiene la galería; no copiar el HTML fuente antiguo."
       },
-      "gsc_indexed": null
+      "gsc_indexed": null,
+      "live_qa": {
+        "date": "2026-12-01",
+        "url": "https://www.ernestinhocarioca.com.br/fr/hospedaje/805/",
+        "lang": "fr",
+        "robots": "index,follow",
+        "canonical": "self",
+        "hreflang_count": 5,
+        "viewport_css_px": 340,
+        "document_width_px": 337,
+        "photo_counter_seen": "2 sur 26",
+        "images_loaded_tested": [
+          "1/26",
+          "2/26"
+        ],
+        "next_button": "works",
+        "availability_cta": "WhatsApp link visible",
+        "gsc_indexed": null,
+        "http_status": null
+      }
     },
     {
       "route": "/hospedaje/1008/",
@@ -246,7 +265,23 @@
         "wrong_folder": "AP 1221",
         "action": "do not promote PR94 AP1008 data; current FR page keeps 15 verified AP1008 refs; verify any additional originals before update"
       },
-      "gsc_indexed": null
+      "gsc_indexed": null,
+      "live_qa": {
+        "date": "2026-12-01",
+        "url": "https://www.ernestinhocarioca.com.br/fr/hospedaje/1008/",
+        "lang": "fr",
+        "robots": "index,follow",
+        "canonical": "self",
+        "hreflang_count": 5,
+        "viewport_css_px": 340,
+        "document_width_px": 337,
+        "photo_counter_seen": "15 sur 15",
+        "images_loaded_tested": "15/15",
+        "next_button": "works; all 15 images loaded",
+        "availability_cta": "WhatsApp link visible",
+        "gsc_indexed": null,
+        "http_status": null
+      }
     },
     {
       "route": "/consejos/revisar-alojamiento/",
@@ -707,27 +742,44 @@
   ],
   "execution_note": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T05:24:57Z",
-    "pr127_head": "a04d5defb3582c1f0064118356d3dc111401ee09",
+    "checked_at_utc": "2026-12-01T06:28:45Z",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "runtime_validation": {
-      "routes": [
-        "/consejos/maletas-rio/",
-        "/consejos/rodizio/",
-        "/consejos/souvenirs/"
-      ],
-      "visible_french_copy": true,
-      "canonical_public_fr": true,
-      "robots_noindex": true,
-      "lang_on_staging": "es due staging prefix",
-      "viewport_css_px": 340,
-      "exact_required_sizes": false,
-      "image_state": "some images loaded; lazy/empty-src items remain unresolved",
-      "form_count": 1,
-      "production_changed": false
-    },
+    "control_head_before": "09cc2f931dc3be4dcc1836a65836ab2dd48a3ccc",
+    "staging_pr127": "unchanged draft/noindex; no production promotion",
     "new_pages_published": 0,
     "new_pages_indexable": 0,
-    "gsc": "not checked"
+    "live_reference_runtime": {
+      "route": "/fr/consejos/electricidad-adaptadores/",
+      "lang": "fr",
+      "robots": "index,follow",
+      "canonical_self": true,
+      "hreflang_count": 5,
+      "viewport_css_px": 340,
+      "horizontal_overflow": false
+    },
+    "live_hospedaje_qa": {
+      "routes": [
+        "/fr/hospedaje/805/",
+        "/fr/hospedaje/1008/"
+      ],
+      "lang": "fr",
+      "robots": "index,follow",
+      "canonical_self": true,
+      "hreflang_count": 5,
+      "viewport_css_px": 340,
+      "overflow": false,
+      "ap805_gallery": "2/26 images tested and loaded; next button advances",
+      "ap1008_gallery": "all 15/15 images loaded and navigated",
+      "gsc": "not checked",
+      "http_status": "not instrumented"
+    },
+    "sitemaps": {
+      "es": 1196,
+      "pt_BR": 1196,
+      "en": 1196,
+      "fr": 175,
+      "fr_coverage": 14.63
+    },
+    "unresolved": "PR127 exact 390/1440 visual requirements and image placeholders on staging. Other PR26 candidates remain subject to source/asset/fact checks."
   }
 }
