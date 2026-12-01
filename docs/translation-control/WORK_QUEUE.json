@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "priority": [
+    {
+      "section": "hospedaje",
+      "prs": [
+        94,
+        120
+      ],
+      "action": "restore galleries from originals; skip blocked Studio 1/1 and continue"
+    },
+    {
+      "section": "gastronomia",
+      "prs": [
+        35,
+        37,
+        36,
+        40
+      ]
+    },
+    {
+      "section": "vida-nocturna",
+      "prs": [
+        17,
+        23
+      ]
+    },
+    {
+      "section": "consejos",
+      "prs": [
+        26,
+        125
+      ]
+    },
+    {
+      "section": "experiencias",
+      "prs": [
+        48,
+        66
+      ]
+    },
+    {
+      "section": "compras",
+      "prs": [
+        29,
+        32
+      ]
+    },
+    {
+      "section": "cultura",
+      "prs": [
+        31,
+        32
+      ]
+    },
+    {
+      "section": "guia",
+      "prs": [
+        25,
+        32,
+        94
+      ]
+    },
+    {
+      "section": "transportes",
+      "prs": [
+        27
+      ]
+    },
+    {
+      "section": "otros destinos",
+      "prs": [
+        22
+      ]
+    }
+  ],
+  "target_batch": "10-30 existing candidates when safe; smaller only if necessary",
+  "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push."
+}
