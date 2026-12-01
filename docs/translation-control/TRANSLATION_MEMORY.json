@@ -1750,6 +1750,212 @@
       "published": false,
       "gsc_indexed": null,
       "note": "Recovered dictionary key-value strings matching current source only; not editorially approved. Dynamic UI, metadata, assets, links and responsive QA pending."
+    },
+    {
+      "route": "/gastronomia/talho-capixaba-ipanema/",
+      "language": "fr",
+      "status": "recovered_pr35_dictionary_current_source_strings_covered_memory_only_not_approved",
+      "translation_origin": {
+        "pr": 35,
+        "branch": "work/france-continue-20261114",
+        "dictionary_path": "assets/js/translations/fr/gastronomia-talho-capixaba-ipanema-paralelo.json",
+        "dictionary_blob": "b56403482d2f4ad7c39fb81ff77aad741dea8200",
+        "dictionary_entries": 42,
+        "literal_key_matches": 42,
+        "editorial_review": "not claimed"
+      },
+      "source_hostinger_chars": 34725,
+      "source_hostinger_sha256": "d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38",
+      "old_pr35_source_chars": 16368,
+      "source_drift": true,
+      "visible_text_nodes_unique": 60,
+      "unmapped_translatable_nodes": 0,
+      "protected_untranslated_literals": [
+        "Búzios",
+        "PT-BR",
+        "Ernestinho Carioc-IA",
+        "ERNESTINHO/CARIOCA",
+        "flags"
+      ],
+      "image_refs": 17,
+      "form_count": 1,
+      "iframe_count": 0,
+      "carioc_ia_markers": 30,
+      "whatsapp": true,
+      "draft_pairs": [
+        {
+          "es": "Talho Capixaba Ipanema | Ernestinho Carioca",
+          "fr": "Talho Capixaba Ipanema | Ernestinho Carioca"
+        },
+        {
+          "es": "Guía editorial de Talho Capixaba Ipanema: identidad, historia, recomendaciones, horarios, transporte y mapa en Río.",
+          "fr": "Guide éditorial du Talho Capixaba Ipanema : identité, histoire, conseils, horaires, transports et carte à Rio."
+        },
+        {
+          "es": "Ernestinho Carioca — Río en tu mano",
+          "fr": "Ernestinho Carioca — Rio à portée de main"
+        },
+        {
+          "es": "← Volver a Gastronomía",
+          "fr": "← Retour à la gastronomie"
+        },
+        {
+          "es": "Talho Capixaba Ipanema",
+          "fr": "Talho Capixaba Ipanema"
+        },
+        {
+          "es": "Ernestinho Carioca · Ipanema",
+          "fr": "Ernestinho Carioca · Ipanema"
+        },
+        {
+          "es": "Identidad y ambiente visual",
+          "fr": "Identité et ambiance"
+        },
+        {
+          "es": "Talho Capixaba tiene el movimiento de una panadería carioca: vitrinas, panes, café y compras rápidas. Las fotografías muestran un lugar de uso cotidiano, donde mirar la oferta es parte de decidir.",
+          "fr": "Talho Capixaba a l’animation d’une boulangerie carioca : vitrines, pains, café et achats rapides. Les photos montrent un lieu du quotidien où observer l’offre fait partie du choix."
+        },
+        {
+          "es": "Talho Capixaba Ipanema — fotografía editorial",
+          "fr": "Talho Capixaba Ipanema — photo éditoriale"
+        },
+        {
+          "es": "Talho Capixaba Ipanema — detalle de la experiencia.",
+          "fr": "Talho Capixaba Ipanema — détail de l’expérience."
+        },
+        {
+          "es": "Historia y propuesta",
+          "fr": "Histoire et formule"
+        },
+        {
+          "es": "La marca mantiene una trayectoria iniciada en 1958 y combina panadería, delicatessen y productos preparados. La unidad de Ipanema lleva esa memoria a Rua Barão da Torre.",
+          "fr": "La marque, fondée en 1958, associe boulangerie, épicerie fine et plats préparés. L’adresse d’Ipanema prolonge cette histoire Rua Barão da Torre."
+        },
+        {
+          "es": "Mi lectura personal como Ernestinho",
+          "fr": "Mon avis d’Ernestinho"
+        },
+        {
+          "es": "Yo lo recomendaría para empezar el día como un vecino y no desde el comedor de un hotel. Su valor está en la variedad y en la posibilidad de llevar Río a la playa.",
+          "fr": "Je le recommande pour commencer la journée comme un habitant, plutôt qu’à la table d’un hôtel. Son intérêt tient à la variété et à la possibilité d’emporter un peu de Rio à la plage."
+        },
+        {
+          "es": "Qué pedir y por qué",
+          "fr": "Que commander et pourquoi"
+        },
+        {
+          "es": "Miraría primero los panes recién horneados, después los salgados y los dulces. Pediría café y preguntaría qué producto está saliendo en ese momento.",
+          "fr": "Je commencerais par regarder les pains tout juste sortis du four, puis les salgados et les douceurs. Je prendrais un café et demanderais ce qui vient d’être préparé."
+        },
+        {
+          "es": "Experiencia según el momento del día",
+          "fr": "L’expérience selon l’heure"
+        },
+        {
+          "es": "La mañana concentra la mayor utilidad del local; la tarde funciona para merienda y compras. No lo elegiría para una cena formal.",
+          "fr": "Le matin est le moment le plus pratique ; l’après-midi convient pour un goûter ou quelques achats. Je ne le choisirais pas pour un dîner formel."
+        },
+        {
+          "es": "Información práctica",
+          "fr": "Informations pratiques"
+        },
+        {
+          "es": "Yo llegaría temprano si busco más variedad y pediría un embalaje seguro para transportar alimentos. El consejo es comprar pensando en el paseo que viene, no solo en la foto del mostrador.",
+          "fr": "J’arriverais tôt pour profiter du plus grand choix et demanderais un emballage adapté au transport des aliments. Mieux vaut acheter en pensant à la promenade qui suit, pas seulement à la photo de la vitrine."
+        },
+        {
+          "es": "Mi consejo específico",
+          "fr": "Mon conseil sur place"
+        },
+        {
+          "es": "La unidad está en Rua Barão da Torre, 354, Ipanema. Nossa Senhora da Paz queda cerca; desde la playa se llega caminando hacia el interior.",
+          "fr": "L’adresse se trouve Rua Barão da Torre, 354, à Ipanema, près de Nossa Senhora da Paz. Depuis la plage, on rejoint la boutique à pied en remontant vers l’intérieur du quartier."
+        },
+        {
+          "es": "Esta ficha corresponde a Talho Capixaba de Rua Barão da Torre, 354, en Ipanema. Si vas a desayunar o merendar, mira la vitrina de panadería antes de elegir y pregunta por las preparaciones recién hechas. Los productos y precios pueden cambiar durante el día.",
+          "fr": "Cette fiche concerne le Talho Capixaba du 354 Rua Barão da Torre, à Ipanema. Pour le petit-déjeuner ou le goûter, regardez la vitrine avant de choisir et demandez ce qui vient d’être préparé. Les produits et les prix peuvent varier au fil de la journée."
+        },
+        {
+          "es": "Cómo llegar y mapa",
+          "fr": "Accès et carte"
+        },
+        {
+          "es": "Desayunaría aquí, caminaría por la Praça Nossa Senhora da Paz y luego seguiría hacia Ipanema o Arpoador.",
+          "fr": "Je prendrais le petit-déjeuner ici, puis marcherais par la Praça Nossa Senhora da Paz avant de poursuivre vers Ipanema ou Arpoador."
+        },
+        {
+          "es": "Qué combinar cerca",
+          "fr": "Que faire à proximité ?"
+        },
+        {
+          "es": "La ubicación permite combinar una pausa de panadería con un paseo por Ipanema o por el entorno de Nossa Senhora da Paz. Es una visita informal que puedes adaptar al ritmo del día sin depender de un menú fijo.",
+          "fr": "L’emplacement permet d’associer une pause boulangerie à une promenade dans Ipanema ou autour de Nossa Senhora da Paz. C’est une visite informelle, facile à intégrer au rythme de la journée sans dépendre d’un menu fixe."
+        },
+        {
+          "es": "Galería completa",
+          "fr": "Galerie complète"
+        },
+        {
+          "es": "Talho Capixaba Ipanema — fotografía 1",
+          "fr": "Talho Capixaba Ipanema — photo 1"
+        },
+        {
+          "es": "Talho Capixaba Ipanema — fotografía 2",
+          "fr": "Talho Capixaba Ipanema — photo 2"
+        },
+        {
+          "es": "Talho Capixaba Ipanema — fotografía 3",
+          "fr": "Talho Capixaba Ipanema — photo 3"
+        },
+        {
+          "es": "Talho Capixaba Ipanema — fotografía 4",
+          "fr": "Talho Capixaba Ipanema — photo 4"
+        },
+        {
+          "es": "Talho Capixaba Ipanema — fotografía 5",
+          "fr": "Talho Capixaba Ipanema — photo 5"
+        },
+        {
+          "es": "Talho Capixaba Ipanema — fotografía 6",
+          "fr": "Talho Capixaba Ipanema — photo 6"
+        },
+        {
+          "es": "Talho Capixaba Ipanema — fotografía 7",
+          "fr": "Talho Capixaba Ipanema — photo 7"
+        },
+        {
+          "es": "Talho Capixaba Ipanema — fotografía 8",
+          "fr": "Talho Capixaba Ipanema — photo 8"
+        },
+        {
+          "es": "Notas adicionales de la guía V2",
+          "fr": "Notes complémentaires du guide V2"
+        },
+        {
+          "es": "Esta síntesis procede de la ficha editorial recuperada para Talho Capixaba Ipanema. Sirve como orientación inicial sobre el tipo de lugar; no sustituye la carta ni confirma la operación actual.",
+          "fr": "Cette synthèse reprend la fiche éditoriale récupérée du Talho Capixaba Ipanema. Elle donne un premier aperçu de l’établissement, sans remplacer son offre ni confirmer son activité actuelle."
+        },
+        {
+          "es": "El barrio, las categorías y el rango de precio reflejan el registro disponible y pueden haber cambiado. Confirma dirección exacta, horarios, carta, valores y necesidad de reserva en los canales actuales del establecimiento.",
+          "fr": "Le quartier, les catégories et les prix correspondent aux informations relevées à l’époque et peuvent avoir changé. Vérifiez l’adresse exacte, les horaires, la carte, les tarifs et la réservation auprès des canaux actuels du restaurant."
+        },
+        {
+          "es": "Información adicional conservada de la ficha V2",
+          "fr": "Informations complémentaires de la fiche V2"
+        },
+        {
+          "es": "Panadería · café · delicatessen",
+          "fr": "Boulangerie · café · épicerie fine"
+        },
+        {
+          "es": "Panadería, delicatessen y desayunos muy frecuentados por vecinos.",
+          "fr": "Boulangerie, épicerie fine et petit-déjeuner appréciés des habitants."
+        }
+      ],
+      "page_generated": false,
+      "published": false,
+      "gsc_indexed": null,
+      "note": "Recovered dictionary strings matching current source; not editorially approved. Dynamic UI, metadata, image loads, WhatsApp/form, links and responsive QA pending."
     }
   ],
   "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive. Hostinger and GitHub source hashes must match before promoting; current route exists does not imply content is translation-complete.",
@@ -2023,5 +2229,5 @@
       "status": "source_recovered_and_14_FR_strings_drafted_no_page"
     }
   ],
-  "execution_note": "2026-12-01: Irajá Redux source recovered from Hostinger (39271 chars; SHA-256 8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1); PR35 dictionary 62 entries, 61 literal source matches; saved 61 recovered pairs with provenance; 87 visible text nodes mapped, with proper nouns retained. No HTML/deployment; draft only."
+  "execution_note": "2026-12-01: recovered current Hostinger Talho Capixaba Ipanema (34725 chars, SHA-256 d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38); PR35 dictionary 42/42 literal matches, saved 42 provenance-linked draft pairs. No page generated or deployed."
 }
