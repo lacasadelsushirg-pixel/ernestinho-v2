@@ -904,6 +904,28 @@
       "pr_url": "https://github.com/lacasadelsushirg-pixel/ernestinho-v2/pull/129",
       "preview_deployment": "none",
       "hostinger_production_changed": false
+    },
+    {
+      "event": "oteque-current-source-recovery-and-fr-string-draft",
+      "date": "2026-12-01",
+      "route": "/gastronomia/oteque/",
+      "hostinger_chars": 36324,
+      "old_source_chars": 18862,
+      "source_blob": "9129914e9b78ceaa06301cd7e5fcbe12326901f7",
+      "dictionary_entries": 60,
+      "literal_key_matches": "59/60",
+      "manual_draft_pairs": 14,
+      "visible_blocks": 48,
+      "images": 9,
+      "forms": 1,
+      "map_iframe": 1,
+      "carioc_ia_markers": 6,
+      "whatsapp": true,
+      "page_generated": false,
+      "production_changed": false,
+      "production_urls_added": 0,
+      "indexable_added": 0,
+      "next": "Translate remaining source blocks and prepare candidate only after source coverage check."
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
@@ -970,7 +992,10 @@
     "production_urls_added": 0,
     "indexable_added": 0,
     "fr_sitemap_total": 175,
-    "root_sitemap_total": 3588
+    "root_sitemap_total": 3588,
+    "oteque_manual_pairs": 14,
+    "oteque_page_generated": false,
+    "production_unchanged": true
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -988,7 +1013,7 @@
     "new_indexable_urls_this_run": 0,
     "prepared_draft_urls_this_run": 1,
     "production_changed": false,
-    "prepared_translation_pairs_this_run": 27,
+    "prepared_translation_pairs_this_run": 41,
     "prepared_pages_this_run": 0
   }
 }
