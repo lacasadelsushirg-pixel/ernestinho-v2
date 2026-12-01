@@ -1436,51 +1436,116 @@
         "existing Confeitaria Colombo has Spanish fallback links/assistant and blank map iframe"
       ],
       "gsc": "not checked"
+    },
+    {
+      "type": "source_recovery_checkpoint",
+      "date": "2026-12-01",
+      "checked_at_utc": "2026-12-01T19:41:22Z",
+      "control_head_before": "14e0484cf80ae18af3c6d6652e881782c20d5394",
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "route": "/gastronomia/talho-capixaba-ipanema/",
+      "source": {
+        "chars": 34725,
+        "sha256": "d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38",
+        "saved_hash_match": true
+      },
+      "recovery": {
+        "dictionary_entries": 42,
+        "literal_matches": 42,
+        "existing_pairs_reused": 42,
+        "new_pairs": 0
+      },
+      "assets": {
+        "image_refs": 17,
+        "forms": 1,
+        "iframes": 0,
+        "static_carioc_ia_markers": 2,
+        "whatsapp": true
+      },
+      "fr_file_missing": true,
+      "fr_sitemap_present": false,
+      "matching_pr": false,
+      "matching_branch": false,
+      "html_generated": false,
+      "production_changed": false,
+      "blocker": "canonical /fr runtime and route QA unavailable; nested staging selects ES",
+      "next": "/gastronomia/iraja-redux/"
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
   "rules": "Append actual URLs, commit, timestamp, HTTP and QA evidence, deployment outcome, counts and blockers. Never mark indexed without GSC evidence.",
   "updated": "2026-12-01",
   "last_run": {
-    "event": "rechecked-oteque-current-source-and-remote-qa-of-existing-confeitaria-colombo",
+    "event": "talho-capixaba-current-source-and-saved-memory-recovery",
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T19:33:26Z",
-    "control_head_before": "eb296046ca784a8cc4eda4ad25d833b804b1ec6e",
+    "checked_at_utc": "2026-12-01T19:41:22Z",
+    "control_head_before": "14e0484cf80ae18af3c6d6652e881782c20d5394",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "routes_checked": [
-      "/gastronomia/oteque/",
-      "/gastronomia/confeitaria-colombo/"
-    ],
-    "outcome": {
-      "translation_pairs_new": 0,
-      "existing_draft_pairs_reused": 47,
-      "dictionary_pairs_new": 0,
-      "html_pages_prepared": 0,
-      "preview_pages_created": 0,
-      "new_public_urls": 0,
-      "new_indexable_urls": 0,
-      "production_changed": false,
-      "gsc": "not checked"
-    },
-    "verified": {
+    "route": "/gastronomia/talho-capixaba-ipanema/",
+    "counts": {
+      "route_denominator_verified": 1196,
+      "root_sitemap": {
+        "es": 1196,
+        "pt_BR": 1196,
+        "en": 1196
+      },
       "fr_sitemap": 175,
-      "canonical_route_denominator": 1196,
-      "oteque_live_source_chars": 36324,
-      "oteque_dictionary_entries": 60,
-      "oteque_literal_matches": "59/60; unmatched copyright key absent from current source",
-      "oteque_existing_audit_branch": "audit/continuidad-50-oteque-20261114 (ES source only)",
-      "oteque_page_missing_http_422": true,
-      "oteque_open_pr": false,
-      "confeitaria_live_browser": {
-        "article_language": "French",
+      "fr_sitemap_coverage_percent": 14.63,
+      "fr_file_count": null,
+      "google_indexed": null,
+      "new_public_urls_this_run": 0,
+      "note": "This run reused 47 saved Oteque draft pairs and verified/reused 42 Talho Capixaba dictionary pairs; these are 89 unique route-specific pairs, no new translations/pages. Existing Confeitaria Colombo remote QA still shows Spanish fallback links/assistant and a blank map iframe. FR sitemap presence 175/1196 (14.63%) is not Google indexation; GSC not checked.",
+      "new_indexable_urls_this_run": 0,
+      "prepared_draft_urls_this_run": 0,
+      "production_changed": false,
+      "prepared_translation_pairs_this_run": 0,
+      "prepared_pages_this_run": 0,
+      "reused_draft_pairs_this_run": 89,
+      "recovered_dictionary_pairs_this_run": 0,
+      "current_source_dictionary_pairs_verified_this_run": 42
+    },
+    "source": {
+      "route": "/gastronomia/talho-capixaba-ipanema/",
+      "hostinger_path": "gastronomia/talho-capixaba-ipanema/index.html",
+      "source_chars": 34725,
+      "source_sha256": "d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38",
+      "saved_source_sha256_matches": true,
+      "pr35_dictionary": {
+        "path": "assets/js/translations/fr/gastronomia-talho-capixaba-ipanema-paralelo.json",
+        "entries": 42,
+        "literal_current_source_matches": 42
+      },
+      "saved_visible_text_nodes": 60,
+      "saved_unmapped_translatable_nodes": 0,
+      "current_static_features": {
+        "image_refs": 17,
+        "forms": 1,
+        "iframes": 0,
+        "static_carioc_ia_markers": 2,
+        "whatsapp": true
+      },
+      "live_fr_file_http_422_missing": true,
+      "fr_sitemap_present": false,
+      "matching_open_pr": false,
+      "matching_branch": false,
+      "existing_translation_memory_pairs": 42,
+      "editorial_approval": "not recorded",
+      "html_generated": false,
+      "production_changed": false,
+      "blocker": "canonical /fr runtime and route QA unavailable; nested staging selects ES",
+      "next": "/gastronomia/iraja-redux/"
+    },
+    "previous_same_run_qa": {
+      "route": "/gastronomia/confeitaria-colombo/",
+      "observed": {
+        "article": "French",
         "fallback_links": "Spanish",
         "assistant_language": "Spanish",
-        "map_iframe": "about:blank",
-        "screenshot_css_width": 340,
-        "http_numeric_status": "not captured"
-      }
+        "map_iframe": "about:blank"
+      },
+      "http_numeric_status": "not captured"
     },
-    "next": "Resume /gastronomia/talho-capixaba-ipanema/ source and asset recovery; do not generate or publish until the canonical /fr runtime and full route QA are available."
+    "next": "/gastronomia/iraja-redux/: recheck current source/assets and reuse only exact-source memory; no page generation/deploy until canonical /fr runtime QA."
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -1494,13 +1559,14 @@
     "fr_file_count": null,
     "google_indexed": null,
     "new_public_urls_this_run": 0,
-    "note": "This run rechecked 47 already-saved Oteque draft pairs and the live Confeitaria Colombo runtime; 0 new translation pairs/pages and 0 deployments. FR sitemap presence 175/1196 (14.63%) is not Google indexation; GSC not checked.",
+    "note": "This run reused 47 saved Oteque draft pairs and verified/reused 42 Talho Capixaba dictionary pairs; these are 89 unique route-specific pairs, no new translations/pages. Existing Confeitaria Colombo remote QA still shows Spanish fallback links/assistant and a blank map iframe. FR sitemap presence 175/1196 (14.63%) is not Google indexation; GSC not checked.",
     "new_indexable_urls_this_run": 0,
     "prepared_draft_urls_this_run": 0,
     "production_changed": false,
     "prepared_translation_pairs_this_run": 0,
     "prepared_pages_this_run": 0,
-    "reused_draft_pairs_this_run": 47,
-    "recovered_dictionary_pairs_this_run": 0
+    "reused_draft_pairs_this_run": 89,
+    "recovered_dictionary_pairs_this_run": 0,
+    "current_source_dictionary_pairs_verified_this_run": 42
   }
 }
