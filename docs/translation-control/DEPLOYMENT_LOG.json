@@ -717,6 +717,92 @@
       "gsc": "not checked",
       "next": "Proceed with an independent current-source gastronomy candidate; all seven PR35 FR-missing pages remain source-drift candidates.",
       "recorded_in_previous_log_commit": "e1d902e83d01a462bdf307327ff544f953c02b1d"
+    },
+    {
+      "event": "scheduled-run-kurt-leblon-and-adega-source-reconciliation",
+      "date": "2026-12-01",
+      "checked_at_utc": "2026-12-01T10:40:46Z",
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "control_head_before": "d4fc762fa8fca8b5387fd9a1d4486d02d2f8ff94",
+      "pr128": {
+        "state": "open_draft",
+        "url": "https://github.com/lacasadelsushirg-pixel/ernestinho-v2/pull/128",
+        "branch": "preview/fr-kurt-leblon-live-source-20261201",
+        "commit": "eb55388574e64ac78ef8fde6e319744526752cfc",
+        "base": "4126658edd859d5fc67d0b5023841316360bf8b3",
+        "mergeable": true,
+        "route": "/gastronomia/kurt-leblon/"
+      },
+      "staging": {
+        "directory": "fr-qa-kurt-leblon-20261201",
+        "url": "https://www.ernestinhocarioca.com.br/fr-qa-kurt-leblon-20261201/fr/gastronomia/kurt-leblon/",
+        "page_loaded": true,
+        "http_numeric_status": "not captured",
+        "path_prefix_causes_site_js_language_detection": "es",
+        "canonical_path_runtime_qa": false,
+        "viewport_css_px": 340,
+        "document_width_css_px": 337,
+        "horizontal_overflow": false,
+        "photo_refs": 16,
+        "initial_photo_naturalwidth_loaded": "2/16; lazy images not scrolled/verified",
+        "form_count": 1,
+        "shared_ui": "Spanish nav/footer/assistant because staging prefix precedes /fr"
+      },
+      "static_candidate": {
+        "source_hostinger_chars": 33853,
+        "dictionary_blob": "5f1ad5c23f7c8d438c3556d517893d329119eeb0",
+        "dictionary_entries": 41,
+        "literal_key_matches": 41,
+        "candidate_blob": "042063a065eb653c53bb4b7bf80cb62fefcc75f4",
+        "image_refs_preserved": 16,
+        "form_preserved": true,
+        "robots": "noindex,follow",
+        "canonical_self": true,
+        "hreflang_count": 5,
+        "content_language": "fr"
+      },
+      "adega_triage": {
+        "route": "/gastronomia/adega-da-velha/",
+        "hostinger_source_chars": 40516,
+        "hostinger_size_bytes": 40981,
+        "pr35_source_chars": 22366,
+        "pr35_source_blob": "fa3cff2ed68f067b77680c2977366365ab7dd2aa",
+        "exact_source_match": false,
+        "dictionary_blob": "e43c351067c848d9bf7e9f75fd7cc0f5a8714adf",
+        "dictionary_entries": 25,
+        "literal_key_matches": 25,
+        "full_content_coverage": false,
+        "image_refs": 16,
+        "form_count": 1,
+        "carioc_ia_markers": 6,
+        "whatsapp": true,
+        "status": "recovered_source_drift_triaged_no_page_generated"
+      },
+      "live_sitemaps": {
+        "root": 3588,
+        "unique_canonical_routes": 1196,
+        "es": 1196,
+        "pt_BR": 1196,
+        "en": 1196,
+        "fr": 175,
+        "fr_unique": 175,
+        "fr_coverage_percent": 14.63,
+        "kurt_present": false,
+        "adega_present": false
+      },
+      "production_urls_added": 0,
+      "indexable_urls_added": 0,
+      "production_changed": false,
+      "gsc": "not checked",
+      "blockers": [
+        "No root-path staging host available; Hostinger reports no subdomains. Existing nested staging prefix makes site.js identify language as ES, so it cannot validate canonical /fr runtime.",
+        "Kurt still needs proper /fr runtime and lazy-image checks before publication."
+      ],
+      "next": "Canonical /fr runtime QA for PR128; continue separate route recovery.",
+      "stage_only": true,
+      "production_branch_unchanged": true,
+      "fr_sitemap_added": 0,
+      "pr128_url": "https://github.com/lacasadelsushirg-pixel/ernestinho-v2/pull/128"
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
@@ -724,33 +810,82 @@
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T09:38:33Z",
-    "control_head_before": "d60e74f474d46ee8481f750a0c40bf979cd9131f",
+    "checked_at_utc": "2026-12-01T10:40:46Z",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "pr121_merge_commit": "77f86c1e57e262cdd4463d1a2f856a4ad1265113",
-    "route_denominator": 1196,
-    "root_sitemap": {
-      "total": 3588,
+    "control_head_before": "d4fc762fa8fca8b5387fd9a1d4486d02d2f8ff94",
+    "pr128": "open draft",
+    "staging": {
+      "directory": "fr-qa-kurt-leblon-20261201",
+      "url": "https://www.ernestinhocarioca.com.br/fr-qa-kurt-leblon-20261201/fr/gastronomia/kurt-leblon/",
+      "page_loaded": true,
+      "http_numeric_status": "not captured",
+      "path_prefix_causes_site_js_language_detection": "es",
+      "canonical_path_runtime_qa": false,
+      "viewport_css_px": 340,
+      "document_width_css_px": 337,
+      "horizontal_overflow": false,
+      "photo_refs": 16,
+      "initial_photo_naturalwidth_loaded": "2/16; lazy images not scrolled/verified",
+      "form_count": 1,
+      "shared_ui": "Spanish nav/footer/assistant because staging prefix precedes /fr"
+    },
+    "static_candidate": {
+      "source_hostinger_chars": 33853,
+      "dictionary_blob": "5f1ad5c23f7c8d438c3556d517893d329119eeb0",
+      "dictionary_entries": 41,
+      "literal_key_matches": 41,
+      "candidate_blob": "042063a065eb653c53bb4b7bf80cb62fefcc75f4",
+      "image_refs_preserved": 16,
+      "form_preserved": true,
+      "robots": "noindex,follow",
+      "canonical_self": true,
+      "hreflang_count": 5,
+      "content_language": "fr"
+    },
+    "adega_triage": {
+      "route": "/gastronomia/adega-da-velha/",
+      "hostinger_source_chars": 40516,
+      "hostinger_size_bytes": 40981,
+      "pr35_source_chars": 22366,
+      "pr35_source_blob": "fa3cff2ed68f067b77680c2977366365ab7dd2aa",
+      "exact_source_match": false,
+      "dictionary_blob": "e43c351067c848d9bf7e9f75fd7cc0f5a8714adf",
+      "dictionary_entries": 25,
+      "literal_key_matches": 25,
+      "full_content_coverage": false,
+      "image_refs": 16,
+      "form_count": 1,
+      "carioc_ia_markers": 6,
+      "whatsapp": true,
+      "status": "recovered_source_drift_triaged_no_page_generated"
+    },
+    "live_sitemaps": {
+      "root": 3588,
+      "unique_canonical_routes": 1196,
       "es": 1196,
       "pt_BR": 1196,
       "en": 1196,
-      "fr_sitemap": 175
+      "fr": 175,
+      "fr_unique": 175,
+      "fr_coverage_percent": 14.63,
+      "kurt_present": false,
+      "adega_present": false
     },
     "production_urls_added": 0,
-    "indexable_added": 0,
-    "existing_live_routes_verified": [
-      "/fr/vida-nocturna/nosso/"
-    ],
+    "indexable_urls_added": 0,
+    "production_changed": false,
     "gsc": "not checked",
-    "http_numeric_status": "not captured",
-    "production_unchanged": true,
-    "control_doc_commits": {
-      "docs/translation-control/MASTER_TRANSLATIONS.json": "51d0305d7b51f67dfd52a0e28b11032c549710cc",
-      "docs/translation-control/TRANSLATION_MEMORY.json": "7d155d5528eeb9c47e79c2083ab5155a4c999dec",
-      "docs/translation-control/WORK_QUEUE.json": "b11d43efec215fb7372d080a4c3135df67d5e60e",
-      "docs/translation-control/DEPLOYMENT_LOG.json": "e1d902e83d01a462bdf307327ff544f953c02b1d"
-    },
-    "next": "Start a current-source gastronomy page; use PR35 dictionaries only after key/content reconciliation against current Hostinger HTML."
+    "blockers": [
+      "No root-path staging host available; Hostinger reports no subdomains. Existing nested staging prefix makes site.js identify language as ES, so it cannot validate canonical /fr runtime.",
+      "Kurt still needs proper /fr runtime and lazy-image checks before publication."
+    ],
+    "next": "Do not merge until canonical-path runtime and lazy-image QA pass.",
+    "route_denominator": 1196,
+    "root_sitemap_total": 3588,
+    "fr_sitemap_total": 175,
+    "indexable_added": 0,
+    "prepared_fr_pages": 1,
+    "production_unchanged": true
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -764,7 +899,9 @@
     "fr_file_count": null,
     "google_indexed": null,
     "new_public_urls_this_run": 0,
-    "note": "175/1196 is French sitemap presence only; not translation QA or Google indexation. GSC was not checked.",
-    "new_indexable_urls_this_run": 0
+    "note": "175/1196 is French sitemap presence only, not global QA or Google indexation. GSC not checked.",
+    "new_indexable_urls_this_run": 0,
+    "prepared_draft_urls_this_run": 1,
+    "production_changed": false
   }
 }
