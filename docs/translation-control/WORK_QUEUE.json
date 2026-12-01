@@ -67,7 +67,7 @@
         36,
         40
       ],
-      "status": "Plage Café current source 30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09; PR35 dictionary 27/21 literal entries; 13 unmatched article strings manually drafted. Restoration claims dated Nov 2026 remain unverified. 11 images, form, 30 Carioc-IA markers, WhatsApp; no HTML. Confeitaria Colombo is already served at /fr/gastronomia/confeitaria-colombo/, included in the 175-URL FR sitemap, index/follow, self-canonical, five hreflang, 15/15 images loaded, and exact Hostinger/release-branch match. Runtime partial: assistant Spanish, fallback links to sections not yet FR, map render and 1440px not verified; not a new URL. Cafe do Alto already exists live in FR sitemap and exact-matches release branch blob a82518303798fb192ec12a68c120f00dd7062882; static-only checks, no new publication.",
+      "status": "Plage Café current source 30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09; PR35 dictionary 27/21 literal entries; 13 unmatched article strings manually drafted. Restoration claims dated Nov 2026 remain unverified. 11 images, form, 30 Carioc-IA markers, WhatsApp; no HTML. Confeitaria Colombo is already served at /fr/gastronomia/confeitaria-colombo/, included in the 175-URL FR sitemap, index/follow, self-canonical, five hreflang, 15/15 images loaded, and exact Hostinger/release-branch match. Runtime partial: assistant Spanish, fallback links to sections not yet FR, map render and 1440px not verified; not a new URL. Cafe do Alto already exists live in FR sitemap and exact-matches release branch blob a82518303798fb192ec12a68c120f00dd7062882; static-only checks, no new publication. Coisas de Bamba reverified: current source hash matches saved SHA; PR35 dictionary 59/60 exact keys; 38 existing draft/shared body pairs cover 80 nodes; 9 metadata/alt pairs added this run. Route absent from FR sitemap, no PR/branch.",
       "translation_candidate_routes_not_in_fr_sitemap": [
         "/gastronomia/coisas-de-bamba/",
         "/gastronomia/iraja-redux/",
@@ -77,7 +77,7 @@
         "/gastronomia/talho-capixaba-ipanema/",
         "/gastronomia/adega-da-velha/"
       ],
-      "action": "Do not duplicate Colombo. Continue with a different FR-missing route; keep untranslated dynamic/UI destinations and map checks explicit, no promotion without route-specific QA.",
+      "action": "Do not repeat body translation. Retain memory; canonical /fr QA blocker remains (nested stage picks ES); resume after viable QA or process another distinct candidate.",
       "source_reconciliation": {
         "checked": "2026-12-01",
         "pr": 35,
@@ -372,51 +372,53 @@
   "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push.",
   "updated": "2026-12-01",
   "last_run": {
-    "event": "reconciled-existing-live-fr-cafe-do-alto",
+    "event": "coisas-de-bamba-reverified-current-source-and-added-metadata-alt-memory",
     "date": "2026-12-01",
     "checked_at_utc": "2026-12-01T18:28:56Z",
-    "control_head_before": "b0b07636e3f1eea00dad4116db133eb5c334411d",
+    "control_head_before": "b9b1bef00100968c318971b75d276cf7148fea49",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/cafe-do-alto/",
+    "route": "/gastronomia/coisas-de-bamba/",
     "source": {
-      "hostinger_path": "fr/gastronomia/cafe-do-alto/index.html",
-      "release_branch_path": "gastronomia/cafe-do-alto/index.html",
-      "release_blob": "a82518303798fb192ec12a68c120f00dd7062882",
-      "hostinger_equals_release_exactly": true,
-      "hostinger_chars": 31972,
-      "root_es_hostinger_chars": 47337,
-      "root_es_hash": "not captured"
+      "hostinger_path": "gastronomia/coisas-de-bamba/index.html",
+      "chars": 46546,
+      "sha256": "af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59",
+      "dictionary_blob": "a1392a2ccb0bafb141a85a8eb84fa0990b18364e",
+      "dictionary_entries": 60,
+      "current_literal_matches": "59/60",
+      "saved_visible_nodes": 80,
+      "saved_body_gaps": 0
     },
-    "sitemap": {
-      "fr_count": 175,
-      "route_present": true
+    "recovery": {
+      "existing_manual_body_pairs": 38,
+      "metadata_alt_pairs_added": 9,
+      "translation_status": "draft; not editorially approved"
     },
-    "static_qa": {
-      "lang": "fr",
-      "robots": "index, follow",
-      "canonical_self": true,
-      "hreflang_count": 5,
-      "images": 8,
-      "forms": 0,
-      "scripts": 3,
-      "visual_runtime": "not checked",
-      "dynamic_ui": "not checked",
-      "responsive": "not checked",
-      "http_status": "numeric status not captured"
+    "assets": {
+      "images": 11,
+      "forms": 1,
+      "maps": 1,
+      "carioc_ia_markers": 30,
+      "whatsapp": true
+    },
+    "fr_state": {
+      "page_exists": false,
+      "sitemap_count": 175,
+      "route_in_fr_sitemap": false,
+      "open_pr": false,
+      "open_branch": false
     },
     "outcome": {
-      "already_live": true,
-      "already_indexable_directive": true,
-      "new_page_generated": false,
-      "urls_added": 0,
+      "html_generated": false,
+      "preview_created": false,
+      "new_urls_published": 0,
       "indexable_added": 0,
       "production_changed": false,
       "gsc": "not checked"
     },
-    "blocker": "Already-live route; not promoted. Visual/dynamic/responsive QA and GSC not checked.",
-    "next": "Resume /gastronomia/coisas-de-bamba/ from saved current-source French memory; no open PR/branch, no release file, and route absent from FR sitemap were found this run. Use the existing 38 draft/shared pairs; recheck live source/asset hash and dynamic components, then generate only if canonical-path QA is possible. Otherwise log blocker and move on."
+    "blocker": "A canonical /fr runtime preview for a new page is unavailable; nested staging detects ES. Dynamic assistant, form/map behavior, images at runtime, navigation and responsive remain unverified.",
+    "next": "Next distinct source-aligned missing FR candidate after Coisas de Bamba; resume its saved memory and recheck PR/branch, Hostinger source/hash, route/sitemap before adding any text. Do not generate or publish until canonical runtime and route QA pass."
   },
-  "next": "Resume /gastronomia/coisas-de-bamba/ from saved current-source French memory; no open PR/branch, no release file, and route absent from FR sitemap were found this run. Use the existing 38 draft/shared pairs; recheck live source/asset hash and dynamic components, then generate only if canonical-path QA is possible. Otherwise log blocker and move on.",
+  "next": "Next distinct source-aligned missing FR candidate after Coisas de Bamba; resume its saved memory and recheck PR/branch, Hostinger source/hash, route/sitemap before adding any text. Do not generate or publish until canonical runtime and route QA pass.",
   "root_deploy_blocker": {
     "hostinger_live_chars": 52146,
     "github_ref": "revision/rendimiento-traducciones-81a904c",
