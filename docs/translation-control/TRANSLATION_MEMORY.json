@@ -1270,7 +1270,7 @@
     {
       "route": "/gastronomia/coisas-de-bamba/",
       "language": "fr",
-      "status": "draft_current_source_dictionary_plus_reused_draft_memory_not_page_not_approved",
+      "status": "current_source_body_mapped_metadata_alt_draft_runtime_blocked",
       "translation_origin": {
         "pr": 35,
         "branch": "work/france-continue-20261114",
@@ -1464,7 +1464,46 @@
       "untranslated_ui_and_markup": "Static visible text nodes covered by PR35 dictionary plus shared draft strings and one new draft pair. Still check meta/social metadata, alt/ARIA, map/form runtime, assistant behavior, navigation and language switcher. This record is not an HTML page and not approved.",
       "page_generated": false,
       "published": false,
-      "gsc_indexed": null
+      "gsc_indexed": null,
+      "metadata_alt_draft_pairs": [
+        {
+          "es": "Coisas de Bamba: guía completa | Ernestinho Carioca",
+          "fr": "Coisas de Bamba : guide complet | Ernestinho Carioca"
+        },
+        {
+          "es": "Guía editorial de Coisas de Bamba: identidad, historia, recomendaciones, horarios, transporte y mapa en Río.",
+          "fr": "Guide éditorial de Coisas de Bamba : identité, histoire, conseils, horaires, transports et carte à Rio."
+        },
+        {
+          "es": "Coisas de Bamba — imagen 1",
+          "fr": "Coisas de Bamba — photo 1"
+        },
+        {
+          "es": "Coisas de Bamba — imagen 2",
+          "fr": "Coisas de Bamba — photo 2"
+        },
+        {
+          "es": "Coisas de Bamba — imagen 3",
+          "fr": "Coisas de Bamba — photo 3"
+        },
+        {
+          "es": "Coisas de Bamba — imagen 4",
+          "fr": "Coisas de Bamba — photo 4"
+        },
+        {
+          "es": "Coisas de Bamba — imagen 5",
+          "fr": "Coisas de Bamba — photo 5"
+        },
+        {
+          "es": "Coisas de Bamba — imagen 6",
+          "fr": "Coisas de Bamba — photo 6"
+        },
+        {
+          "es": "Mapa de Coisas de Bamba",
+          "fr": "Carte de Coisas de Bamba"
+        }
+      ],
+      "metadata_alt_coverage": "title, description, six gallery image alt labels and map title; draft, not approved"
     },
     {
       "route": "/gastronomia/iraja-redux/",
@@ -2445,5 +2484,5 @@
       "status": "source_recovered_and_14_FR_strings_drafted_no_page"
     }
   ],
-  "execution_note": "2026-12-01: Plage Café current source recovered (30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09); old PR35 dictionary 27 entries/21 literal matches. Added 10 current-source manual French draft pairs for missing article content; no page generated or deployed. Current run reconciled existing Confeitaria Colombo live page against Hostinger/release branch; no new translation strings were added and no page was generated. Do not count it as newly published. Next checkpoint: resume /gastronomia/coisas-de-bamba/ using existing source-aligned memory (38 draft/shared pairs; source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59); reconcile open PR/live sitemap first; don't retranslate from scratch. Root-source check: Hostinger ES source Confeitaria Colombo (52,146 chars) differs from revision/rendimiento-traducciones-81a904c blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); no root directory Git mapping in Hostinger repository list. No ES/PT-BR/EN write/deployment authorized from that stale snapshot. Cafe do Alto was found already live/indexable and in FR sitemap; exact source blob verified; no new translations or page generated. Next checkpoint: Coisas de Bamba (saved 38 pairs; no PR/branch or release file; absent from FR sitemap) and runtime QA gating."
+  "execution_note": "2026-12-01: Plage Café current source recovered (30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09); old PR35 dictionary 27 entries/21 literal matches. Added 10 current-source manual French draft pairs for missing article content; no page generated or deployed. Current run reconciled existing Confeitaria Colombo live page against Hostinger/release branch; no new translation strings were added and no page was generated. Do not count it as newly published. Next checkpoint: resume /gastronomia/coisas-de-bamba/ using existing source-aligned memory (38 draft/shared pairs; source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59); reconcile open PR/live sitemap first; don't retranslate from scratch. Root-source check: Hostinger ES source Confeitaria Colombo (52,146 chars) differs from revision/rendimiento-traducciones-81a904c blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); no root directory Git mapping in Hostinger repository list. No ES/PT-BR/EN write/deployment authorized from that stale snapshot. Cafe do Alto was found already live/indexable and in FR sitemap; exact source blob verified; no new translations or page generated. Next checkpoint: Coisas de Bamba (saved 38 pairs; no PR/branch or release file; absent from FR sitemap) and runtime QA gating. Reverified Coisas source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59 and saved 38 pair checkpoint; added 9 metadata/alt draft pairs; no page generated or deployed."
 }
