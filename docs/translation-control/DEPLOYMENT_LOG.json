@@ -401,6 +401,90 @@
       },
       "indexation": "GSC not checked; sitemap is not proof of Google indexing.",
       "next": "Continue next missing Hospedaje route with source and asset reconciliation; keep PR127 noindex until exact responsive QA."
+    },
+    {
+      "event": "scheduled-run-lodging-gallery-and-gastronomy-recovery",
+      "date": "2026-12-01",
+      "checked_at_utc": "2026-12-01T07:48:32Z",
+      "control_head_before": "fe50edf5d4553f78bb5abd86353d89aedf012971",
+      "control_doc_commits": {
+        "docs/translation-control/MASTER_TRANSLATIONS.json": "7c05133c4b06428625b7ba8fae2cfcef0626c061",
+        "docs/translation-control/TRANSLATION_MEMORY.json": "19932fdda383efb046af0276c18faaa5e41ea5ed",
+        "docs/translation-control/WORK_QUEUE.json": "3f1cdb89ecc7d241e3b2bbeeacb654e7a74864af"
+      },
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "hostinger_git_target": {
+        "branch": "release/fr-public-initial-20261115",
+        "directory": "fr",
+        "unchanged": true
+      },
+      "live_sitemaps": {
+        "root_total": 3588,
+        "canonical_groups": 1196,
+        "es": 1196,
+        "pt_BR": 1196,
+        "en": 1196,
+        "fr_total": 175,
+        "fr_percent_of_denominator": 14.63,
+        "fr_babbo_present": true
+      },
+      "qa": {
+        "ap805": {
+          "url": "https://www.ernestinhocarioca.com.br/fr/hospedaje/805/",
+          "robots": "index,follow",
+          "lang": "fr",
+          "canonical": "self",
+          "hreflang_count": 5,
+          "viewport_css_px": 340,
+          "document_width_css_px": 337,
+          "photos_loaded": "26/26",
+          "photo_natural_size": "1200x1600",
+          "gallery_controls": "working",
+          "whatsapp_cta": "present"
+        },
+        "babbo_osteria": {
+          "url": "https://www.ernestinhocarioca.com.br/fr/gastronomia/babbo-osteria/",
+          "status": "already published and listed in FR sitemap",
+          "robots": "index, follow",
+          "lang": "fr",
+          "canonical": "self",
+          "hreflang_count": 5,
+          "viewport_css_px": 340,
+          "document_width_css_px": 337,
+          "images_initially_loaded": "2/7; remaining lazy images not traversed"
+        },
+        "http_numeric_status": "not captured",
+        "responsive_390_1440": "not measured",
+        "gsc": "not checked"
+      },
+      "candidates": {
+        "pr120": {
+          "route": "/hospedaje/estudio-1-1/",
+          "state": "open draft noindex",
+          "blocked": "insufficient verified property facts"
+        },
+        "pr35_gastronomy": {
+          "routes": [
+            "/gastronomia/coisas-de-bamba/",
+            "/gastronomia/iraja-redux/",
+            "/gastronomia/kurt-leblon/",
+            "/gastronomia/oteque/",
+            "/gastronomia/plage-cafe/",
+            "/gastronomia/talho-capixaba-ipanema/",
+            "/gastronomia/adega-da-velha/"
+          ],
+          "source_drift_vs_hostinger": "all 7 HTML files differ from the older production Git source",
+          "dynamic_components": "all 7 carry Carioc-IA/widget markers, one form, and WhatsApp",
+          "translation_metrics": "dictionary literal key presence only; not rendered DOM coverage",
+          "safe_to_publish": 0
+        },
+        "babbo": "not a candidate; already live/index-follow/in sitemap"
+      },
+      "prepared": 0,
+      "published": 0,
+      "indexable_added": 0,
+      "gsc_indexed_added": null,
+      "note": "Updated durable records only; no production files, pages, sitemap, or robots directives changed."
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
@@ -408,41 +492,37 @@
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T06:28:45Z",
-    "control_branch_head_before": "d56f501e54fd2c7afd46b518c51ace55b5df6a15",
+    "checked_at_utc": "2026-12-01T07:48:32Z",
+    "control_head_before": "fe50edf5d4553f78bb5abd86353d89aedf012971",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "pr": 127,
-    "pr_state": "open draft",
+    "pr": null,
     "hostinger": {
       "production_branch": "release/fr-public-initial-20261115",
-      "production_directory": "fr",
-      "staging_branch": "preview/fr-consejos-lote1-20261201",
-      "staging_directory": "fr-qa-consejos-lote1-20261201"
+      "production_directory": "fr"
     },
     "route_denominator": 1196,
     "root_sitemap": {
+      "total": 3588,
       "es": 1196,
       "pt_BR": 1196,
-      "en": 1196
+      "en": 1196,
+      "fr_sitemap": 175
     },
-    "fr_sitemap": 175,
-    "fr_coverage_percent": 14.63,
     "production_urls_added": 0,
     "indexable_added": 0,
+    "ap805_gallery": "26/26 photos individually loaded, natural size 1200x1600; viewport 340/337 no overflow; exact 390/1440 not checked",
+    "babbo_osteria": "already live, index/follow, canonical self, five hreflang, present in FR sitemap; no new publication",
+    "pr120": "draft/noindex; factual blocker",
+    "gastronomy_recovery": "7 PR35 routes checked; source drift/current components prevent safe rendering",
     "gsc": "not checked",
-    "staging_routes_checked": 3,
-    "staging_runtime_lang": "es",
-    "exact_responsive_checked": false,
-    "control_docs": "all four control JSON files updated after partial staging/runtime QA; no production files deployed",
-    "control_head_before": "09cc2f931dc3be4dcc1836a65836ab2dd48a3ccc",
+    "http_numeric_status": "not captured",
     "production_unchanged": true,
-    "live_routes_checked": 3,
-    "new_production_urls": 0,
-    "new_indexable_urls": 0,
-    "ap805_gallery": "2/26 loaded",
-    "ap1008_gallery": "15/15 loaded",
-    "pr127": "open draft noindex",
-    "status_code": "not captured"
+    "next": "identify missing FR route with current matching source and widget/form-safe QA",
+    "control_doc_commits": {
+      "docs/translation-control/MASTER_TRANSLATIONS.json": "7c05133c4b06428625b7ba8fae2cfcef0626c061",
+      "docs/translation-control/TRANSLATION_MEMORY.json": "19932fdda383efb046af0276c18faaa5e41ea5ed",
+      "docs/translation-control/WORK_QUEUE.json": "3f1cdb89ecc7d241e3b2bbeeacb654e7a74864af"
+    }
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -453,10 +533,10 @@
     },
     "fr_sitemap": 175,
     "fr_sitemap_coverage_percent": 14.63,
-    "fr_file_count": 175,
+    "fr_file_count": null,
     "google_indexed": null,
     "new_public_urls_this_run": 0,
-    "note": "Sitemap presence is only URL presence. This run verified current French pages and lodging galleries; no new URL published or GSC check.",
+    "note": "Sitemap presence is not translation coverage or Google indexation; the number of HTML files in /fr was not recounted in this run.",
     "new_indexable_urls_this_run": 0
   }
 }
