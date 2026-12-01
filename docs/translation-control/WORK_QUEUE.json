@@ -7,8 +7,8 @@
         94,
         120
       ],
-      "status": "AP805 (26-slide gallery) and AP1008 (15 photos) already published/index-follow and present in FR sitemap; live QA confirms lang/canonical/hreflang. AP1008 15/15 photos loaded; AP805 2/26 tested and loaded. PR94 must not be merged wholesale.",
-      "action": "Do not duplicate AP805/AP1008. Continue with the next missing hospedaje route only after source/assets/factual details are compared against current Hostinger; PR120 Studio remains draft/noindex until its factual content passes. For AP805, remaining gallery slides are not fully enumerated in this run."
+      "status": "AP805/AP1008 already published and in sitemap. AP805 26/26 gallery photos loaded live; AP1008 15/15 already verified. Only missing /hospedaje/estudio-1-1/ is PR120 draft/noindex and content-fact blocked.",
+      "action": "Keep PR120 noindex; no verified property facts beyond 1/1 and capacity for two guests, so do not invent copy or add sitemap. Continue only with a new lodging route when source/assets/details are verified."
     },
     {
       "section": "gastronomia",
@@ -18,7 +18,7 @@
         36,
         40
       ],
-      "status": "7 PR35 candidates bloqueados por deriva de fuente actual",
+      "status": "PR35 candidates checked against current Hostinger (7 routes). All 7 source files differ from the old Git source; old dictionary literal-key matches range 21/27–42/42, not proof of complete translated DOM. All 7 current sources have Carioc-IA/widget markers, one form and WhatsApp. Plage Café page has new temporary-closure facts missing from its dictionary.",
       "translation_candidate_routes_not_in_fr_sitemap": [
         "/gastronomia/coisas-de-bamba/",
         "/gastronomia/iraja-redux/",
@@ -28,7 +28,7 @@
         "/gastronomia/talho-capixaba-ipanema/",
         "/gastronomia/adega-da-velha/"
       ],
-      "action": "Los 7 candidatos no están en sitemap FR, pero sus fuentes ES actuales Hostinger no coinciden con PR35 (7/7). No copiar HTML/diccionarios antiguos sin conciliar contenido, fotos y datos comerciales. Continuar con Consejos.",
+      "action": "Do not reuse the old preview builder as-is: it removes the assistant widget. Rebuild from exact current source, translate new text, preserve widget/form/WhatsApp, then QA the actual /fr route before index/sitemap.",
       "source_reconciliation": {
         "checked": "2026-12-01",
         "pr": 35,
@@ -83,8 +83,8 @@
         17,
         23
       ],
-      "status": "Fundição Progresso (#119) aparece en sitemap/árbol FR; no duplicar",
-      "action": "Seguir otras rutas de vida nocturna solo con fuente actual y QA."
+      "status": "Fundição and other verified pages are already in FR sitemap; current production route inventory also marks Quadra do Salgueiro as present. Hostinger staging repository branches exist, but no new missing page was verified/published in this run.",
+      "action": "Do not duplicate already-listed nightlife pages. Continue with the next route absent from the live FR sitemap and verify its production source before translating."
     },
     {
       "section": "consejos",
@@ -251,215 +251,41 @@
       "action": "siguiente después"
     }
   ],
-  "target_batch": "Resume PR127 but keep noindex/draft until viewport 390 and 1440 are checked; the shared public /fr runtime is now verified through existing live pages. In parallel proceed to the next missing Hospedaje candidate after current-source/hash/assets/facts reconciliation; do not duplicate AP805/AP1008 or merge PR94 wholesale.",
+  "target_batch": "Resume the priority queue without duplicating live pages: PR120 Studio remains factual-blocked; AP805 gallery QA is complete 26/26; Babbo Osteria is already index/follow and in FR sitemap. The seven PR35 Gastronomy candidates have current-source drift plus widget/form preservation blockers. Next, select a route truly absent from live /fr/sitemap.xml and use a current-source method that preserves dynamic components; do not publish until route QA passes.",
   "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push.",
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "control_branch_head_before": "09cc2f931dc3be4dcc1836a65836ab2dd48a3ccc",
+    "checked_at_utc": "2026-12-01T07:48:32Z",
+    "control_branch_head_before": "fe50edf5d4553f78bb5abd86353d89aedf012971",
     "production_branch_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "preview_branch_head": "a04d5defb3582c1f0064118356d3dc111401ee09",
-    "pr": 127,
-    "pr_state": "open draft",
-    "hostinger_git_fr": {
-      "branch": "release/fr-public-initial-20261115",
-      "directory": "fr",
-      "production_updated": false,
-      "staging_branch": "preview/fr-consejos-lote1-20261201",
-      "staging_directory": "fr-qa-consejos-lote1-20261201",
-      "staging_deployed": true
+    "production_unchanged": true,
+    "hostinger_deployment": {
+      "fr_branch": "release/fr-public-initial-20261115",
+      "fr_directory": "fr",
+      "verified": true
     },
-    "hostinger_staging": {
-      "directory": "fr-qa-consejos-lote1-20261201",
-      "branch": "preview/fr-consejos-lote1-20261201",
-      "deploy_success": true,
-      "three_routes_loaded": true
-    },
-    "route_inventory": {
-      "canonical_routes": 1196,
+    "live_sitemaps": {
+      "root_total": 3588,
+      "canonical_groups": 1196,
       "es": 1196,
       "pt_BR": 1196,
       "en": 1196,
       "fr": 175,
-      "fr_sitemap_coverage_percent": 14.63,
-      "gsc": "not checked"
+      "fr_coverage_percent": 14.63
     },
-    "pr127_routes": [
-      "/consejos/maletas-rio/",
-      "/consejos/rodizio/",
-      "/consejos/souvenirs/"
-    ],
-    "prepared_noindex": 3,
-    "production_published": 0,
-    "indexable_added": 0,
-    "blocked_assets": {
-      "/consejos/sol-calor/": 10,
-      "/consejos/lluvia/": 7
+    "pages": {
+      "new_public": 0,
+      "new_indexable": 0,
+      "ap805_photos_loaded": "26/26",
+      "babbo_osteria": "already live and in FR sitemap"
     },
-    "visual_qa": {
-      "remote_viewport": 340,
-      "desktop_viewport": 1363,
-      "required": [
-        390,
-        1440
-      ],
-      "required_exact_sizes_verified": false,
-      "runtime_lang_on_staging": "es due staging prefix; public /fr runtime not verified"
-    },
-    "findings": [
-      "Static checks passed for the three candidate pages: lang=fr in source, canonical unique, 5 hreflang, noindex, all current translated strings covered; images/scripts preserved.",
-      "Navigation rewrites to existing published FR targets; Shopping, Café Rio and Búzios remain on Spanish routes with availability notice.",
-      "Browser showed three French page titles/texts and the selector in French on isolated staging.",
-      "Staging runtime changes html lang to es because the staging directory prefix is not /fr; this cannot validate the public /fr runtime.",
-      "Responsive exact 390/1440 unavailable: only 340 and 1363 CSS pixel views."
+    "blockers": [
+      "PR120 Studio property facts insufficient; keep draft/noindex",
+      "PR35 Gastronomy current source differs; shared widget/form/WhatsApp require preservation and full DOM translation",
+      "No exact 390/1440 QA completed this run"
     ],
-    "new_site_routes_published": 0,
-    "blocker": "PR127 exact 390/1440 still unavailable and staging lang remains es due path prefix; candidate media unresolved. Public /fr runtime has been confirmed on current live pages.",
-    "additional_candidate_triage": [
-      {
-        "route": "/consejos/seguro-viaje/",
-        "pr26_source_sha": "3dd9266f4740ea2d7bed768791a624296c80c2d3",
-        "hostinger_sha": "30484a5e167ecbab46dccd80b2951ce77c762340",
-        "exact_match": false,
-        "dictionary": "assets/js/translations/fr/consejos-seguro-viaje-paralelo.json",
-        "dictionary_sha": "ce816ec69768b2de03180eaf4a801006fe91d5ae",
-        "raw_key_match": "24/26",
-        "preview_created": false,
-        "editorial_review_required": "PR26 manifest requires factual review of insurance coverage and emergency guidance."
-      },
-      {
-        "route": "/consejos/estado-del-mar-playas/",
-        "pr26_source_sha": "20cb802009b0fc42b7ef1f79e1d330a230ab8565",
-        "hostinger_sha": "beee8083a1c4034148692cbab243d5907c754632",
-        "exact_match": false,
-        "dictionary": "assets/js/translations/fr/consejos-estado-del-mar-playas-paralelo.json",
-        "dictionary_sha": "4316d62b5bca9a8a0f66139476c8a8ea0cb77010",
-        "raw_key_match": "46/48",
-        "preview_created": false,
-        "editorial_review_required": "PR26 manifest requires factual review of INEA/balneability and beach-safety claims."
-      }
-    ],
-    "staged_previews": 3,
-    "checked_at_utc": "2026-12-01T06:28:45Z",
-    "fr_folder_file_entries": 180,
-    "consejos_routes_present": [
-      "/fr/consejos/",
-      "/fr/consejos/20-consejos/",
-      "/fr/consejos/electricidad-adaptadores/",
-      "/fr/consejos/errores-rio/",
-      "/fr/consejos/revisar-alojamiento/"
-    ],
-    "duplicate_route_skipped": "/consejos/errores-rio/",
-    "candidate_triage": [
-      {
-        "route": "/consejos/trampas-turista/",
-        "language": "fr",
-        "status": "not_generated_source_drift_assets_unverified",
-        "pr26_source_git_blob_sha": "2152f1e7c6a5ba5c035ab8f010a089a279c8b8f5",
-        "hostinger_current_git_blob_sha": "90a7328fb864b071b515b499f0c8205c9d4a67b8",
-        "exact_source_match": false,
-        "dictionary": "assets/js/translations/fr/consejos-trampas-turista-paralelo.json",
-        "dictionary_git_blob_sha": "8bec3cfa5d25bad51e1f4744790892d786ccc5b5",
-        "dictionary_entries": 72,
-        "raw_key_matches": 70,
-        "missing_common_brand_strings": 2,
-        "external_image_refs": 2,
-        "external_image_http_status": "not verified; web fetch tool could not access media URLs",
-        "script_refs": [
-          "/assets/js/site.js"
-        ],
-        "form_count": 1,
-        "preview_created": false,
-        "production_changed": false
-      },
-      {
-        "route": "/consejos/atardeceres-inolvidables/",
-        "language": "fr",
-        "status": "not_generated_source_drift_assets_unverified",
-        "pr26_source_git_blob_sha": "ef7c1c2b634e338d80fadd745f6d35abc70dec79",
-        "hostinger_current_git_blob_sha": "a699f32142a4538e7a0590405a659bea3c0f57f3",
-        "exact_source_match": false,
-        "dictionary": "assets/js/translations/fr/consejos-atardeceres-inolvidables-paralelo.json",
-        "dictionary_git_blob_sha": "561b7c5cc0a5bb676fdc7ca8e2aa6dac94987c86",
-        "dictionary_entries": 25,
-        "raw_key_matches": 22,
-        "missing_strings": [
-          "Atardeceres inolvidables | Ernestinho Carioca",
-          "ERNESTINHO CARIOCA",
-          "Río no se visita. Se vive."
-        ],
-        "external_image_refs": 8,
-        "external_image_http_status": "not verified; web fetch tool could not access media URLs",
-        "script_refs": [
-          "/assets/js/site.js",
-          "/assets/js/translations/editorial-lote1.js?v=20261102a"
-        ],
-        "form_count": 1,
-        "preview_created": false,
-        "production_changed": false
-      },
-      {
-        "route": "/consejos/perfiles-viajero/",
-        "language": "fr",
-        "status": "not_generated_source_drift_assets_unverified",
-        "pr26_source_git_blob_sha": "33700a3349486820ad300945b2770e828e15a17a",
-        "hostinger_current_git_blob_sha": "ffdf8797353b05e936ba33629ff058783e679ba6",
-        "exact_source_match": false,
-        "dictionary": "assets/js/translations/fr/consejos-perfiles-viajero-paralelo.json",
-        "dictionary_git_blob_sha": "cec89dd80b1600dea56834f4327203b6adc46db8",
-        "dictionary_entries": 56,
-        "raw_key_matches": 54,
-        "missing_common_brand_strings": 2,
-        "external_image_refs": 2,
-        "external_image_http_status": "not verified; web fetch tool could not access media URLs",
-        "script_refs": [
-          "/assets/js/site.js"
-        ],
-        "form_count": 1,
-        "preview_created": false,
-        "production_changed": false
-      }
-    ],
-    "next": "Keep PR127 noindex/draft. Resolve visual/runtime validation; continue only with source-current Consejos candidates whose images/dynamic behavior can be QAed, without copying stale PR26 render output.",
-    "staging_runtime": {
-      "routes_checked": 3,
-      "visible_french_content": true,
-      "canonical_public_fr": true,
-      "robots": "noindex,follow",
-      "lang": "es on staging path",
-      "viewport_css_px": 340,
-      "exact_390_1440": false,
-      "image_lazy_states": "some loaded, some unresolved",
-      "forms": 1
-    },
-    "production_unchanged": true,
-    "live_checks": {
-      "electricity_adaptors": {
-        "lang": "fr",
-        "canonical": true,
-        "robots": "index,follow",
-        "hreflang_count": 5,
-        "viewport": 340,
-        "overflow": false
-      },
-      "ap805": {
-        "lang": "fr",
-        "canonical": true,
-        "robots": "index,follow",
-        "hreflang_count": 5,
-        "viewport": 340,
-        "overflow": false,
-        "gallery": "2/26 tested, loaded"
-      },
-      "ap1008": {
-        "lang": "fr",
-        "canonical": true,
-        "robots": "index,follow",
-        "hreflang_count": 5,
-        "viewport": 340,
-        "overflow": false,
-        "gallery": "15/15 loaded and navigated"
-      }
-    }
+    "gsc": "not checked",
+    "next": "select a genuinely missing FR route with source and dynamic-component coverage"
   }
 }
