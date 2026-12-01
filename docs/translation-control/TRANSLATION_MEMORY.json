@@ -1025,7 +1025,7 @@
     {
       "route": "/gastronomia/oteque/",
       "language": "fr",
-      "status": "draft_manual_current_source_strings_not_page_not_approved",
+      "status": "draft_manual_current_source_strings_and_shared_ui_not_page_not_approved",
       "translation_origin": "14 manually translated labels, metadata/support copy from current Hostinger source; old PR35 Oteque dictionary separately retained (60 entries, 59/60 literal key matches).",
       "source_hostinger_chars": 36324,
       "source_hostinger_bytes": 36725,
@@ -1096,10 +1096,139 @@
         {
           "es": "¡Hola! Soy Ernestinho Carioc-IA. Te ayudo a encontrar la guía de Río que buscas. ¿Por dónde empezamos?",
           "fr": "Bonjour ! Je suis Carioc-IA d’Ernestinho. Je vous aide à trouver le guide de Rio que vous cherchez. Par quoi commençons-nous ?"
+        },
+        {
+          "es": "Guía de Río",
+          "fr": "Guide de Rio"
+        },
+        {
+          "es": "Tours y Experiencias",
+          "fr": "Circuits et expériences"
+        },
+        {
+          "es": "Transportes",
+          "fr": "Transports"
+        },
+        {
+          "es": "Hospedaje",
+          "fr": "Hébergement"
+        },
+        {
+          "es": "Compras",
+          "fr": "Shopping"
+        },
+        {
+          "es": "Café Río",
+          "fr": "Café Rio"
+        },
+        {
+          "es": "Consejos",
+          "fr": "Conseils pratiques"
+        },
+        {
+          "es": "Navegación principal",
+          "fr": "Navigation principale"
+        },
+        {
+          "es": "Redes sociales",
+          "fr": "Réseaux sociaux"
+        },
+        {
+          "es": "Abrir TikTok",
+          "fr": "Ouvrir TikTok"
+        },
+        {
+          "es": "Abrir Instagram",
+          "fr": "Ouvrir Instagram"
+        },
+        {
+          "es": "Contactar por WhatsApp",
+          "fr": "Contacter via WhatsApp"
+        },
+        {
+          "es": "Español",
+          "fr": "Espagnol"
+        },
+        {
+          "es": "Português (Brasil)",
+          "fr": "Portugais (Brésil)"
+        },
+        {
+          "es": "English",
+          "fr": "Anglais"
+        },
+        {
+          "es": "Cambiar idioma",
+          "fr": "Changer de langue"
+        },
+        {
+          "es": "Português",
+          "fr": "Portugais"
+        },
+        {
+          "es": "Abrir asistente",
+          "fr": "Ouvrir l’assistant"
+        },
+        {
+          "es": "Cerrar asistente",
+          "fr": "Fermer l’assistant"
+        },
+        {
+          "es": "Escribe tu pregunta…",
+          "fr": "Écrivez votre question…"
+        },
+        {
+          "es": "HABLAR CON ERNESTINHO POR WHATSAPP",
+          "fr": "ÉCRIRE À ERNESTINHO SUR WHATSAPP"
+        },
+        {
+          "es": "RÍO DE JANEIRO, DESDE MI MIRADA",
+          "fr": "RIO DE JANEIRO, VU PAR MON REGARD"
+        },
+        {
+          "es": "Privacidad, precios y condiciones",
+          "fr": "Confidentialité, tarifs et conditions"
+        },
+        {
+          "es": "Tu guía rápida de Río",
+          "fr": "Votre guide rapide de Rio"
+        },
+        {
+          "es": "Quiero un tour",
+          "fr": "Je veux une visite"
+        },
+        {
+          "es": "Necesito un traslado",
+          "fr": "J’ai besoin d’un transfert"
+        },
+        {
+          "es": "¿Dónde puedo comer?",
+          "fr": "Où puis-je manger ?"
+        },
+        {
+          "es": "¿Dónde puedo guardar mi maleta?",
+          "fr": "Où puis-je laisser ma valise ?"
+        },
+        {
+          "es": "¿Cómo me muevo por Río?",
+          "fr": "Comment me déplacer à Rio ?"
+        },
+        {
+          "es": "Enviar",
+          "fr": "Envoyer"
+        },
+        {
+          "es": "Respuestas preparadas con información de la guía.",
+          "fr": "Réponses préparées à partir des informations du guide."
         }
       ],
       "page_generated": false,
-      "published": false
+      "published": false,
+      "source_sha256": "4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e",
+      "source_captured_at": "2026-12-01T13:33:58Z",
+      "manual_draft_pairs": 45,
+      "untranslated_ui_and_markup": "Review meta/social metadata, shared navigation links and language selector behavior, image alt text, map/form labels, and Carioc-IA runtime. Translation memory only; no HTML or publication.",
+      "gsc_indexed": null
     }
   ],
   "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive. Hostinger and GitHub source hashes must match before promoting; current route exists does not imply content is translation-complete.",
@@ -1373,5 +1502,5 @@
       "status": "source_recovered_and_14_FR_strings_drafted_no_page"
     }
   ],
-  "execution_note": "2026-12-01 2026-12-01T07:48:32Z: AP805 gallery QA expanded from 2/26 to 26/26 loaded; Babbo Osteria confirmed already published/in sitemap; PR120 still factual-blocked. Seven PR35 candidates compared with current Hostinger: source content changed and shared widgets/forms must be preserved; no new HTML produced. 2026-12-01 08:54 UTC: Casa Ñata and Casa Venti were already published FR routes; runtime QA logged in MASTER_TRANSLATIONS. These checks document live page behavior only, not translation approval. No new translation-memory text extracted or approved this run; no route or production branch changed. 2026-12-01 2026-12-01T09:38:33Z: PR121 (merge 77f86c1e57e262cdd4463d1a2f856a4ad1265113) was already merged and in production. Nosso page/hub match current deployed Git; page visually and technically checked on Hostinger (six gallery photos loaded); no translation approval or Google indexation inferred. No new URL published this run. 2026-12-01 2026-12-01T10:40:46Z: PR128 Kurt Leblon current-source candidate prepared (commit eb553885), static checks 16 images preserved, one form, noindex/follow, self canonical and five hreflang. Nested Hostinger staging URL prefix causes shared site.js to detect Spanish; actual canonical /fr runtime therefore remains untested. Viewport 340/document 337/no overflow, but only 2/16 images initially loaded and lazy gallery not checked. Adega da Velha then reconciled: current source 40,516 chars vs old 22,366, dictionary 25/25 literal key presence only, with 16 images, form, Carioc-IA markers and WhatsApp; no page generated. Live sitemaps: root 3,588 (1,196 each ES/PT-BR/EN), FR 175/1,196 (14.63% presence), neither candidate listed; zero production changes, GSC not checked. 2026-12-01: Reviewed stored PR35 dictionary for Adega da Velha (25/25 literal keys in current source; not full coverage) and manually drafted FR for 15 current article headings/paragraphs plus CTA/footer copy, stored with exact source provenance. No HTML generated, no images/markup changed, no publication. Continue with remaining dynamic/static strings and canonical-path QA before PR. 2026-12-01: Completed the four previously uncovered Adega visible text blocks (address, hours, assistant greeting, footer rights). In combination with 25 recovered PR35 dictionary entries, all 33 extracted heading/paragraph/figcaption blocks are now covered; this is not full DOM/script QA. No HTML or PR created; no publication. 2026-12-01: PR129 opened as draft from current Hostinger source, commit 92af062. It reuses 25 PR35 dict entries and 27 current-source manual pairs; 33 extracted article heading/body/caption blocks covered, but shared nav/assistant/rendered DOM/lazy images/form and canonical runtime remain unverified. Static: 16/16 img src preserved, one form, one iframe/map, six scripts, FR self-canonical/five hreflang, noindex. No Hostinger deployment or production change. 2026-12-01: Reused saved PR35 Oteque dictionary (60 entries, 59/60 literal matches; not full coverage) and manually drafted 14 current-source label/CTA/footer/assistant strings. Current Hostinger source is 36,324 chars vs old PR35 18,862; it contains 9 images, one form, one map iframe, Carioc-IA and WhatsApp. No HTML or preview generated; no publication."
+  "execution_note": "2026-12-01: Oteque source re-read from Hostinger (36,324 chars; SHA-256 4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e). Added 31 manually drafted French navigation/assistant pairs to existing source-specific memory (now 45); not approved, no HTML/deployment."
 }
