@@ -18618,7 +18618,7 @@
     "control_head_before": "3648bd084f843f554daebf48113b1c8a26c8d528",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "recovered_existing": "PR35 Adega dictionary 25 entries; 25/25 literal strings matched current Hostinger HTML but not full translation coverage",
-    "draft_translation": "15 current French headings/body/CTA/footer pairs manually added to TRANSLATION_MEMORY; source 40,516 chars; no HTML produced",
+    "draft_translation": "23 current-source strings manually translated and saved in TRANSLATION_MEMORY; no HTML/page produced",
     "published": 0,
     "indexable": 0,
     "production_unchanged": true,
@@ -18627,7 +18627,7 @@
     "route_denominator": 1196,
     "fr_sitemap": 175,
     "fr_sitemap_percent": 14.63,
-    "adega_translation_pairs_saved": 15,
+    "adega_translation_pairs_saved": 23,
     "adega_page_generated": false,
     "pr128": "open draft/noindex"
   }
