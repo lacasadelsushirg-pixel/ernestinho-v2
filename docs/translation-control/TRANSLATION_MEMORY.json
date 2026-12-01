@@ -1265,6 +1265,25 @@
           "Ernestinho Carioca"
         ],
         "attribute_note": "Ernestinho Carioca alt/ARIA is a proper brand string; retain unchanged."
+      },
+      "current_source_recheck": {
+        "checked_at_utc": "2026-12-01T19:33:26Z",
+        "hostinger_chars": 36324,
+        "pr35_dictionary_entries": 60,
+        "literal_matches": "59/60",
+        "unmatched_dictionary_key": "© Ernestinho Carioca · Guía independiente de Río de Janeiro",
+        "interpretation": "stale PR35 key absent from current source; not a current translation gap",
+        "existing_saved_draft_pairs": 47,
+        "existing_audit_branch": "audit/continuidad-50-oteque-20261114",
+        "audit_branch_file": "gastronomia/oteque/index.html",
+        "audit_branch_blob": "9129914e9b78ceaa06301cd7e5fcbe12326901f7",
+        "fr_page_in_audit_branch": false,
+        "live_fr_page": false,
+        "sitemap_present": false,
+        "open_pr": false,
+        "new_pairs_added": 0,
+        "page_generated": false,
+        "qa": "canonical /fr runtime unavailable; do not generate/publish yet"
       }
     },
     {
@@ -2182,7 +2201,19 @@
         "fallback_links": "sections without FR version route to ES"
       },
       "status_note": "Existing published page, not created or promoted this run. French article rendered in browser; numeric HTTP status not captured. Sitemap inclusion confirms discovery signal only; GSC not checked.",
-      "gsc_indexed": null
+      "gsc_indexed": null,
+      "remote_browser_recheck": {
+        "checked_at_utc": "2026-12-01T19:33:26Z",
+        "main_article": "French",
+        "fallback_section_links": "Spanish",
+        "assistant_language": "Spanish",
+        "map_iframe": "about:blank",
+        "viewport_screenshot_css_width": 340,
+        "http_numeric_status": "not captured",
+        "page_already_live_and_sitemap_listed": true,
+        "new_page_or_translation": false,
+        "gsc": null
+      }
     },
     {
       "route": "/gastronomia/cafe-do-alto/",
@@ -2484,5 +2515,5 @@
       "status": "source_recovered_and_14_FR_strings_drafted_no_page"
     }
   ],
-  "execution_note": "2026-12-01: Plage Café current source recovered (30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09); old PR35 dictionary 27 entries/21 literal matches. Added 10 current-source manual French draft pairs for missing article content; no page generated or deployed. Current run reconciled existing Confeitaria Colombo live page against Hostinger/release branch; no new translation strings were added and no page was generated. Do not count it as newly published. Next checkpoint: resume /gastronomia/coisas-de-bamba/ using existing source-aligned memory (38 draft/shared pairs; source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59); reconcile open PR/live sitemap first; don't retranslate from scratch. Root-source check: Hostinger ES source Confeitaria Colombo (52,146 chars) differs from revision/rendimiento-traducciones-81a904c blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); no root directory Git mapping in Hostinger repository list. No ES/PT-BR/EN write/deployment authorized from that stale snapshot. Cafe do Alto was found already live/indexable and in FR sitemap; exact source blob verified; no new translations or page generated. Next checkpoint: Coisas de Bamba (saved 38 pairs; no PR/branch or release file; absent from FR sitemap) and runtime QA gating. Reverified Coisas source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59 and saved 38 pair checkpoint; added 9 metadata/alt draft pairs; no page generated or deployed."
+  "execution_note": "2026-12-01: Plage Café current source recovered (30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09); old PR35 dictionary 27 entries/21 literal matches. Added 10 current-source manual French draft pairs for missing article content; no page generated or deployed. Current run reconciled existing Confeitaria Colombo live page against Hostinger/release branch; no new translation strings were added and no page was generated. Do not count it as newly published. Next checkpoint: resume /gastronomia/coisas-de-bamba/ using existing source-aligned memory (38 draft/shared pairs; source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59); reconcile open PR/live sitemap first; don't retranslate from scratch. Root-source check: Hostinger ES source Confeitaria Colombo (52,146 chars) differs from revision/rendimiento-traducciones-81a904c blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); no root directory Git mapping in Hostinger repository list. No ES/PT-BR/EN write/deployment authorized from that stale snapshot. Cafe do Alto was found already live/indexable and in FR sitemap; exact source blob verified; no new translations or page generated. Next checkpoint: Coisas de Bamba (saved 38 pairs; no PR/branch or release file; absent from FR sitemap) and runtime QA gating. Reverified Coisas source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59 and saved 38 pair checkpoint; added 9 metadata/alt draft pairs; no page generated or deployed. Remote browser recheck 2026-12-01T19:33:26Z: existing Confeitaria Colombo is visibly French, but fallback section links and assistant remain Spanish and map iframe is about:blank; no numeric HTTP status captured, no changes made. Oteque current Hostinger HTML rechecked at 36,324 chars; PR35 dictionary 59/60 literal matches, with the unmatched © line absent from current source (stale key, not a translation gap); reused 47 saved draft pairs, added none. Existing audit branch audit/continuidad-50-oteque-20261114 contains only the Spanish source blob; no Oteque FR page, PR or FR sitemap entry found. No page generated/published."
 }
