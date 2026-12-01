@@ -863,6 +863,112 @@
       "published": true,
       "new_publication_this_run": false,
       "gsc_indexed": null
+    },
+    {
+      "route": "/gastronomia/adega-da-velha/",
+      "language": "fr",
+      "status": "draft_translation_memory_not_page_not_approved",
+      "translation_origin": "Manual draft from current Hostinger source, cross-checked against PR35 dictionary; current source hash mismatch with PR35; source git blob fa3cff2ed68f067b77680c2977366365ab7dd2aa; 25/25 dictionary literal keys are only spot-check, not full coverage.",
+      "source_chars": 40516,
+      "source_bytes": 40981,
+      "existing_dictionary_blob": "e43c351067c848d9bf7e9f75fd7cc0f5a8714adf",
+      "draft_pairs": [
+        {
+          "es": "Cocina nordestina, boteco de barrio y patrimonio carioca en Botafogo.",
+          "fr": "Cuisine du Nordeste, botequim de quartier et patrimoine carioca à Botafogo."
+        },
+        {
+          "es": "Identidad y ambiente visual",
+          "fr": "Identité et ambiance"
+        },
+        {
+          "es": "Adega da Velha está en Rua Paulo Barreto, 25, Botafogo, y su identidad combina boteco carioca con cocina nordestina. Riotur cuenta que la antigua adega pasó a manos del cearense Francisco a comienzos de los años 1980 y que la casa terminó consolidándose alrededor de sabores del Nordeste. En 2013 fue reconocida como Patrimonio Cultural Carioca. Yo la recomendaría a quien quiere conocer un bar de barrio con historia y platos para compartir, lejos de una experiencia formal de restaurante.",
+          "fr": "Adega da Velha se trouve au 25, Rua Paulo Barreto, à Botafogo. Son identité associe le botequim carioca à la cuisine du Nordeste. Selon Riotur, l’ancienne adega est passée aux mains de Francisco, originaire du Ceará, au début des années 1980, puis s’est affirmée autour des saveurs du Nordeste. En 2013, elle a été reconnue comme patrimoine culturel de Rio. Je la conseillerais à ceux qui veulent découvrir un bar de quartier chargé d’histoire et des plats à partager, loin d’un restaurant formel."
+        },
+        {
+          "es": "Historia y propuesta",
+          "fr": "Histoire et concept"
+        },
+        {
+          "es": "La cocina se entiende mejor a través de ingredientes como carne seca o carne de sol, baião de dois, aipim y queijo coalho. Riotur también destaca cachaças y cerveza; VEJA documentó en 2026 pastel de carne seca, baião con carne de sol y aipim, estrogonofe de moela y un postre de goiabada caliente con helado de queso. Esos ejemplos explican el repertorio, pero no deben convertirse en una carta fija. Antes de pedir preguntaría qué está disponible y el tamaño real de cada porción.",
+          "fr": "La cuisine se découvre à travers des ingrédients comme la carne seca ou la carne de sol, le baião de dois, l’aipim et le queijo coalho. Riotur met aussi en avant la cachaça et la bière ; en 2026, VEJA a cité un pastel à la carne seca, un baião à la carne de sol et à l’aipim, un stroganoff de gésiers et un dessert de goiabada chaude accompagné de glace au fromage. Ces exemples donnent une idée de la cuisine, mais ne constituent pas une carte permanente. Avant de commander, je demanderais ce qui est disponible et quelle est la taille réelle des portions."
+        },
+        {
+          "es": "Mi lectura personal como Ernestinho",
+          "fr": "Mon regard personnel, par Ernestinho"
+        },
+        {
+          "es": "Para una primera visita empezaría con una entrada pequeña y después elegiría una preparación más sustanciosa al centro. Si hay pastel de carne seca, funciona bien para abrir; un baião con carne de sol permite entender mejor la lógica de la casa. Si te interesa la casquería, preguntaría por la moela antes de darla por segura. En pareja, compartir ayuda a probar más; con amigos, pedir por rondas evita llenar la mesa de porciones pesadas de una sola vez.",
+          "fr": "Pour une première visite, je commencerais par une petite entrée, puis je choisirais un plat plus consistant à partager. S’il y a un pastel à la carne seca, c’est une bonne façon de commencer ; un baião à la carne de sol permet de mieux comprendre l’esprit de la maison. Si les abats vous intéressent, demandez si la moela est disponible. À deux, partager permet de goûter davantage ; entre amis, commander en plusieurs fois évite de couvrir la table de plats copieux d’un seul coup."
+        },
+        {
+          "es": "Qué pedir y por qué",
+          "fr": "Que commander et pourquoi"
+        },
+        {
+          "es": "La cachaça forma parte de la identidad del boteco, pero yo no convertiría la visita en una degustación improvisada. Preguntaría al equipo qué botellas o medidas ofrecen y elegiría según la comida. Para quien no bebe alcohol, revisaría jugos, refrescos y agua disponibles. En familia, la carta amplia puede facilitar una comida, aunque conviene explicar a niños ingredientes como carne seca, queijo coalho o moela. Si hay alergias, consulta lácteos, frituras compartidas y salsas.",
+          "fr": "La cachaça fait partie de l’identité du botequim, mais je ne transformerais pas la visite en dégustation improvisée. Je demanderais à l’équipe quelles bouteilles ou doses sont proposées, puis je choisirais selon le repas. Pour ceux qui ne boivent pas d’alcool, vérifiez les jus, les sodas et l’eau disponibles. En famille, la variété de la carte peut faciliter le repas, mais mieux vaut expliquer aux enfants des ingrédients comme la carne seca, le queijo coalho ou la moela. En cas d’allergie, renseignez-vous sur les produits laitiers, les friteuses partagées et les sauces."
+        },
+        {
+          "es": "Experiencia según el momento del día",
+          "fr": "L’expérience selon le moment de la journée"
+        },
+        {
+          "es": "Las guías publican horarios amplios, con operación que puede extenderse hasta tarde en algunos días, pero no fijaría una franja permanente sin comprobar el canal de la casa. Riotur publica como referencia el teléfono (21) 2286-2176 e Instagram @adegadavelha. Para viernes, sábado o un grupo grande, yo confirmaría mesa y último pedido. VEJA mencionó alrededor de 70 plazas, pero capacidad física no significa disponibilidad inmediata cuando el boteco está lleno.",
+          "fr": "Les guides indiquent des horaires étendus, avec une fermeture tardive certains jours, mais je ne fixerais pas d’horaire permanent sans vérifier les informations de l’établissement. Riotur donne à titre indicatif le numéro (21) 2286-2176 et le compte Instagram @adegadavelha. Pour un vendredi, un samedi ou un grand groupe, je confirmerais la table et l’heure de dernière commande. VEJA a mentionné environ 70 places ; la capacité ne garantit toutefois pas une disponibilité immédiate lorsque le botequim est plein."
+        },
+        {
+          "es": "Información práctica",
+          "fr": "Informations pratiques"
+        },
+        {
+          "es": "Mi consejo sobre presupuesto es pedir precio y tamaño antes de sumar varias porciones. Las cifras publicadas por VEJA en junio de 2026 son referencias fechadas, no un tarifario permanente. Una mesa con entrada, carne de sol, baião, bebidas y postre puede subir bastante frente a un almuerzo simple. Si buscas una comida ligera, escogería menos platos y compartiría. Si buscas justamente una mesa abundante de boteco, la casa encaja mejor y permite descubrir sabores regionales sin transformar la salida en una cena de protocolo.",
+          "fr": "Pour maîtriser le budget, demandez le prix et la taille des portions avant d’en ajouter plusieurs. Les montants publiés par VEJA en juin 2026 sont des repères datés, pas un tarif permanent. Une table avec entrée, carne de sol, baião, boissons et dessert peut coûter sensiblement plus qu’un déjeuner simple. Pour un repas léger, je choisirais moins de plats à partager. Si vous cherchez justement une table généreuse de botequim, l’endroit s’y prête et permet de découvrir des saveurs régionales sans transformer la sortie en dîner guindé."
+        },
+        {
+          "es": "Mi consejo específico",
+          "fr": "Mon conseil"
+        },
+        {
+          "es": "Botafogo permite integrar la visita a un día por el barrio sin grandes traslados. Desde el metro se puede completar el recorrido a pie o con aplicación, según calor y punto de salida. Yo la combinaría con una caminata por Botafogo y no con otra reserva demasiado ajustada. La fortaleza editorial es clara: patrimonio, historia de barrio y cocina nordestina reconocible. La limitación práctica es que menú, precio, horario y accesibilidad física deben confirmarse antes de salir.",
+          "fr": "Botafogo permet d’intégrer cette visite à une journée dans le quartier sans longs trajets. Depuis le métro, on peut poursuivre à pied ou en voiture via une application, selon la chaleur et le point de départ. Je la combinerais avec une promenade à Botafogo, sans prévoir une autre réservation trop serrée. Ses atouts sont clairs : patrimoine, histoire locale et cuisine du Nordeste. En pratique, il faut confirmer le menu, les prix, les horaires et l’accessibilité avant de partir."
+        },
+        {
+          "es": "Cómo llegar y mapa",
+          "fr": "Accès et carte"
+        },
+        {
+          "es": "Qué combinar cerca",
+          "fr": "À combiner dans les environs"
+        },
+        {
+          "es": "Esta parada tiene más sentido si aprovechas para caminar por el barrio y conocer el entorno, en lugar de depender de un único restaurante para toda la salida. Comprueba las opciones de transporte de regreso si terminas tarde.",
+          "fr": "Cette halte prend tout son sens si vous en profitez pour vous promener dans le quartier et découvrir les environs, plutôt que de dépendre d’un seul restaurant pour toute la sortie. Vérifiez les moyens de transport pour le retour si vous terminez tard."
+        },
+        {
+          "es": "Galería completa",
+          "fr": "Galerie complète"
+        },
+        {
+          "es": "¿QUIERES CONOCER RÍO CONMIGO?",
+          "fr": "ENVIE DE DÉCOUVRIR RIO AVEC MOI ?"
+        },
+        {
+          "es": "Diseñamos tu itinerario o te acompaño en un tour privado exclusivo.",
+          "fr": "Nous concevons votre itinéraire ou je vous accompagne lors d’une visite privée exclusive."
+        },
+        {
+          "es": "Todos los derechos reservados.",
+          "fr": "Tous droits réservés."
+        },
+        {
+          "es": "Diseñado para viajeros que buscan vivir Río de forma real y auténtica.",
+          "fr": "Pensé pour les voyageurs qui souhaitent découvrir Rio de façon authentique."
+        }
+      ],
+      "untranslated_ui_and_markup": "Need merge/reconcile remaining 25 stored keys against current source, image alt texts, header/footer, assistant UI, map link and dynamic scripts. Not an HTML page and not approved for publication.",
+      "published": false,
+      "gsc_indexed": null
     }
   ],
   "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive. Hostinger and GitHub source hashes must match before promoting; current route exists does not imply content is translation-complete.",
@@ -1112,5 +1218,5 @@
       "status": "source_recovered_source_drift_triaged_no_fr_page_generated"
     }
   ],
-  "execution_note": "2026-12-01 2026-12-01T07:48:32Z: AP805 gallery QA expanded from 2/26 to 26/26 loaded; Babbo Osteria confirmed already published/in sitemap; PR120 still factual-blocked. Seven PR35 candidates compared with current Hostinger: source content changed and shared widgets/forms must be preserved; no new HTML produced. 2026-12-01 08:54 UTC: Casa Ñata and Casa Venti were already published FR routes; runtime QA logged in MASTER_TRANSLATIONS. These checks document live page behavior only, not translation approval. No new translation-memory text extracted or approved this run; no route or production branch changed. 2026-12-01 2026-12-01T09:38:33Z: PR121 (merge 77f86c1e57e262cdd4463d1a2f856a4ad1265113) was already merged and in production. Nosso page/hub match current deployed Git; page visually and technically checked on Hostinger (six gallery photos loaded); no translation approval or Google indexation inferred. No new URL published this run. 2026-12-01 2026-12-01T10:40:46Z: PR128 Kurt Leblon current-source candidate prepared (commit eb553885), static checks 16 images preserved, one form, noindex/follow, self canonical and five hreflang. Nested Hostinger staging URL prefix causes shared site.js to detect Spanish; actual canonical /fr runtime therefore remains untested. Viewport 340/document 337/no overflow, but only 2/16 images initially loaded and lazy gallery not checked. Adega da Velha then reconciled: current source 40,516 chars vs old 22,366, dictionary 25/25 literal key presence only, with 16 images, form, Carioc-IA markers and WhatsApp; no page generated. Live sitemaps: root 3,588 (1,196 each ES/PT-BR/EN), FR 175/1,196 (14.63% presence), neither candidate listed; zero production changes, GSC not checked."
+  "execution_note": "2026-12-01 2026-12-01T07:48:32Z: AP805 gallery QA expanded from 2/26 to 26/26 loaded; Babbo Osteria confirmed already published/in sitemap; PR120 still factual-blocked. Seven PR35 candidates compared with current Hostinger: source content changed and shared widgets/forms must be preserved; no new HTML produced. 2026-12-01 08:54 UTC: Casa Ñata and Casa Venti were already published FR routes; runtime QA logged in MASTER_TRANSLATIONS. These checks document live page behavior only, not translation approval. No new translation-memory text extracted or approved this run; no route or production branch changed. 2026-12-01 2026-12-01T09:38:33Z: PR121 (merge 77f86c1e57e262cdd4463d1a2f856a4ad1265113) was already merged and in production. Nosso page/hub match current deployed Git; page visually and technically checked on Hostinger (six gallery photos loaded); no translation approval or Google indexation inferred. No new URL published this run. 2026-12-01 2026-12-01T10:40:46Z: PR128 Kurt Leblon current-source candidate prepared (commit eb553885), static checks 16 images preserved, one form, noindex/follow, self canonical and five hreflang. Nested Hostinger staging URL prefix causes shared site.js to detect Spanish; actual canonical /fr runtime therefore remains untested. Viewport 340/document 337/no overflow, but only 2/16 images initially loaded and lazy gallery not checked. Adega da Velha then reconciled: current source 40,516 chars vs old 22,366, dictionary 25/25 literal key presence only, with 16 images, form, Carioc-IA markers and WhatsApp; no page generated. Live sitemaps: root 3,588 (1,196 each ES/PT-BR/EN), FR 175/1,196 (14.63% presence), neither candidate listed; zero production changes, GSC not checked. 2026-12-01: Reviewed stored PR35 dictionary for Adega da Velha (25/25 literal keys in current source; not full coverage) and manually drafted FR for 15 current article headings/paragraphs plus CTA/footer copy, stored with exact source provenance. No HTML generated, no images/markup changed, no publication. Continue with remaining dynamic/static strings and canonical-path QA before PR."
 }
