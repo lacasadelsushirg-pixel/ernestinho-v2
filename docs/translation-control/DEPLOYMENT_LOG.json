@@ -1257,7 +1257,7 @@
         "production_changed": false,
         "gsc": "not checked; sitemap presence is not Google indexation"
       },
-      "next": "Do not duplicate or republish this route. Continue with a distinct genuinely missing FR candidate; keep dynamic-ui/fallback destinations as explicit QA items and do not claim this route fully runtime-approved."
+      "next": "Resume /gastronomia/coisas-de-bamba/ from the saved current-source FR draft memory; do not translate its already mapped strings again. First reconcile any open branch/PR against the current Hostinger source, existing /fr route and sitemap; use the saved host source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59 and 38 draft/shared pairs as checkpoint. Generate or promote only after dynamic/UI and canonical-path QA; if that canonical runtime QA remains unavailable, record the precise block and move to a different unique current-source candidate."
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
@@ -1312,7 +1312,7 @@
       "production_changed": false,
       "gsc": "not checked; sitemap presence is not Google indexation"
     },
-    "next": "Do not duplicate or republish this route. Continue with a distinct genuinely missing FR candidate; keep dynamic-ui/fallback destinations as explicit QA items and do not claim this route fully runtime-approved."
+    "next": "Resume /gastronomia/coisas-de-bamba/ from the saved current-source FR draft memory; do not translate its already mapped strings again. First reconcile any open branch/PR against the current Hostinger source, existing /fr route and sitemap; use the saved host source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59 and 38 draft/shared pairs as checkpoint. Generate or promote only after dynamic/UI and canonical-path QA; if that canonical runtime QA remains unavailable, record the precise block and move to a different unique current-source candidate."
   },
   "counts": {
     "route_denominator_verified": 1196,
