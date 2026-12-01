@@ -67,7 +67,7 @@
         36,
         40
       ],
-      "status": "PR129 Adega da Velha current-source HTML candidate prepared (commit 92af062, one file, draft/noindex). 33 extracted article text blocks are covered by saved memory+PR35 dictionary; only static checks completed. No staging deploy or production change. Oteque independently recovered: current Hostinger 36,324 chars vs old PR35 18,862; dictionary 59/60 literal match; saved 14 manual UI/CTA/assistant/footer strings. Contains 9 images, form, map iframe, Carioc-IA and WhatsApp; no HTML produced.",
+      "status": "Oteque recuperado desde la fuente Hostinger actual (36,324 caracteres, SHA-256 4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e); diccionario PR35: 60 entradas y 59/60 coincidencias literales; memoria manual FR: 45 pares de borrador (31 añadidos ahora). Aún sin HTML, PR ni despliegue; 9 imágenes, formulario, mapa, seis marcas Carioc-IA y CTA WhatsApp preservados en la fuente.",
       "translation_candidate_routes_not_in_fr_sitemap": [
         "/gastronomia/coisas-de-bamba/",
         "/gastronomia/iraja-redux/",
@@ -77,7 +77,7 @@
         "/gastronomia/talho-capixaba-ipanema/",
         "/gastronomia/adega-da-velha/"
       ],
-      "action": "Continue Oteque from exact current Hostinger source and reconcile all 48 visible blocks with stored dictionary/memory. Preserve every image/map/form/widget/WhatsApp; use noindex draft until canonical /fr runtime QA passes.",
+      "action": "Seguir Oteque por fuente actual; verificar metadatos, texto visible, alt de imágenes, navegación con destinos /fr, asistente, formulario, mapa, scripts y runtime de ruta canónica antes de preparar un borrador noindex.",
       "source_reconciliation": {
         "checked": "2026-12-01",
         "pr": 35,
@@ -343,72 +343,15 @@
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T11:26:45Z",
-    "control_head_before": "a0047b6c4d641e874e58ca1fc1bd966a65fd0381",
-    "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/adega-da-velha/",
-    "branch": "preview/fr-adega-da-velha-current-20261201",
-    "commit": "92af0624317391c3179af1f6fc1a0514c54f1d2a",
-    "pr": 129,
-    "pr_state": "open_draft",
-    "source": {
-      "hostinger_chars": 40516,
-      "hostinger_bytes": 40981,
-      "pr35_git_chars": 22366,
-      "pr35_dict_entries": 25,
-      "dict_literal_matches": "25/25"
-    },
-    "translation": {
-      "manual_pairs": 27,
-      "visible_heading_paragraph_figcaption_blocks": "33/33 covered together with PR35 dictionary",
-      "status": "draft_not_editorially_approved"
-    },
-    "static_qa": {
-      "images_preserved": "16/16 src refs",
-      "forms": 1,
-      "iframes": 1,
-      "scripts": 6,
-      "lang": "fr",
-      "robots": "noindex,follow",
-      "canonical": "self",
-      "hreflang": [
-        "fr",
-        "es",
-        "pt-BR",
-        "en",
-        "x-default"
-      ]
-    },
-    "live_sitemaps": {
-      "root": 3588,
-      "unique": 3588,
-      "canonical_groups": 1196,
-      "fr": 175,
-      "fr_unique": 175,
-      "adega_fr_present": false,
-      "kurt_fr_present": false
-    },
-    "preview": {
-      "created": false,
-      "canonical_runtime_qa": false
-    },
+    "checked_at_utc": "2026-12-01T13:33:58Z",
+    "route": "/gastronomia/oteque/",
+    "source_sha256": "4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e",
+    "manual_pairs_total": 45,
+    "manual_pairs_added_this_run": 31,
+    "prepared_page": false,
     "published": 0,
     "indexable": 0,
-    "production_changed": false,
-    "gsc": "not checked",
-    "blocker": "No valid canonical /fr runtime preview. Existing nested staging path triggers language fallback to ES; metadata/nav/assistant/assets and real image/form behavior not browser-tested.",
-    "next": "Continue Oteque's current-source translation; canonical-path runtime QA remains a blocker for PR128/129.",
-    "prepared_fr_pages": 1,
-    "published_fr": 0,
-    "indexable_fr": 0,
-    "oteque_manual_pairs": 14,
-    "oteque_page_generated": false,
-    "prepared_html_pages": 0,
-    "prepared_translation_pairs_this_run": 14,
-    "existing_draft_prs": [
-      128,
-      129
-    ],
-    "production_unchanged": true
+    "production_unchanged": true,
+    "next": "Continuar extracción de Oteque por hash fuente; generar página candidata noindex solo después de validar completo el DOM y disponer QA de runtime /fr."
   }
 }
