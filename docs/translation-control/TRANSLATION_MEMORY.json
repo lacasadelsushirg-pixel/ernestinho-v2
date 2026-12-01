@@ -1000,5 +1000,5 @@
       "next": "translate all current source text and dynamic labels, preserve image refs/form/WhatsApp, then QA preview; do not use 25-key dictionary as complete page translation."
     }
   ],
-  "execution_note": "2026-12-01 2026-12-01T07:48:32Z: AP805 gallery QA expanded from 2/26 to 26/26 loaded; Babbo Osteria confirmed already published/in sitemap; PR120 still factual-blocked. Seven PR35 candidates compared with current Hostinger: source content changed and shared widgets/forms must be preserved; no new HTML produced."
+  "execution_note": "2026-12-01 2026-12-01T07:48:32Z: AP805 gallery QA expanded from 2/26 to 26/26 loaded; Babbo Osteria confirmed already published/in sitemap; PR120 still factual-blocked. Seven PR35 candidates compared with current Hostinger: source content changed and shared widgets/forms must be preserved; no new HTML produced. 2026-12-01 08:54 UTC: Casa Ñata and Casa Venti were already published FR routes; runtime QA logged in MASTER_TRANSLATIONS. These checks document live page behavior only, not translation approval. No new translation-memory text extracted or approved this run; no route or production branch changed."
 }
