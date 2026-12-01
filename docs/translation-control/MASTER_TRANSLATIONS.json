@@ -60,16 +60,17 @@
     "legacy": "Hostinger root sitemap"
   },
   "last_reconciled": {
-    "control_head": "054a639ff8cf10f0065c2444c5d5e24f9f6cf279",
+    "control_head": "fe50edf5d4553f78bb5abd86353d89aedf012971",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "hostinger_fr_deploy": {
       "branch": "release/fr-public-initial-20261115",
       "directory": "fr"
     },
     "date": "2026-12-01",
-    "notes": "Fresh sitemap verification: root 3588 URLs/1196 unique language groups; FR sitemap 175. Public live French runtime checked on electricity-adaptateurs, AP805 and AP1008. No production edits in this run; only route-level partial QA recorded."
+    "checked_at_utc": "2026-12-01T07:48:32Z",
+    "notes": "Hostinger confirmed the /fr Git deployment target and exact French branch HEAD. Live root sitemap: 3,588 URLs (1,196 canonical routes each for ES/PT-BR/EN); separate live /fr/sitemap.xml: 175 URLs. No GSC check."
   },
-  "languages_content_qa": "not assessed globally; only 3 PR127 candidates statically checked and visually inspected partially in staging; 0 production route changes in this run",
+  "languages_content_qa": "Not assessed globally. This run completed a full 26/26-photo gallery load check on the already-published AP805, and confirmed the live Babbo Osteria route is already in the FR sitemap. Gastronomy candidates remain blocked by source drift and dynamic component preservation.",
   "routes": [
     {
       "canonical_route": "/",
@@ -12299,7 +12300,7 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "not_assessed"
+        "fr": "already_live_partial_qa_2026-12-01: live FR sitemap entry confirmed; page shows lang=fr, robots index,follow, self canonical and 5 hreflang; 340/337 px no overflow observed. Only initial image requests were inspected; remaining lazy images, responsive 390/1440 and GSC not verified."
       }
     },
     {
@@ -15322,7 +15323,7 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "partial_live_runtime_gallery_check"
+        "fr": "partial_live_qa_2026-12-01: robots index,follow; self canonical; 5 hreflang alternates; all 26 gallery photos loaded individually (1200x1600), WhatsApp availability CTA visible; viewport 340/337 px without overflow. Numeric HTTP and GSC status not captured; exact 390/1440 responsive not tested."
       },
       "runtime_qa": {
         "date": "2026-12-01",
@@ -15374,7 +15375,7 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "not_assessed"
+        "fr": "blocked_2026-12-01: PR #120 remains draft/noindex; Spanish Hostinger source supports only studio 1/1 for two guests, with no verified property-specific detail or photos to justify an indexable page."
       }
     },
     {
@@ -18260,83 +18261,68 @@
   ],
   "execution_reconciliation": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T06:28:45Z",
-    "control_branch_head_before": "09cc2f931dc3be4dcc1836a65836ab2dd48a3ccc",
+    "checked_at_utc": "2026-12-01T07:48:32Z",
+    "control_branch_head_before": "fe50edf5d4553f78bb5abd86353d89aedf012971",
     "production_branch_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "production_branch_unchanged": true,
-    "pr127": {
-      "state": "open_draft",
-      "head": "a04d5defb3582c1f0064118356d3dc111401ee09",
-      "routes": [
-        "/fr/consejos/maletas-rio/",
-        "/fr/consejos/rodizio/",
-        "/fr/consejos/souvenirs/"
-      ],
-      "published": 0,
-      "robots": "noindex,follow",
-      "remaining": "Exact 390px and 1440px responsive checks unavailable; staging path changes html lang to es. A previously published page confirms shared runtime sets lang=fr on /fr URLs."
-    },
-    "live_page_qa": {
-      "/fr/consejos/electricidad-adaptadores/": {
-        "lang": "fr",
-        "canonical": true,
-        "robots": "index,follow",
-        "hreflang": [
-          "es",
-          "pt-BR",
-          "en",
-          "fr",
-          "x-default"
-        ],
-        "viewport_css_px": 340,
-        "document_width_px": 337,
-        "images": "1/1 loaded"
-      },
-      "/fr/hospedaje/805/": {
-        "lang": "fr",
-        "canonical": true,
-        "robots": "index,follow",
-        "hreflang": [
-          "es",
-          "pt-BR",
-          "en",
-          "fr",
-          "x-default"
-        ],
-        "viewport_css_px": 340,
-        "document_width_px": 337,
-        "reported_gallery_slides": 26,
-        "slides_loaded_verified": 2,
-        "cta": "WhatsApp availability link present"
-      },
-      "/fr/hospedaje/1008/": {
-        "lang": "fr",
-        "canonical": true,
-        "robots": "index,follow",
-        "hreflang": [
-          "es",
-          "pt-BR",
-          "en",
-          "fr",
-          "x-default"
-        ],
-        "viewport_css_px": 340,
-        "document_width_px": 337,
-        "reported_gallery_slides": 15,
-        "slides_loaded_verified": 15,
-        "cta": "WhatsApp availability link present"
-      }
-    },
-    "sitemap_counts": {
+    "live_sitemaps": {
       "root_total": 3588,
       "canonical_groups": 1196,
       "es": 1196,
       "pt_BR": 1196,
       "en": 1196,
-      "fr": 175,
-      "fr_coverage_percent": 14.63
+      "fr_total": 175,
+      "fr_coverage_percent": 14.63,
+      "meaning": "sitemap presence only; not translation QA or Google indexation"
     },
-    "gsc": "not checked",
-    "http_status": "Browser rendered live pages; numeric status was not instrumented. No status code claimed."
+    "ap805": {
+      "route": "/hospedaje/805/",
+      "photos_loaded": "26/26",
+      "canonical_self": true,
+      "robots": "index,follow",
+      "hreflang_count": 5,
+      "viewport_css_px": 340,
+      "document_width_css_px": 337,
+      "overflow": false,
+      "http_status": null,
+      "gsc": null
+    },
+    "babbo_osteria": {
+      "route": "/gastronomia/babbo-osteria/",
+      "already_in_fr_sitemap": true,
+      "robots": "index, follow",
+      "canonical_self": true,
+      "hreflang_count": 5,
+      "visible_language": "fr",
+      "viewport_css_px": 340,
+      "document_width_css_px": 337,
+      "images_initially_loaded": "2/7 photo images; lazy remainder not traversed",
+      "production_changes": 0
+    },
+    "pr120": {
+      "status": "open draft",
+      "route": "/hospedaje/estudio-1-1/",
+      "noindex": true,
+      "blocker": "insufficient verified property facts"
+    },
+    "gastronomy_candidates": {
+      "pr": 35,
+      "routes": [
+        "/gastronomia/coisas-de-bamba/",
+        "/gastronomia/iraja-redux/",
+        "/gastronomia/kurt-leblon/",
+        "/gastronomia/oteque/",
+        "/gastronomia/plage-cafe/",
+        "/gastronomia/talho-capixaba-ipanema/",
+        "/gastronomia/adega-da-velha/"
+      ],
+      "current_hostinger_source_matches_pr35_bytes": 0,
+      "source_note": "Current Hostinger HTML lengths differ substantially from the older Git production source for all 7. Literal dictionary-key presence in current HTML: 59/60, 61/62, 41/41, 59/60, 21/27, 42/42, 25/25; this is not a full rendered-text coverage test.",
+      "shared_blocker": "All seven current sources contain Carioc-IA widget markers, one form and WhatsApp CTA; available old preview procedure removes the widget, so it is not safe to reuse as-is.",
+      "published": 0,
+      "indexable": 0
+    },
+    "google_indexed": null,
+    "next": "Keep PR120 noindex. Do not duplicate Babbo, AP805/AP1008, or the seven drifted Gastronomy pages. Continue on a current-source-matching route with a method that preserves its widget/form and can be QA'd on the actual /fr runtime."
   }
 }
