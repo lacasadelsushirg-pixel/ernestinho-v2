@@ -60,14 +60,14 @@
     "legacy": "Hostinger root sitemap"
   },
   "last_reconciled": {
-    "control_head_before": "09308c0a31de7c67993fea7e116bfcd130b11eaa",
+    "control_head_before": "1c27e381608bf7f174fde2e574072e3eebe8b014",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "hostinger_fr_deploy": {
       "branch": "release/fr-public-initial-20261115",
       "directory": "fr"
     },
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T08:41:16Z",
+    "checked_at_utc": "2026-12-01T08:54:09Z",
     "live_sitemaps": {
       "root_total": 3588,
       "canonical_groups": 1196,
@@ -78,9 +78,14 @@
       "fr_coverage_percent": 14.63,
       "meaning": "sitemap presence only; not translation QA or Google indexation"
     },
-    "notes": "Control state read first. AP1008 and Casa Cândida are already indexable and in the FR sitemap; neither is new. Their live Hostinger files are absent from the release branch, so do not treat PR94 as a safe whole-branch deployment."
+    "notes": "Rechecked control and production refs. Casa Ñata and Venti were already published in the live FR sitemap; live visual/gallery QA completed (18/18 and 34/34), so no new URL or indexable URL was added. This is technical QA, not editorial certification or Google indexation.",
+    "hostinger_git_deploy": {
+      "branch": "release/fr-public-initial-20261115",
+      "directory": "fr",
+      "verified_at": "2026-12-01T08:54:09Z"
+    }
   },
-  "languages_content_qa": "Not assessed globally. This run completed a full 26/26-photo gallery load check on the already-published AP805, and confirmed the live Babbo Osteria route is already in the FR sitemap. Gastronomy candidates remain blocked by source drift and dynamic component preservation.",
+  "languages_content_qa": "Not assessed globally. This run completed visual/runtime QA of already-live FR lodging pages Casa Ñata (18/18 photos) and Casa Venti (34/34 photos), each index/follow, self-canonical, five hreflang, WhatsApp CTA, and no horizontal overflow at a 340px viewport. No new route published; GSC not checked.",
   "routes": [
     {
       "canonical_route": "/",
@@ -15461,7 +15466,40 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "not_assessed"
+        "fr": "technical_live_QA_verified; editorial translation completeness not reassessed"
+      },
+      "runtime_qa": {
+        "date": "2026-12-01",
+        "checked_at_utc": "2026-12-01T08:54:09Z",
+        "url": "https://www.ernestinhocarioca.com.br/fr/hospedaje/nata/",
+        "title": "Casa Ñata | Hébergement Ernestinho",
+        "lang": "fr",
+        "robots": "index,follow",
+        "sitemap_present": true,
+        "canonical_self": true,
+        "hreflang": [
+          "es",
+          "pt-BR",
+          "en",
+          "fr",
+          "x-default"
+        ],
+        "viewport_css_px": 340,
+        "document_width_css_px": 337,
+        "horizontal_overflow": false,
+        "gallery": {
+          "slides": 18,
+          "loaded_individually": "18/18",
+          "next_button_works": true,
+          "previous_button_works": true,
+          "photo_natural_dimensions_note": "1200px wide (visual loaded checks)"
+        },
+        "whatsapp_cta_visible": true,
+        "form_count": "not assessed",
+        "http_status": null,
+        "gsc_indexed": null,
+        "already_live": true,
+        "new_url": false
       }
     },
     {
@@ -15476,7 +15514,40 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "not_assessed"
+        "fr": "technical_live_QA_verified; editorial translation completeness not reassessed"
+      },
+      "runtime_qa": {
+        "date": "2026-12-01",
+        "checked_at_utc": "2026-12-01T08:54:09Z",
+        "url": "https://www.ernestinhocarioca.com.br/fr/hospedaje/venti/",
+        "title": "Casa Venti | Hébergement Ernestinho",
+        "lang": "fr",
+        "robots": "index,follow",
+        "sitemap_present": true,
+        "canonical_self": true,
+        "hreflang": [
+          "es",
+          "pt-BR",
+          "en",
+          "fr",
+          "x-default"
+        ],
+        "viewport_css_px": 340,
+        "document_width_css_px": 337,
+        "horizontal_overflow": false,
+        "gallery": {
+          "slides": 34,
+          "loaded_individually": "34/34",
+          "next_button_works": true,
+          "previous_button_works": true,
+          "photo_natural_dimensions_note": "1200x1600 (Photo 34 verified)"
+        },
+        "whatsapp_cta_visible": true,
+        "form_count": "not assessed",
+        "http_status": null,
+        "gsc_indexed": null,
+        "already_live": true,
+        "new_url": false
       }
     },
     {
