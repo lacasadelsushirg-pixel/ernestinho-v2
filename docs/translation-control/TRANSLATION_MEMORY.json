@@ -1956,6 +1956,149 @@
       "published": false,
       "gsc_indexed": null,
       "note": "Recovered dictionary strings matching current source; not editorially approved. Dynamic UI, metadata, image loads, WhatsApp/form, links and responsive QA pending."
+    },
+    {
+      "route": "/gastronomia/plage-cafe/",
+      "language": "fr",
+      "status": "current_source_manual_translation_draft_plus_pr35_dictionary_incomplete_source_drift_not_approved",
+      "translation_origin": {
+        "pr": 35,
+        "branch": "work/france-continue-20261114",
+        "dictionary_path": "assets/js/translations/fr/gastronomia-plage-cafe-paralelo.json",
+        "dictionary_blob": "9391fc0b79303ba331ba5f598612b0b5c3d47236",
+        "dictionary_entries": 27,
+        "literal_matches": 21,
+        "manual_translation": "fresh manual French from current Hostinger copy; not independently fact-checked or editorially approved"
+      },
+      "source_hostinger_chars": 30108,
+      "source_hostinger_sha256": "56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09",
+      "old_pr35_source_chars": 4939,
+      "source_drift": true,
+      "visible_text_nodes_unique": 56,
+      "manual_pairs": [
+        [
+          "Plage Café en Parque Lage: historia y cierre temporal",
+          "Plage Café à Parque Lage : histoire et fermeture temporaire"
+        ],
+        [
+          "JARDIM BOTÂNICO · CAFÉ TEMPORALMENTE CERRADO",
+          "JARDIM BOTÂNICO · CAFÉ TEMPORAIREMENT FERMÉ"
+        ],
+        [
+          "La famosa cafetería dentro del palacete de Parque Lage permanece cerrada por restauración. Los jardines abiertos permiten disfrutar de una visita diferente sin confundir las fotografías antiguas con un servicio disponible.",
+          "Le célèbre café installé dans le palais de Parque Lage reste fermé pour restauration. Les jardins ouverts permettent de découvrir le lieu autrement, sans confondre les anciennes photos avec un service actuellement disponible."
+        ],
+        [
+          "Aviso de noviembre de 2026: el palacete y su café interior permanecen cerrados por restauración. Las fotografías son de archivo.",
+          "Avis de novembre 2026 : le palais et son café intérieur restent fermés pour restauration. Les photographies sont des images d’archive."
+        ],
+        [
+          "El café de las fotografías más conocidas de Parque Lage",
+          "Le café des photos les plus connues de Parque Lage"
+        ],
+        [
+          "Plage Café se hizo famoso por sus mesas alrededor de la piscina interior del Palacete del Parque Lage, con arcos, vegetación tropical y, desde algunos ángulos, la silueta del Cristo Redentor al fondo. El entorno era tan importante como el menú: desayunar o almorzar allí se convirtió en una actividad buscada por viajeros que querían conocer una de las escenas más fotogénicas de Río. Las imágenes de esta página muestran el período en que el café funcionaba, no el servicio actual.",
+          "Plage Café était connu pour ses tables autour de la piscine intérieure du palais de Parque Lage, entre les arcades et la végétation tropicale ; depuis certains angles, on apercevait le Christ Rédempteur en arrière-plan. Le cadre comptait autant que le menu : prendre le petit-déjeuner ou déjeuner sur place était devenu une activité recherchée par les voyageurs attirés par l’un des décors les plus photogéniques de Rio. Les images de cette page montrent l’époque où le café était en activité, et non le service actuel."
+        ],
+        [
+          "El palacete pertenece a un conjunto de jardines y edificios con una historia muy anterior al restaurante. Los jardines tienen relación con la antigua propiedad del siglo XIX y el diseño del paisaje reúne caminos sombreados, lagos y plantas de la Mata Atlántica. El edificio es sede de la Escola de Artes Visuais do Parque Lage, un espacio importante para la vida artística carioca. Esa conexión entre patrimonio, naturaleza y arte explica por qué el parque merece una visita incluso sin café.",
+          "Le palais fait partie d’un ensemble de jardins et de bâtiments dont l’histoire précède largement celle du restaurant. Les jardins sont liés à l’ancienne propriété du XIXe siècle et le paysage réunit des allées ombragées, des bassins et des plantes de la forêt atlantique. Le bâtiment accueille l’Escola de Artes Visuais do Parque Lage, un lieu important de la vie artistique carioca. Ce lien entre patrimoine, nature et art explique pourquoi le parc mérite une visite même sans café."
+        ],
+        [
+          "Situación actual: café y palacete cerrados por restauración",
+          "Situation actuelle : café et palais fermés pour restauration"
+        ],
+        [
+          "A noviembre de 2026, el Palacete del Parque Lage sigue sometido a obras de restauración y la operación del restaurante interior se encuentra suspendida. La institución EAV indica que los jardines continúan accesibles, pero eso no significa que la piscina interior o las mesas del café puedan visitarse. No recomiendo ir con la expectativa de reservar un brunch ni repetir exactamente las fotografías antiguas. Antes de viajar consulta los comunicados de la EAV y del restaurante para conocer cualquier cambio de fecha.",
+          "En novembre 2026, le palais de Parque Lage est toujours en restauration et le restaurant intérieur est suspendu. L’EAV indique que les jardins restent accessibles, mais cela ne signifie pas que la piscine intérieure ou les tables du café soient ouvertes aux visiteurs. Je ne recommande pas de venir dans l’espoir de réserver un brunch ou de retrouver exactement les scènes des anciennes photos. Avant de vous déplacer, consultez les communications de l’EAV et du restaurant pour toute évolution du calendrier."
+        ],
+        [
+          "Aunque algunas publicaciones turísticas mencionan previsiones para el fin de las obras, una previsión no equivale a una fecha de reapertura confirmada del restaurante. Por eso esta ficha se mantiene como referencia histórica y aviso práctico, no como oferta gastronómica disponible. Si tu prioridad es comer después de conocer el parque, planifica una cafetería o restaurante abierto en el barrio de Jardim Botânico y verifica sus horarios por separado.",
+          "Même si certaines publications touristiques évoquent une date prévisionnelle de fin des travaux, cela ne constitue pas une date de réouverture confirmée du restaurant. Cette fiche reste donc un repère historique et une information pratique, pas une offre de restauration actuellement disponible. Si vous souhaitez manger après la visite du parc, prévoyez un café ou un restaurant ouvert dans le quartier de Jardim Botânico et vérifiez ses horaires séparément."
+        ],
+        [
+          "Qué visitar en Parque Lage mientras tanto",
+          "Que visiter à Parque Lage en attendant"
+        ],
+        [
+          "Los senderos y jardines del parque permiten conocer una parte verde de Río al pie del Corcovado. Camina por las áreas habilitadas, observa la vegetación y aprovecha los rincones tranquilos sin cruzar cercos de obra. El acceso principal está en Rua Jardim Botânico, 414, en la Zona Sur. Puedes combinar el paseo con el Jardim Botânico de Río, pero son instituciones diferentes, con reglas y accesos propios; no supongas que la entrada a una incluye la otra.",
+          "Les sentiers et les jardins permettent de découvrir un espace vert de Rio au pied du Corcovado. Restez dans les zones ouvertes, observez la végétation et profitez des endroits calmes sans franchir les barrières du chantier. L’entrée principale se trouve au 414, Rua Jardim Botânico, dans la zone sud. Vous pouvez associer cette promenade au Jardim Botânico de Rio, mais il s’agit de deux sites distincts, avec leurs propres règles et accès ; ne supposez pas qu’un billet donne accès aux deux."
+        ],
+        [
+          "Antes de salir confirma horario de acceso al parque, condiciones meteorológicas y cualquier cierre temporal. Para las fotografías usa la vegetación y los senderos abiertos en vez de intentar ingresar al palacete en restauración. Si la visita te interesa por la arquitectura y el arte, consulta también la programación actual de la EAV: algunas actividades pueden tener funcionamiento diferente al de los jardines.",
+          "Avant de partir, vérifiez les horaires d’accès au parc, la météo et tout éventuel avis de fermeture temporaire. Pour vos photos, profitez de la végétation et des sentiers ouverts au lieu d’essayer d’entrer dans le palais en restauration. Si l’architecture et l’art vous intéressent, consultez aussi le programme actuel de l’EAV : certaines activités peuvent avoir des conditions d’accès différentes de celles des jardins."
+        ]
+      ],
+      "draft_pairs": [
+        [
+          "Plage Café en Parque Lage: historia y cierre temporal",
+          "Plage Café à Parque Lage : histoire et fermeture temporaire"
+        ],
+        [
+          "JARDIM BOTÂNICO · CAFÉ TEMPORALMENTE CERRADO",
+          "JARDIM BOTÂNICO · CAFÉ TEMPORAIREMENT FERMÉ"
+        ],
+        [
+          "La famosa cafetería dentro del palacete de Parque Lage permanece cerrada por restauración. Los jardines abiertos permiten disfrutar de una visita diferente sin confundir las fotografías antiguas con un servicio disponible.",
+          "Le célèbre café installé dans le palais de Parque Lage reste fermé pour restauration. Les jardins ouverts permettent de découvrir le lieu autrement, sans confondre les anciennes photos avec un service actuellement disponible."
+        ],
+        [
+          "Aviso de noviembre de 2026: el palacete y su café interior permanecen cerrados por restauración. Las fotografías son de archivo.",
+          "Avis de novembre 2026 : le palais et son café intérieur restent fermés pour restauration. Les photographies sont des images d’archive."
+        ],
+        [
+          "El café de las fotografías más conocidas de Parque Lage",
+          "Le café des photos les plus connues de Parque Lage"
+        ],
+        [
+          "Plage Café se hizo famoso por sus mesas alrededor de la piscina interior del Palacete del Parque Lage, con arcos, vegetación tropical y, desde algunos ángulos, la silueta del Cristo Redentor al fondo. El entorno era tan importante como el menú: desayunar o almorzar allí se convirtió en una actividad buscada por viajeros que querían conocer una de las escenas más fotogénicas de Río. Las imágenes de esta página muestran el período en que el café funcionaba, no el servicio actual.",
+          "Plage Café était connu pour ses tables autour de la piscine intérieure du palais de Parque Lage, entre les arcades et la végétation tropicale ; depuis certains angles, on apercevait le Christ Rédempteur en arrière-plan. Le cadre comptait autant que le menu : prendre le petit-déjeuner ou déjeuner sur place était devenu une activité recherchée par les voyageurs attirés par l’un des décors les plus photogéniques de Rio. Les images de cette page montrent l’époque où le café était en activité, et non le service actuel."
+        ],
+        [
+          "El palacete pertenece a un conjunto de jardines y edificios con una historia muy anterior al restaurante. Los jardines tienen relación con la antigua propiedad del siglo XIX y el diseño del paisaje reúne caminos sombreados, lagos y plantas de la Mata Atlántica. El edificio es sede de la Escola de Artes Visuais do Parque Lage, un espacio importante para la vida artística carioca. Esa conexión entre patrimonio, naturaleza y arte explica por qué el parque merece una visita incluso sin café.",
+          "Le palais fait partie d’un ensemble de jardins et de bâtiments dont l’histoire précède largement celle du restaurant. Les jardins sont liés à l’ancienne propriété du XIXe siècle et le paysage réunit des allées ombragées, des bassins et des plantes de la forêt atlantique. Le bâtiment accueille l’Escola de Artes Visuais do Parque Lage, un lieu important de la vie artistique carioca. Ce lien entre patrimoine, nature et art explique pourquoi le parc mérite une visite même sans café."
+        ],
+        [
+          "Situación actual: café y palacete cerrados por restauración",
+          "Situation actuelle : café et palais fermés pour restauration"
+        ],
+        [
+          "A noviembre de 2026, el Palacete del Parque Lage sigue sometido a obras de restauración y la operación del restaurante interior se encuentra suspendida. La institución EAV indica que los jardines continúan accesibles, pero eso no significa que la piscina interior o las mesas del café puedan visitarse. No recomiendo ir con la expectativa de reservar un brunch ni repetir exactamente las fotografías antiguas. Antes de viajar consulta los comunicados de la EAV y del restaurante para conocer cualquier cambio de fecha.",
+          "En novembre 2026, le palais de Parque Lage est toujours en restauration et le restaurant intérieur est suspendu. L’EAV indique que les jardins restent accessibles, mais cela ne signifie pas que la piscine intérieure ou les tables du café soient ouvertes aux visiteurs. Je ne recommande pas de venir dans l’espoir de réserver un brunch ou de retrouver exactement les scènes des anciennes photos. Avant de vous déplacer, consultez les communications de l’EAV et du restaurant pour toute évolution du calendrier."
+        ],
+        [
+          "Aunque algunas publicaciones turísticas mencionan previsiones para el fin de las obras, una previsión no equivale a una fecha de reapertura confirmada del restaurante. Por eso esta ficha se mantiene como referencia histórica y aviso práctico, no como oferta gastronómica disponible. Si tu prioridad es comer después de conocer el parque, planifica una cafetería o restaurante abierto en el barrio de Jardim Botânico y verifica sus horarios por separado.",
+          "Même si certaines publications touristiques évoquent une date prévisionnelle de fin des travaux, cela ne constitue pas une date de réouverture confirmée du restaurant. Cette fiche reste donc un repère historique et une information pratique, pas une offre de restauration actuellement disponible. Si vous souhaitez manger après la visite du parc, prévoyez un café ou un restaurant ouvert dans le quartier de Jardim Botânico et vérifiez ses horaires séparément."
+        ],
+        [
+          "Qué visitar en Parque Lage mientras tanto",
+          "Que visiter à Parque Lage en attendant"
+        ],
+        [
+          "Los senderos y jardines del parque permiten conocer una parte verde de Río al pie del Corcovado. Camina por las áreas habilitadas, observa la vegetación y aprovecha los rincones tranquilos sin cruzar cercos de obra. El acceso principal está en Rua Jardim Botânico, 414, en la Zona Sur. Puedes combinar el paseo con el Jardim Botânico de Río, pero son instituciones diferentes, con reglas y accesos propios; no supongas que la entrada a una incluye la otra.",
+          "Les sentiers et les jardins permettent de découvrir un espace vert de Rio au pied du Corcovado. Restez dans les zones ouvertes, observez la végétation et profitez des endroits calmes sans franchir les barrières du chantier. L’entrée principale se trouve au 414, Rua Jardim Botânico, dans la zone sud. Vous pouvez associer cette promenade au Jardim Botânico de Rio, mais il s’agit de deux sites distincts, avec leurs propres règles et accès ; ne supposez pas qu’un billet donne accès aux deux."
+        ],
+        [
+          "Antes de salir confirma horario de acceso al parque, condiciones meteorológicas y cualquier cierre temporal. Para las fotografías usa la vegetación y los senderos abiertos en vez de intentar ingresar al palacete en restauración. Si la visita te interesa por la arquitectura y el arte, consulta también la programación actual de la EAV: algunas actividades pueden tener funcionamiento diferente al de los jardines.",
+          "Avant de partir, vérifiez les horaires d’accès au parc, la météo et tout éventuel avis de fermeture temporaire. Pour vos photos, profitez de la végétation et des sentiers ouverts au lieu d’essayer d’entrer dans le palais en restauration. Si l’architecture et l’art vous intéressent, consultez aussi le programme actuel de l’EAV : certaines activités peuvent avoir des conditions d’accès différentes de celles des jardins."
+        ]
+      ],
+      "protected_untranslated_literals": [
+        "Búzios",
+        "PT-BR",
+        "JARDIM BOTÂNICO proper name",
+        "ERNESTINHO/CARIOCA",
+        "Carioc-IA"
+      ],
+      "image_refs": 11,
+      "form_count": 1,
+      "iframe_count": 0,
+      "carioc_ia_markers": 30,
+      "whatsapp": true,
+      "page_generated": false,
+      "published": false,
+      "gsc_indexed": null,
+      "note": "PR35 dictionary covers 21/27 literal entries in current source; manual draft adds large unmatched body copy, but metadata, image alt, assistant, nav, form and responsive QA remain pending. Source facts are retained as supplied, not independently re-verified."
     }
   ],
   "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive. Hostinger and GitHub source hashes must match before promoting; current route exists does not imply content is translation-complete.",
@@ -2229,5 +2372,5 @@
       "status": "source_recovered_and_14_FR_strings_drafted_no_page"
     }
   ],
-  "execution_note": "2026-12-01: recovered current Hostinger Talho Capixaba Ipanema (34725 chars, SHA-256 d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38); PR35 dictionary 42/42 literal matches, saved 42 provenance-linked draft pairs. No page generated or deployed."
+  "execution_note": "2026-12-01: Plage Café current source recovered (30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09); old PR35 dictionary 27 entries/21 literal matches. Added 10 current-source manual French draft pairs for missing article content; no page generated or deployed."
 }
