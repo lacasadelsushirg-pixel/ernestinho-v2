@@ -277,13 +277,12 @@
     },
     "route_inventory": {
       "canonical_routes": 1196,
-      "es_sitemap": 1196,
-      "pt_BR_sitemap": 1196,
-      "en_sitemap": 1196,
-      "fr_sitemap": 175,
-      "fr_html_files": 175,
+      "es": 1196,
+      "pt_BR": 1196,
+      "en": 1196,
+      "fr": 175,
       "fr_sitemap_coverage_percent": 14.63,
-      "gsc_indexation": "not checked"
+      "gsc": "not checked"
     },
     "pr127_routes": [
       "/consejos/maletas-rio/",
@@ -315,7 +314,7 @@
       "Responsive exact 390/1440 unavailable: only 340 and 1363 CSS pixel views."
     ],
     "new_site_routes_published": 0,
-    "blocker": "PR127 still needs exact 390/1440 responsive and public /fr runtime lang validation. New candidates have source drift and external image HTTP cannot be verified with available media tool.",
+    "blocker": "No exact 390/1440 viewport; staging directory causes lang=es and cannot prove the runtime on public /fr; images with empty/lazy source remain unverified. Keep PR127 draft/noindex.",
     "additional_candidate_triage": [
       {
         "route": "/consejos/seguro-viaje/",
@@ -341,7 +340,7 @@
       }
     ],
     "staged_previews": 3,
-    "checked_at_utc": "2026-12-01T04:45:29Z",
+    "checked_at_utc": "2026-12-01T05:24:57Z",
     "fr_folder_file_entries": 180,
     "consejos_routes_present": [
       "/fr/consejos/",
@@ -421,6 +420,17 @@
         "production_changed": false
       }
     ],
-    "next": "Keep PR127 noindex/draft. Resolve visual/runtime validation; continue only with source-current Consejos candidates whose images/dynamic behavior can be QAed, without copying stale PR26 render output."
+    "next": "Keep PR127 noindex/draft. Resolve visual/runtime validation; continue only with source-current Consejos candidates whose images/dynamic behavior can be QAed, without copying stale PR26 render output.",
+    "staging_runtime": {
+      "routes_checked": 3,
+      "visible_french_content": true,
+      "canonical_public_fr": true,
+      "robots": "noindex,follow",
+      "lang": "es on staging path",
+      "viewport_css_px": 340,
+      "exact_390_1440": false,
+      "image_lazy_states": "some loaded, some unresolved",
+      "forms": 1
+    }
   }
 }
