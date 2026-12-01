@@ -14186,7 +14186,7 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "not_assessed"
+        "fr": "source drift triaged; 14 manual label/CTA strings saved; PR35 dictionary 59/60 literal matches; full page translation and QA pending"
       }
     },
     {
@@ -18668,10 +18668,24 @@
     "production_changed": false,
     "gsc": "not checked",
     "blocker": "No valid canonical /fr runtime preview. Existing nested staging path triggers language fallback to ES; metadata/nav/assistant/assets and real image/form behavior not browser-tested.",
-    "next": "QA PR129/PR128 on a faithful /fr runtime; complete metadata/nav/assistant translations and browser checks before merging.",
+    "next": "Build Oteque only from current Hostinger source; preserve its nine images, form, map, assistant and WhatsApp; runtime QA must use canonical /fr path.",
     "prepared_fr_pages": 1,
     "published_fr_pages": 0,
     "indexable_fr_pages_added": 0,
-    "production_unchanged": true
+    "production_unchanged": true,
+    "oteque": {
+      "hostinger_chars": 36324,
+      "old_source_chars": 18862,
+      "dict_entries": 60,
+      "literal_matches": "59/60",
+      "manual_pairs": 14,
+      "page_generated": false,
+      "images": 9,
+      "form": 1,
+      "map_iframe": 1,
+      "production_unchanged": true
+    },
+    "production_urls_added": 0,
+    "indexable_urls_added": 0
   }
 }
