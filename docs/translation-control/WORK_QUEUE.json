@@ -67,7 +67,7 @@
         36,
         40
       ],
-      "status": "PR128 Kurt Leblon is an open one-file draft, deployed only to nested staging. Static candidate checks pass, but the staging prefix makes shared site.js detect ES and render Spanish shared UI; not valid /fr runtime QA. Adega da Velha source was reconciled independently; current source differs from PR35 snapshot and 25/25 dictionary key matches do not prove full coverage. No page published. Saved 15 current-source FR narrative/heading/CTA pairs for Adega in TRANSLATION_MEMORY; not an HTML page, not approved or deployed.",
+      "status": "PR128 Kurt Leblon is an open one-file draft, deployed only to nested staging. Static candidate checks pass, but the staging prefix makes shared site.js detect ES and render Spanish shared UI; not valid /fr runtime QA. Adega da Velha source was reconciled independently; current source differs from PR35 snapshot and 25/25 dictionary key matches do not prove full coverage. No page published. Saved 15 current-source FR narrative/heading/CTA pairs for Adega in TRANSLATION_MEMORY; not an HTML page, not approved or deployed. Adega da Velha: saved 27 manual pairs; together with the recovered 25-key PR35 dictionary all 33 extracted visible text blocks are covered; metadata, image alts, nav, assistant and HTML QA remain.",
       "translation_candidate_routes_not_in_fr_sitemap": [
         "/gastronomia/coisas-de-bamba/",
         "/gastronomia/iraja-redux/",
@@ -77,7 +77,7 @@
         "/gastronomia/talho-capixaba-ipanema/",
         "/gastronomia/adega-da-velha/"
       ],
-      "action": "Continue by reconciling the remaining current Adega copy with stored PR35 strings, then inspect image alts, map, shared assistant and form; do not generate or publish until QA is valid at canonical /fr. PR128 remains noindex until a faithful runtime preview exists.",
+      "action": "Next reconcile title/description/social metadata, nav, image alt strings and dynamic assistant using current source, then generate noindex HTML and test canonical /fr runtime. Do not publish before browser path and photo/form checks.",
       "source_reconciliation": {
         "checked": "2026-12-01",
         "pr": 35,
@@ -352,9 +352,12 @@
     "indexable": 0,
     "production_unchanged": true,
     "gsc": "not checked",
-    "next": "Complete remaining Adega strings and dynamic UI using saved PR35 material; keep unapproved and out of sitemap. Resume PR128 only when canonical /fr runtime can be tested.",
+    "next": "Finish metadata and dynamic-string reconciliation for Adega; keep Kurt PR128 draft until canonical /fr runtime QA is available.",
     "branch": "work/translation-control-master",
     "prepared_translation_pairs": 23,
-    "prepared_pages": 0
+    "prepared_pages": 0,
+    "adega_manual_pairs": 27,
+    "visible_article_blocks_covered": "33/33 with existing dictionary",
+    "prepared_html_pages": 0
   }
 }
