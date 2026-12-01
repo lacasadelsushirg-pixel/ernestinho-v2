@@ -316,6 +316,91 @@
       "fr_sitemap_entries_added": 0,
       "gsc": "not checked",
       "next": "Keep PR127 draft/noindex. Resolve exact responsive viewport and runtime lang on public /fr; inspect lazy images and recheck production deployment status before any release."
+    },
+    {
+      "event": "live-fr-runtime-and-lodging-gallery-qa",
+      "date": "2026-12-01",
+      "checked_at_utc": "2026-12-01T06:28:45Z",
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "production_branch_unchanged": true,
+      "control_head_before": "09cc2f931dc3be4dcc1836a65836ab2dd48a3ccc",
+      "live_routes": [
+        {
+          "route": "/fr/consejos/electricidad-adaptadores/",
+          "lang": "fr",
+          "robots": "index,follow",
+          "canonical": "self",
+          "hreflang": [
+            "es",
+            "pt-BR",
+            "en",
+            "fr",
+            "x-default"
+          ],
+          "viewport_css_px": 340,
+          "document_width_px": 337,
+          "images_loaded": "1/1",
+          "http_status": null
+        },
+        {
+          "route": "/fr/hospedaje/805/",
+          "lang": "fr",
+          "robots": "index,follow",
+          "canonical": "self",
+          "hreflang": [
+            "es",
+            "pt-BR",
+            "en",
+            "fr",
+            "x-default"
+          ],
+          "viewport_css_px": 340,
+          "document_width_px": 337,
+          "gallery": "Photo 1 and 2 of 26 loaded; next control works",
+          "availability_cta": "WhatsApp present",
+          "http_status": null
+        },
+        {
+          "route": "/fr/hospedaje/1008/",
+          "lang": "fr",
+          "robots": "index,follow",
+          "canonical": "self",
+          "hreflang": [
+            "es",
+            "pt-BR",
+            "en",
+            "fr",
+            "x-default"
+          ],
+          "viewport_css_px": 340,
+          "document_width_px": 337,
+          "gallery": "all 15 of 15 photos loaded after navigating gallery",
+          "availability_cta": "WhatsApp present",
+          "http_status": null
+        }
+      ],
+      "sitemaps": {
+        "root_total": 3588,
+        "canonical_groups": 1196,
+        "es": 1196,
+        "pt_BR": 1196,
+        "en": 1196,
+        "fr": 175,
+        "fr_sitemap_coverage_percent": 14.63
+      },
+      "pr127": {
+        "state": "open draft noindex",
+        "publication": 0,
+        "routes": [
+          "/fr/consejos/maletas-rio/",
+          "/fr/consejos/rodizio/",
+          "/fr/consejos/souvenirs/"
+        ],
+        "exact_responsive_390_1440": false,
+        "staging_runtime_lang": "es due staging prefix"
+      },
+      "indexation": "GSC not checked; sitemap is not proof of Google indexing.",
+      "next": "Continue next missing Hospedaje route with source and asset reconciliation; keep PR127 noindex until exact responsive QA."
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
@@ -323,7 +408,7 @@
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T05:24:57Z",
+    "checked_at_utc": "2026-12-01T06:28:45Z",
     "control_branch_head_before": "d56f501e54fd2c7afd46b518c51ace55b5df6a15",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "pr": 127,
@@ -348,7 +433,16 @@
     "staging_routes_checked": 3,
     "staging_runtime_lang": "es",
     "exact_responsive_checked": false,
-    "control_docs": "all four control JSON files updated after partial staging/runtime QA; no production files deployed"
+    "control_docs": "all four control JSON files updated after partial staging/runtime QA; no production files deployed",
+    "control_head_before": "09cc2f931dc3be4dcc1836a65836ab2dd48a3ccc",
+    "production_unchanged": true,
+    "live_routes_checked": 3,
+    "new_production_urls": 0,
+    "new_indexable_urls": 0,
+    "ap805_gallery": "2/26 loaded",
+    "ap1008_gallery": "15/15 loaded",
+    "pr127": "open draft noindex",
+    "status_code": "not captured"
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -362,7 +456,7 @@
     "fr_file_count": 175,
     "google_indexed": null,
     "new_public_urls_this_run": 0,
-    "note": "No production publication in this run; PR127 remains draft/noindex. Staging page rendering is evidence only, not indexation.",
+    "note": "Sitemap presence is only URL presence. This run verified current French pages and lodging galleries; no new URL published or GSC check.",
     "new_indexable_urls_this_run": 0
   }
 }
