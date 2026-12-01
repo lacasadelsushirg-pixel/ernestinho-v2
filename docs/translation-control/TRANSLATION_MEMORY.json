@@ -278,19 +278,38 @@
       "gsc_indexed": null,
       "live_qa": {
         "date": "2026-12-01",
+        "checked_at_utc": "2026-12-01T08:41:16Z",
         "url": "https://www.ernestinhocarioca.com.br/fr/hospedaje/1008/",
         "lang": "fr",
         "robots": "index,follow",
+        "sitemap_present": true,
         "canonical": "self",
-        "hreflang_count": 5,
+        "hreflang": [
+          "es",
+          "pt-BR",
+          "en",
+          "fr",
+          "x-default"
+        ],
         "viewport_css_px": 340,
         "document_width_px": 337,
-        "photo_counter_seen": "15 sur 15",
-        "images_loaded_tested": "15/15",
-        "next_button": "works; all 15 images loaded",
-        "availability_cta": "WhatsApp link visible",
+        "horizontal_overflow": false,
+        "photos_loaded": "15/15 individually",
+        "photo_dimensions_px": "1600x2133",
+        "carousel": "next works",
+        "availability_cta": "WhatsApp visible",
+        "form_count": 0,
+        "http_status": null,
         "gsc_indexed": null,
-        "http_status": null
+        "live_matches_pr94_target": true,
+        "release_branch_file_present": false
+      },
+      "branch_reconciliation": {
+        "pr94_head": "21d939d608723a8caa86fd817e900f374c750842",
+        "pr94_base": "revision/rendimiento-traducciones-81a904c",
+        "release_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+        "release_file_present": false,
+        "action": "Do not assume the live page is represented in the FR release branch; never overwrite the live file with another branch version without a narrow reconciliation PR."
       }
     },
     {
@@ -720,6 +739,61 @@
         "source_match": "not verified against Hostinger ES in this run"
       },
       "note": "Already in current FR sitemap and production, so do not create or count a duplicate."
+    },
+    {
+      "route": "/hospedaje/casa-candida/",
+      "language": "fr",
+      "status": "already_published_live_reconciled_not_new",
+      "translation_origin": {
+        "pr": 94,
+        "branch": "work/motor-traduccion-gratuito-20261126",
+        "pr94_head": "21d939d608723a8caa86fd817e900f374c750842",
+        "target_blob_sha": "ec4196f1192b62a094a16bf8dfa0bcc17ca68d83"
+      },
+      "hostinger": {
+        "path": "fr/hospedaje/casa-candida/index.html",
+        "sitemap_present": true,
+        "robots": "index,follow",
+        "canonical": "https://www.ernestinhocarioca.com.br/fr/hospedaje/casa-candida/",
+        "hreflang": [
+          "es",
+          "pt-BR",
+          "en",
+          "fr",
+          "x-default"
+        ],
+        "gallery_slides": 11,
+        "photos_loaded": "11/11",
+        "photo_width_px": 1200,
+        "whatsapp_cta": true,
+        "form_count": 0,
+        "release_branch_file_present": false,
+        "live_html_chars": 10684
+      },
+      "pr94_branch": {
+        "robots": "noindex,nofollow",
+        "photo_refs": 15,
+        "blob_sha": "ec4196f1192b62a094a16bf8dfa0bcc17ca68d83",
+        "live_exact_match": false
+      },
+      "live_qa": {
+        "date": "2026-12-01",
+        "checked_at_utc": "2026-12-01T08:41:16Z",
+        "lang": "fr",
+        "viewport_css_px": 340,
+        "document_width_css_px": 337,
+        "horizontal_overflow": false,
+        "canonical_self": true,
+        "hreflang_count": 5,
+        "carousel_next_previous": "both work",
+        "http_status": null,
+        "gsc_indexed": null
+      },
+      "source_alignment": {
+        "live_content_not_equal_pr94_target": true,
+        "release_branch_route": "404/not present"
+      },
+      "note": "Already in FR sitemap and index/follow. Preserve the Hostinger copy; do not overwrite with PR94's stale noindex candidate or count as newly published."
     }
   ],
   "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive. Hostinger and GitHub source hashes must match before promoting; current route exists does not imply content is translation-complete.",
@@ -899,6 +973,31 @@
         }
       ],
       "measurement_caveat": "Literal key presence only, not a full translation coverage test; no HTML generated/published."
+    },
+    {
+      "route": "/consejos/atardeceres-inolvidables/",
+      "language": "fr",
+      "status": "dictionary_incomplete_current_host_source_drift_no_preview",
+      "pr": 26,
+      "branch": "traduccion/consejos-fr-paralelo-20261110",
+      "manifest_source_sha": "ef7c1c2b634e338d80fadd745f6d35abc70dec79",
+      "revision_source_sha": "ef7c1c2b634e338d80fadd745f6d35abc70",
+      "hostinger_current_html_chars": 28338,
+      "revision_html_chars": 4978,
+      "fr_sitemap_present": false,
+      "dictionary": "assets/js/translations/fr/consejos-atardeceres-inolvidables-paralelo.json",
+      "dictionary_entries": 25,
+      "coverage": {
+        "h1": true,
+        "section_kicker": true,
+        "intro": true,
+        "main_section_headings": false,
+        "main_body_paragraphs": false,
+        "footer_and_whatsapp_widget": false
+      },
+      "preview_created": false,
+      "production_changed": false,
+      "next": "translate all current source text and dynamic labels, preserve image refs/form/WhatsApp, then QA preview; do not use 25-key dictionary as complete page translation."
     }
   ],
   "execution_note": "2026-12-01 2026-12-01T07:48:32Z: AP805 gallery QA expanded from 2/26 to 26/26 loaded; Babbo Osteria confirmed already published/in sitemap; PR120 still factual-blocked. Seven PR35 candidates compared with current Hostinger: source content changed and shared widgets/forms must be preserved; no new HTML produced."
