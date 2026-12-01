@@ -1359,57 +1359,128 @@
       },
       "blocker": "A canonical /fr runtime preview for a new page is unavailable; nested staging detects ES. Dynamic assistant, form/map behavior, images at runtime, navigation and responsive remain unverified.",
       "next": "Next distinct source-aligned missing FR candidate after Coisas de Bamba; resume its saved memory and recheck PR/branch, Hostinger source/hash, route/sitemap before adding any text. Do not generate or publish until canonical runtime and route QA pass."
+    },
+    {
+      "type": "daily_run_checkpoint",
+      "date": "2026-12-01",
+      "checked_at_utc": "2026-12-01T19:33:26Z",
+      "control_branch": "work/translation-control-master",
+      "previous_control_head": "0ed0f0fa8b839d3040305a346a5c04a7fd8fee8b",
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "source_route": "/gastronomia/oteque/",
+      "existing_live_route": "/gastronomia/confeitaria-colombo/",
+      "counts": {
+        "route_denominator_verified": 1196,
+        "root_sitemap": {
+          "es": 1196,
+          "pt_BR": 1196,
+          "en": 1196
+        },
+        "fr_sitemap": 175,
+        "fr_sitemap_coverage_percent": 14.63,
+        "fr_file_count": null,
+        "google_indexed": null,
+        "new_public_urls_this_run": 0,
+        "note": "This run rechecked 47 already-saved Oteque draft pairs and the live Confeitaria Colombo runtime; 0 new translation pairs/pages and 0 deployments. FR sitemap presence 175/1196 (14.63%) is not Google indexation; GSC not checked.",
+        "new_indexable_urls_this_run": 0,
+        "prepared_draft_urls_this_run": 0,
+        "production_changed": false,
+        "prepared_translation_pairs_this_run": 0,
+        "prepared_pages_this_run": 0,
+        "reused_draft_pairs_this_run": 47,
+        "recovered_dictionary_pairs_this_run": 0
+      },
+      "outcome": {
+        "event": "rechecked-oteque-current-source-and-remote-qa-of-existing-confeitaria-colombo",
+        "date": "2026-12-01",
+        "checked_at_utc": "2026-12-01T19:33:26Z",
+        "control_head_before": "eb296046ca784a8cc4eda4ad25d833b804b1ec6e",
+        "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+        "routes_checked": [
+          "/gastronomia/oteque/",
+          "/gastronomia/confeitaria-colombo/"
+        ],
+        "outcome": {
+          "translation_pairs_new": 0,
+          "existing_draft_pairs_reused": 47,
+          "dictionary_pairs_new": 0,
+          "html_pages_prepared": 0,
+          "preview_pages_created": 0,
+          "new_public_urls": 0,
+          "new_indexable_urls": 0,
+          "production_changed": false,
+          "gsc": "not checked"
+        },
+        "verified": {
+          "fr_sitemap": 175,
+          "canonical_route_denominator": 1196,
+          "oteque_live_source_chars": 36324,
+          "oteque_dictionary_entries": 60,
+          "oteque_literal_matches": "59/60; unmatched copyright key absent from current source",
+          "oteque_existing_audit_branch": "audit/continuidad-50-oteque-20261114 (ES source only)",
+          "oteque_page_missing_http_422": true,
+          "oteque_open_pr": false,
+          "confeitaria_live_browser": {
+            "article_language": "French",
+            "fallback_links": "Spanish",
+            "assistant_language": "Spanish",
+            "map_iframe": "about:blank",
+            "screenshot_css_width": 340,
+            "http_numeric_status": "not captured"
+          }
+        },
+        "next": "Resume /gastronomia/talho-capixaba-ipanema/ source and asset recovery; do not generate or publish until the canonical /fr runtime and full route QA are available."
+      },
+      "blocked_by": [
+        "canonical /fr runtime preview for new pages unavailable; nested staging selects ES",
+        "existing Confeitaria Colombo has Spanish fallback links/assistant and blank map iframe"
+      ],
+      "gsc": "not checked"
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
   "rules": "Append actual URLs, commit, timestamp, HTTP and QA evidence, deployment outcome, counts and blockers. Never mark indexed without GSC evidence.",
   "updated": "2026-12-01",
   "last_run": {
-    "event": "coisas-de-bamba-reverified-current-source-and-added-metadata-alt-memory",
+    "event": "rechecked-oteque-current-source-and-remote-qa-of-existing-confeitaria-colombo",
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T18:28:56Z",
-    "control_head_before": "b9b1bef00100968c318971b75d276cf7148fea49",
+    "checked_at_utc": "2026-12-01T19:33:26Z",
+    "control_head_before": "eb296046ca784a8cc4eda4ad25d833b804b1ec6e",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/coisas-de-bamba/",
-    "source": {
-      "hostinger_path": "gastronomia/coisas-de-bamba/index.html",
-      "chars": 46546,
-      "sha256": "af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59",
-      "dictionary_blob": "a1392a2ccb0bafb141a85a8eb84fa0990b18364e",
-      "dictionary_entries": 60,
-      "current_literal_matches": "59/60",
-      "saved_visible_nodes": 80,
-      "saved_body_gaps": 0
-    },
-    "recovery": {
-      "existing_manual_body_pairs": 38,
-      "metadata_alt_pairs_added": 9,
-      "translation_status": "draft; not editorially approved"
-    },
-    "assets": {
-      "images": 11,
-      "forms": 1,
-      "maps": 1,
-      "carioc_ia_markers": 30,
-      "whatsapp": true
-    },
-    "fr_state": {
-      "page_exists": false,
-      "sitemap_count": 175,
-      "route_in_fr_sitemap": false,
-      "open_pr": false,
-      "open_branch": false
-    },
+    "routes_checked": [
+      "/gastronomia/oteque/",
+      "/gastronomia/confeitaria-colombo/"
+    ],
     "outcome": {
-      "html_generated": false,
-      "preview_created": false,
-      "new_urls_published": 0,
-      "indexable_added": 0,
+      "translation_pairs_new": 0,
+      "existing_draft_pairs_reused": 47,
+      "dictionary_pairs_new": 0,
+      "html_pages_prepared": 0,
+      "preview_pages_created": 0,
+      "new_public_urls": 0,
+      "new_indexable_urls": 0,
       "production_changed": false,
       "gsc": "not checked"
     },
-    "blocker": "A canonical /fr runtime preview for a new page is unavailable; nested staging detects ES. Dynamic assistant, form/map behavior, images at runtime, navigation and responsive remain unverified.",
-    "next": "Next distinct source-aligned missing FR candidate after Coisas de Bamba; resume its saved memory and recheck PR/branch, Hostinger source/hash, route/sitemap before adding any text. Do not generate or publish until canonical runtime and route QA pass."
+    "verified": {
+      "fr_sitemap": 175,
+      "canonical_route_denominator": 1196,
+      "oteque_live_source_chars": 36324,
+      "oteque_dictionary_entries": 60,
+      "oteque_literal_matches": "59/60; unmatched copyright key absent from current source",
+      "oteque_existing_audit_branch": "audit/continuidad-50-oteque-20261114 (ES source only)",
+      "oteque_page_missing_http_422": true,
+      "oteque_open_pr": false,
+      "confeitaria_live_browser": {
+        "article_language": "French",
+        "fallback_links": "Spanish",
+        "assistant_language": "Spanish",
+        "map_iframe": "about:blank",
+        "screenshot_css_width": 340,
+        "http_numeric_status": "not captured"
+      }
+    },
+    "next": "Resume /gastronomia/talho-capixaba-ipanema/ source and asset recovery; do not generate or publish until the canonical /fr runtime and full route QA are available."
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -1423,13 +1494,13 @@
     "fr_file_count": null,
     "google_indexed": null,
     "new_public_urls_this_run": 0,
-    "note": "Coisas de Bamba memory-only metadata/alt additions; no HTML/page or deployment. Sitemap coverage is not Google indexation.",
+    "note": "This run rechecked 47 already-saved Oteque draft pairs and the live Confeitaria Colombo runtime; 0 new translation pairs/pages and 0 deployments. FR sitemap presence 175/1196 (14.63%) is not Google indexation; GSC not checked.",
     "new_indexable_urls_this_run": 0,
     "prepared_draft_urls_this_run": 0,
     "production_changed": false,
-    "prepared_translation_pairs_this_run": 9,
+    "prepared_translation_pairs_this_run": 0,
     "prepared_pages_this_run": 0,
-    "reused_draft_pairs_this_run": 38,
+    "reused_draft_pairs_this_run": 47,
     "recovered_dictionary_pairs_this_run": 0
   }
 }
