@@ -826,6 +826,22 @@
       "html_generated": false,
       "preview_created": false,
       "production_url_added": 0
+    },
+    {
+      "event": "adega-source-translation-memory-completed-visible-copy",
+      "date": "2026-12-01",
+      "route": "/gastronomia/adega-da-velha/",
+      "source_hostinger_chars": 40516,
+      "existing_pr35_dictionary_entries": 25,
+      "manual_french_pairs": 27,
+      "extracted_visible_heading_paragraph_figcaption_blocks": 33,
+      "visible_string_coverage": "33/33 using manual draft plus recovered dictionary; not a rendered QA result",
+      "html_generated": false,
+      "preview_created": false,
+      "production_changed": false,
+      "urls_published": 0,
+      "indexable_added": 0,
+      "next": "Translate metadata/nav/image alts/assistant; create noindex page candidate and obtain canonical /fr runtime QA."
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
@@ -847,7 +863,9 @@
     "translation_pairs_saved": 23,
     "production_urls_added": 0,
     "indexable_added": 0,
-    "fr_sitemap_total": 175
+    "fr_sitemap_total": 175,
+    "adega_manual_pairs": 27,
+    "adega_visible_blocks": "33/33 string coverage with PR35 dictionary"
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -865,6 +883,7 @@
     "new_indexable_urls_this_run": 0,
     "prepared_draft_urls_this_run": 0,
     "production_changed": false,
-    "prepared_translation_pairs_this_run": 23
+    "prepared_translation_pairs_this_run": 27,
+    "prepared_pages_this_run": 0
   }
 }
