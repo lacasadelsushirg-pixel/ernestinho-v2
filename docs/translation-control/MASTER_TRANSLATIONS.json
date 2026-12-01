@@ -18758,46 +18758,51 @@
   },
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T21:37:28Z",
-    "control_head_before": "fb436d483f4bcc45d0ec0c0da426070c295c90e4",
+    "checked_at_utc": "2026-12-01T21:45:00Z",
+    "control_head_before": "c2ec975f48479f0d9b18b79350de1c562013c2a1",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/plage-cafe/",
-    "event": "plage-cafe-source-reconciled-seven-manual-fr-drafts",
+    "event": "boa-praca-leblon-source-recovered-and-french-draft-created",
+    "route": "/vida-nocturna/boa-praca-leblon/",
     "source": {
-      "hostinger_path": "gastronomia/plage-cafe/index.html",
-      "chars": 30108,
-      "sha256": "56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09",
-      "saved_hash_matches": true,
-      "dictionary_entries": 27,
-      "literal_matches": 21,
-      "existing_manual_pairs": 13,
-      "new_manual_draft_pairs": 7,
-      "unmapped_visible_strings_before": 7
+      "hostinger_path": "vida-nocturna/boa-praca-leblon/index.html",
+      "chars": 28734,
+      "sha256": "a6f9e852e98cec639849be4c84c810ef2f8ac54c9893be6d8accbef27c57ae21",
+      "lang": "es",
+      "pr17_source_chars": 8517,
+      "exact_pr17_source_match": false,
+      "pr17_dictionary_used": false
+    },
+    "recovery": {
+      "current_visible_nodes": 46,
+      "current_dictionary_used_keys": 16,
+      "pr17_en_values_exact_es_source_matches": 0,
+      "new_manual_french_draft_pairs": 21,
+      "editorial_approval": "not recorded"
     },
     "assets": {
-      "images": 11,
+      "images": 9,
       "forms": 1,
       "iframes": 0,
-      "carioc_ia_markers": 30,
+      "carioc_ia_markers": 6,
       "whatsapp": true
     },
     "fr_state": {
-      "file_manager_response": "HTTP 422 File does not exist",
-      "sitemap_count": 175,
-      "route_in_fr_sitemap": false,
+      "hostinger_fr_file_response": "HTTP 422 File does not exist",
+      "sitemap_routes": 175,
+      "route_in_sitemap": false,
+      "release_branch_fr_file": false,
       "website_route_http_status": "not tested"
     },
     "outcome": {
-      "manual_draft_pairs_added": 7,
       "html_generated": false,
       "preview_created": false,
-      "new_public_urls": 0,
-      "indexable_added": 0,
       "production_changed": false,
+      "new_public_urls": 0,
+      "new_indexable_urls": 0,
       "gsc": "not checked"
     },
-    "blocker": "Nested staging prefix makes site.js detect ES rather than canonical /fr; dynamic UI, true /fr runtime and responsive QA remain incomplete.",
-    "next": "Continue with the next distinct current-source candidate /gastronomia/coisas-de-bamba/ using saved memory; recheck source, PR and sitemap first. Do not generate or publish until canonical /fr runtime QA is available."
+    "blocker": "Canonical /fr runtime QA unavailable; nested staging selects ES. Shared navigation, assistant, form behavior, image loads and responsive coverage remain unverified.",
+    "next": "Complete the remaining shared UI translations for Boa Praça only from existing approved memory when available; retain all 21 new body drafts as unapproved. No HTML/deploy until canonical runtime QA."
   },
-  "next": "Continue with /gastronomia/coisas-de-bamba/ source/memory reconciliation; preserve drafts and do not generate or deploy until canonical /fr runtime QA passes."
+  "next": "Continue missing French content in navigation order; Boa Praça Leblon source and 21 route-specific FR drafts are saved but not approved. Complete/reuse shared UI translations and wait for canonical /fr QA before generating HTML."
 }
