@@ -51,7 +51,7 @@
     "numerator": 175,
     "denominator": 1196,
     "percent": 14.63,
-    "meaning": "presencia en sitemap; no equivale a traducción revisada ni indexación Google"
+    "meaning": "sitemap presence, not complete content or Google indexation"
   },
   "google_indexed": null,
   "gsc_last_checked": "not checked",
@@ -156,7 +156,7 @@
     ],
     "next": "Do not promote PR128 from nested staging. Continue with a distinct source-recovered route; find/prepare faithful canonical-path QA without changing production/DNS."
   },
-  "languages_content_qa": "Today recovered two current-source FR text sets in Gastronomy, no pages generated/deployed. Oteque: Hostinger source SHA 4d8512a0…3c4a9e, 47 manual draft pairs (33 new this run), 87 unique visible text nodes with zero unmapped translatable nodes. Coisas de Bamba: Hostinger SHA af9b5c19…718f59, PR35 dictionary 60 entries/59 literal matches plus 37 reused draft UI pairs and 1 new manual pair; 80 unique visible text nodes, zero unmapped translatable nodes. These are draft string coverage checks, not approved translation or rendered QA. Noindex not changed; production HEAD 4126658... unchanged. Live sitemap 175/1196 (14.63% presence only); GSC not checked. Runtime, metadata, navigation, assistant, photos, forms and canonical-path responsive QA pending.",
+  "languages_content_qa": "This run: Oteque (33 new manual draft pairs; 47 total with prior), Coisas de Bamba (1 new manual pair plus 37 reused draft shared strings; 38 total), Irajá Redux (61 current-source PR35 dictionary pairs recovered). Irajá: source SHA 8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1; 87 text nodes covered, dictionary 61/62 literals. No HTML candidates or public URLs. Text coverage is not editorial approval or visual/runtime QA. Production HEAD unchanged at 4126658...; live sitemap 175/1196 FR presence only (14.63%), GSC not checked.",
   "routes": [
     {
       "canonical_route": "/",
@@ -18614,60 +18614,39 @@
   },
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T13:33:58Z",
-    "control_head_before": "a92fe560eeb69387466ab07611aaa026525e388e",
-    "control_translation_memory_head": "ebc44812cb76199098fe8b308143e51036257673",
+    "checked_at_utc": "2026-12-01T14:30:48Z",
+    "control_head_before": "ea76e966841aaca5cb293af89988eeaf2dfb6526",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/coisas-de-bamba/",
+    "route": "/gastronomia/iraja-redux/",
     "source": {
-      "hostinger_path": "gastronomia/coisas-de-bamba/index.html",
-      "chars": 46546,
-      "sha256": "af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59",
-      "old_pr35_source_chars": 27387,
-      "dictionary_blob": "a1392a2ccb0bafb141a85a8eb84fa0990b18364e"
+      "hostinger_chars": 39271,
+      "sha256": "8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1",
+      "pr35_chars": 21673,
+      "dictionary_blob": "ba73c9b252ebd1cb8318279c884296cbc36ca7ba",
+      "dictionary_entries": 62,
+      "literal_matches": "61/62"
     },
     "translation": {
-      "pr35_entries": 60,
-      "literal_matches": "59/60",
-      "reused_draft_pairs_from_oteque": 37,
-      "new_manual_pairs": 1,
-      "total_route_pairs": 38,
-      "status": "draft only; not approved"
+      "recovered_pairs": 61,
+      "manual_pairs_added_this_run": 0,
+      "status": "recovered dictionary memory only; not approved"
     },
-    "coverage": {
-      "unique_visible_text_nodes": 80,
-      "unmapped_translatable_nodes": 0,
-      "remaining_protected": [
-        "Búzios",
-        "PT-BR",
-        "ERNESTINHO/CARIOCA",
-        "Carioc-IA"
-      ]
-    },
-    "structure": {
-      "images": 11,
-      "forms": 1,
-      "iframes": 1,
-      "carioc_ia_markers": 30,
-      "whatsapp": true
-    },
-    "qa": {
-      "meta_social": "pending",
-      "aria_alt": "pending",
-      "navigation_and_language_links": "pending",
-      "assistant_runtime": "pending",
-      "image_loads": "pending",
-      "form_behavior": "pending",
-      "responsive": "pending",
-      "canonical_fr_runtime": "pending"
-    },
-    "pages_prepared": 0,
-    "urls_published": 0,
-    "indexable_urls_added": 0,
-    "production_changed": false,
+    "visible_text_nodes": 87,
+    "unmapped_translatable_nodes": 0,
+    "images": 10,
+    "forms": 1,
+    "map_iframe": 1,
+    "carioc_ia_markers": 30,
+    "whatsapp": true,
+    "html_generated": false,
+    "published": 0,
+    "indexable": 0,
+    "production_unchanged": true,
+    "fr_sitemap": 175,
+    "canonical_routes": 1196,
+    "fr_sitemap_presence_percent": 14.63,
     "gsc": "not checked",
-    "route_sitemap_present": false,
-    "blocker": "No canonical /fr runtime preview; nested staging path selects Spanish shared UI. Candidate not generated; visual and interactive checks pending.",
-    "next": "Continue with next independently recoverable current-source Gastronomy route; do not generate or publish before source strings/assets and canonical /fr runtime can be verified."
+    "blocker": "Canonical /fr runtime QA missing; dynamic metadata/nav/assistant/images/form/responsive untested.",
+    "next": "Continue current-source route recovery; only create static draft when dynamic runtime adaptations are safe; no production changes."
   }
 }
