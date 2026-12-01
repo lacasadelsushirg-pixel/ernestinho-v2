@@ -60,14 +60,14 @@
     "legacy": "Hostinger root sitemap"
   },
   "last_reconciled": {
-    "control_head_before": "1c27e381608bf7f174fde2e574072e3eebe8b014",
+    "control_head_before": "d60e74f474d46ee8481f750a0c40bf979cd9131f",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "hostinger_fr_deploy": {
       "branch": "release/fr-public-initial-20261115",
       "directory": "fr"
     },
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T08:54:09Z",
+    "checked_at_utc": "2026-12-01T09:38:33Z",
     "live_sitemaps": {
       "root_total": 3588,
       "canonical_groups": 1196,
@@ -81,11 +81,17 @@
     "notes": "Rechecked control and production refs. Casa Ñata and Venti were already published in the live FR sitemap; live visual/gallery QA completed (18/18 and 34/34), so no new URL or indexable URL was added. This is technical QA, not editorial certification or Google indexation.",
     "hostinger_git_deploy": {
       "branch": "release/fr-public-initial-20261115",
-      "directory": "fr",
-      "verified_at": "2026-12-01T08:54:09Z"
-    }
+      "directory": "fr"
+    },
+    "pr121": {
+      "state": "merged",
+      "merge_commit": "77f86c1e57e262cdd4463d1a2f856a4ad1265113",
+      "merge_commit_is_ancestor_of_production_head": true,
+      "production_head_ahead_by": 35
+    },
+    "live_reconciliation": "Hostinger fr/vida-nocturna/nosso/index.html exactly matches the deployed branch's vida-nocturna/nosso/index.html; hub HTML also exact. Live FR sitemap and branch sitemap contain 175 URLs and include Nosso; only trailing blank line differs. Nosso is already live and listed, not new this run."
   },
-  "languages_content_qa": "Not assessed globally. This run completed visual/runtime QA of already-live FR lodging pages Casa Ñata (18/18 photos) and Casa Venti (34/34 photos), each index/follow, self-canonical, five hreflang, WhatsApp CTA, and no horizontal overflow at a 340px viewport. No new route published; GSC not checked.",
+  "languages_content_qa": "Not assessed globally. This run completed visual/runtime QA of already-live FR lodging pages Casa Ñata (18/18 photos) and Casa Venti (34/34 photos), each index/follow, self-canonical, five hreflang, WhatsApp CTA, and no horizontal overflow at a 340px viewport. No new route published; GSC not checked. Live Nosso FR route reconciled to merged PR121: rendered French, index/follow, self canonical, five hreflang, six gallery images loaded, no form, official booking/maps/Instagram links, no overflow at 340px. This technical check does not certify global translation completeness or Google indexation.",
   "routes": [
     {
       "canonical_route": "/",
@@ -18127,7 +18133,47 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "not_assessed"
+        "fr": "technical_live_QA_verified; page content visibly French; editorial translation approval not independently claimed"
+      },
+      "runtime_qa": {
+        "date": "2026-12-01",
+        "checked_at_utc": "2026-12-01T09:38:33Z",
+        "url": "https://www.ernestinhocarioca.com.br/fr/vida-nocturna/nosso/",
+        "lang": "fr",
+        "robots": "index,follow",
+        "sitemap_present": true,
+        "canonical_self": true,
+        "hreflang": [
+          "es",
+          "pt-BR",
+          "en",
+          "fr",
+          "x-default"
+        ],
+        "viewport_css_px": 340,
+        "document_width_css_px": 337,
+        "horizontal_overflow": false,
+        "visible_french_content": true,
+        "gallery": {
+          "slides": 6,
+          "loaded": "6/6",
+          "natural_widths_px": [
+            1100,
+            1080,
+            1132,
+            1600,
+            1400,
+            1100
+          ]
+        },
+        "official_booking_link_visible": true,
+        "google_maps_link_visible": true,
+        "instagram_link_visible": true,
+        "whatsapp_cta": false,
+        "forms": 0,
+        "http_status": null,
+        "gsc_indexed": null,
+        "already_live_before_this_run": true
       }
     },
     {
@@ -18500,5 +18546,33 @@
     "new_public_urls": 0,
     "new_indexable_urls": 0,
     "gsc_checked": false
+  },
+  "last_run": {
+    "date": "2026-12-01",
+    "checked_at_utc": "2026-12-01T09:38:33Z",
+    "control_head_before": "d60e74f474d46ee8481f750a0c40bf979cd9131f",
+    "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+    "hostinger_deployment": {
+      "fr_branch": "release/fr-public-initial-20261115",
+      "fr_directory": "fr"
+    },
+    "pr121": {
+      "merged": true,
+      "merge_commit": "77f86c1e57e262cdd4463d1a2f856a4ad1265113",
+      "current_head_ahead_by": 35
+    },
+    "live_sitemaps": {
+      "root_total": 3588,
+      "canonical_routes": 1196,
+      "es": 1196,
+      "pt_BR": 1196,
+      "en": 1196,
+      "fr": 175
+    },
+    "reconciled_route": "/vida-nocturna/nosso/",
+    "production_urls_added": 0,
+    "new_indexable_urls_added": 0,
+    "gsc": "not checked",
+    "next": "Resume gastronomy from current Hostinger source; PR35 has seven FR-missing routes, all previously found to differ from the older source snapshot. Rebuild from exact live source and retain Carioc-IA/forms/WhatsApp; no old preview builder."
   }
 }
