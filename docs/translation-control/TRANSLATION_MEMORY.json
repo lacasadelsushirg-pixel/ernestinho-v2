@@ -1025,7 +1025,7 @@
     {
       "route": "/gastronomia/oteque/",
       "language": "fr",
-      "status": "draft_manual_current_source_strings_and_shared_ui_not_page_not_approved",
+      "status": "draft_manual_current_source_visible_text_covered_static_runtime_pending_not_approved",
       "translation_origin": "14 manually translated labels, metadata/support copy from current Hostinger source; old PR35 Oteque dictionary separately retained (60 entries, 59/60 literal key matches).",
       "source_hostinger_chars": 36324,
       "source_hostinger_bytes": 36725,
@@ -1220,15 +1220,52 @@
         {
           "es": "Respuestas preparadas con información de la guía.",
           "fr": "Réponses préparées à partir des informations du guide."
+        },
+        {
+          "es": "¿QUIERES CONOCER RÍO",
+          "fr": "ENVIE DE DÉCOUVRIR RIO"
+        },
+        {
+          "es": "CONMIGO?",
+          "fr": "AVEC MOI ?"
         }
       ],
       "page_generated": false,
       "published": false,
       "source_sha256": "4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e",
       "source_captured_at": "2026-12-01T13:33:58Z",
-      "manual_draft_pairs": 45,
-      "untranslated_ui_and_markup": "Review meta/social metadata, shared navigation links and language selector behavior, image alt text, map/form labels, and Carioc-IA runtime. Translation memory only; no HTML or publication.",
-      "gsc_indexed": null
+      "manual_draft_pairs": 47,
+      "untranslated_ui_and_markup": "Body text nodes are now covered by dictionary+draft pairs except protected proper nouns/language codes/flags. Review metadata, image alt (brand/restaurant name), map/form labels, and runtime/SEO behavior; no HTML generated.",
+      "gsc_indexed": null,
+      "protected_untranslated_literals": [
+        "Búzios",
+        "PT-BR",
+        "🇪🇸",
+        "🇧🇷",
+        "🇺🇸",
+        "ERNESTINHO",
+        "CARIOCA",
+        "Ernestinho Carioc-IA",
+        "Ernestinho Carioca"
+      ],
+      "coverage_check": {
+        "date": "2026-12-01",
+        "hostinger_source_sha256": "4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e",
+        "visible_text_nodes_unique": 87,
+        "missing_translatable_text_nodes": 0,
+        "protected_literals": [
+          "Búzios",
+          "PT-BR",
+          "🇪🇸",
+          "🇧🇷",
+          "🇺🇸",
+          "ERNESTINHO",
+          "CARIOCA",
+          "Ernestinho Carioc-IA",
+          "Ernestinho Carioca"
+        ],
+        "attribute_note": "Ernestinho Carioca alt/ARIA is a proper brand string; retain unchanged."
+      }
     }
   ],
   "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive. Hostinger and GitHub source hashes must match before promoting; current route exists does not imply content is translation-complete.",
@@ -1502,5 +1539,5 @@
       "status": "source_recovered_and_14_FR_strings_drafted_no_page"
     }
   ],
-  "execution_note": "2026-12-01: Oteque source re-read from Hostinger (36,324 chars; SHA-256 4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e). Added 31 manually drafted French navigation/assistant pairs to existing source-specific memory (now 45); not approved, no HTML/deployment."
+  "execution_note": "2026-12-01: Oteque literal coverage pass on current Hostinger source SHA 4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e: 87 unique visible text nodes, no remaining translatable nodes after adding CTA fragments; proper nouns/flags/language codes are explicitly retained. Total 47 manual pairs (33 added this run), plus 60-entry PR35 dictionary (59 literal matches). Draft only; no page generated/deployed."
 }
