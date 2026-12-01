@@ -653,6 +653,65 @@
         "PR26 atardeceres candidate source drift and dictionary omits main current content and dynamic-widget strings"
       ],
       "next": "Choose next unique route absent from FR sitemap; reconcile current Hostinger source, photos/assets, dynamic scripts/forms and page content before preparing or publishing. Continue PR26 atardeceres only after translating current source and resolving external image/access checks."
+    },
+    {
+      "event": "scheduled-run-live-nosso-reconciliation",
+      "date": "2026-12-01",
+      "checked_at_utc": "2026-12-01T09:38:33Z",
+      "control_head_before": "9cded8486ee79ec8168fc8e44403e69b2d5474d3",
+      "control_doc_commits": {},
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "pr121": {
+        "state": "merged",
+        "merge_commit": "77f86c1e57e262cdd4463d1a2f856a4ad1265113",
+        "branch": "release/fr-nosso-20261130",
+        "current_head_ahead_by": 35,
+        "route": "/vida-nocturna/nosso/"
+      },
+      "hostinger_git_target": {
+        "branch": "release/fr-public-initial-20261115",
+        "directory": "fr",
+        "verified": true
+      },
+      "live_sitemaps": {
+        "root_total": 3588,
+        "canonical_routes": 1196,
+        "es": 1196,
+        "pt_BR": 1196,
+        "en": 1196,
+        "fr_total": 175,
+        "nosso_present": true
+      },
+      "qa": {
+        "url": "https://www.ernestinhocarioca.com.br/fr/vida-nocturna/nosso/",
+        "live_matches_git": true,
+        "hub_matches_git": true,
+        "sitemap_url_set_matches_git": true,
+        "lang": "fr",
+        "robots": "index,follow",
+        "canonical": "self",
+        "hreflang": [
+          "es",
+          "pt-BR",
+          "en",
+          "fr",
+          "x-default"
+        ],
+        "viewport_css_px": 340,
+        "document_width_css_px": 337,
+        "horizontal_overflow": false,
+        "photos_loaded": "6/6",
+        "forms": 0,
+        "official_booking_link": true,
+        "google_maps_link": true,
+        "instagram_link": true,
+        "whatsapp": false,
+        "http_numeric_status": "not captured"
+      },
+      "production_urls_added": 0,
+      "indexable_added": 0,
+      "gsc": "not checked",
+      "next": "Proceed with an independent current-source gastronomy candidate; all seven PR35 FR-missing pages remain source-drift candidates."
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
@@ -660,14 +719,10 @@
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T08:54:09Z",
-    "control_head_before": "9cded8486ee79ec8168fc8e44403e69b2d5474d3",
+    "checked_at_utc": "2026-12-01T09:38:33Z",
+    "control_head_before": "d60e74f474d46ee8481f750a0c40bf979cd9131f",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "pr94_head": "21d939d608723a8caa86fd817e900f374c750842",
-    "hostinger": {
-      "production_branch": "release/fr-public-initial-20261115",
-      "production_directory": "fr"
-    },
+    "pr121_merge_commit": "77f86c1e57e262cdd4463d1a2f856a4ad1265113",
     "route_denominator": 1196,
     "root_sitemap": {
       "total": 3588,
@@ -679,21 +734,17 @@
     "production_urls_added": 0,
     "indexable_added": 0,
     "existing_live_routes_verified": [
-      "/fr/hospedaje/805/",
-      "/fr/hospedaje/1008/",
-      "/fr/hospedaje/casa-candida/",
-      "/fr/hospedaje/nata/",
-      "/fr/hospedaje/venti/"
+      "/fr/vida-nocturna/nosso/"
     ],
     "gsc": "not checked",
     "http_numeric_status": "not captured",
     "production_unchanged": true,
     "control_doc_commits": {
-      "docs/translation-control/MASTER_TRANSLATIONS.json": "e527e02ab0a5fc216696fdfb372203a4db3f53d2",
-      "docs/translation-control/TRANSLATION_MEMORY.json": "7ec81f9467a2e69044005028569bf10a68566890",
-      "docs/translation-control/WORK_QUEUE.json": "9cded8486ee79ec8168fc8e44403e69b2d5474d3"
+      "docs/translation-control/MASTER_TRANSLATIONS.json": "51d0305d7b51f67dfd52a0e28b11032c549710cc",
+      "docs/translation-control/TRANSLATION_MEMORY.json": "7d155d5528eeb9c47e79c2083ab5155a4c999dec",
+      "docs/translation-control/WORK_QUEUE.json": "b11d43efec215fb7372d080a4c3135df67d5e60e"
     },
-    "next": "Choose next unique route absent from FR sitemap; reconcile current Hostinger source, assets and dynamic components first."
+    "next": "Start a current-source gastronomy page; use PR35 dictionaries only after key/content reconciliation against current Hostinger HTML."
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -707,7 +758,7 @@
     "fr_file_count": null,
     "google_indexed": null,
     "new_public_urls_this_run": 0,
-    "note": "FR sitemap presence 175/1196 = 14.63%; not translation completeness or Google indexation. GSC was not checked.",
+    "note": "175/1196 is French sitemap presence only; not translation QA or Google indexation. GSC was not checked.",
     "new_indexable_urls_this_run": 0
   }
 }
