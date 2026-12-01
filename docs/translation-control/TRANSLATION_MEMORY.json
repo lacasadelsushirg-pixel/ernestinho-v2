@@ -175,6 +175,15 @@
       "source_blob_sha": "20cb802009b0fc42b7ef1f79e1d330a230ab8565",
       "hostinger_current_sha": "beee8083a1c4034148692cbab243d5907c754632",
       "dictionary_blob_sha": "4316d62b5bca9a8a0f66139476c8a8ea0cb77010"
+    },
+    {
+      "pr": 128,
+      "route": "/gastronomia/kurt-leblon/",
+      "language": "fr",
+      "branch": "preview/fr-kurt-leblon-live-source-20261201",
+      "commit": "eb55388574e64ac78ef8fde6e319744526752cfc",
+      "source": "current Hostinger HTML; PR35 dictionary blob 5f1ad5c23f7c8d438c3556d517893d329119eeb0; 41 literal key matches, current content supplemented",
+      "status": "draft_noindex; not approved or published; canonical-path runtime QA pending"
     }
   ],
   "entries": [
@@ -1058,7 +1067,50 @@
       "preview_created": false,
       "production_changed": false,
       "next": "translate all current source text and dynamic labels, preserve image refs/form/WhatsApp, then QA preview; do not use 25-key dictionary as complete page translation."
+    },
+    {
+      "date": "2026-12-01",
+      "route": "/gastronomia/kurt-leblon/",
+      "language": "fr",
+      "pr": 128,
+      "commit": "eb55388574e64ac78ef8fde6e319744526752cfc",
+      "candidate_blob": "042063a065eb653c53bb4b7bf80cb62fefcc75f4",
+      "source_hostinger_chars": 33853,
+      "dictionary_entries": 41,
+      "literal_key_matches": 41,
+      "image_refs_preserved": 16,
+      "form_count": 1,
+      "robots": "noindex,follow",
+      "canonical_self": true,
+      "hreflang_count": 5,
+      "staging_directory": "fr-qa-kurt-leblon-20261201",
+      "runtime_path_prefix_fallback": "es",
+      "viewport_css_px": 340,
+      "document_width_css_px": 337,
+      "overflow": false,
+      "images_initially_loaded": "2/16; lazy remainder unverified",
+      "status": "draft_static_translation_prepared_runtime_qa_blocked",
+      "production_changed": false
+    },
+    {
+      "date": "2026-12-01",
+      "route": "/gastronomia/adega-da-velha/",
+      "language": "fr",
+      "pr": 35,
+      "source_git_blob": "fa3cff2ed68f067b77680c2977366365ab7dd2aa",
+      "hostinger_chars": 40516,
+      "hostinger_bytes": 40981,
+      "exact_source_match": false,
+      "dictionary_blob": "e43c351067c848d9bf7e9f75fd7cc0f5a8714adf",
+      "dictionary_entries": 25,
+      "literal_key_matches": 25,
+      "full_coverage": false,
+      "image_refs": 16,
+      "form_count": 1,
+      "carioc_ia_markers": 6,
+      "whatsapp": true,
+      "status": "source_recovered_source_drift_triaged_no_fr_page_generated"
     }
   ],
-  "execution_note": "2026-12-01 2026-12-01T07:48:32Z: AP805 gallery QA expanded from 2/26 to 26/26 loaded; Babbo Osteria confirmed already published/in sitemap; PR120 still factual-blocked. Seven PR35 candidates compared with current Hostinger: source content changed and shared widgets/forms must be preserved; no new HTML produced. 2026-12-01 08:54 UTC: Casa Ñata and Casa Venti were already published FR routes; runtime QA logged in MASTER_TRANSLATIONS. These checks document live page behavior only, not translation approval. No new translation-memory text extracted or approved this run; no route or production branch changed. 2026-12-01 2026-12-01T09:38:33Z: PR121 (merge 77f86c1e57e262cdd4463d1a2f856a4ad1265113) was already merged and in production. Nosso page/hub match current deployed Git; page visually and technically checked on Hostinger (six gallery photos loaded); no translation approval or Google indexation inferred. No new URL published this run."
+  "execution_note": "2026-12-01 2026-12-01T07:48:32Z: AP805 gallery QA expanded from 2/26 to 26/26 loaded; Babbo Osteria confirmed already published/in sitemap; PR120 still factual-blocked. Seven PR35 candidates compared with current Hostinger: source content changed and shared widgets/forms must be preserved; no new HTML produced. 2026-12-01 08:54 UTC: Casa Ñata and Casa Venti were already published FR routes; runtime QA logged in MASTER_TRANSLATIONS. These checks document live page behavior only, not translation approval. No new translation-memory text extracted or approved this run; no route or production branch changed. 2026-12-01 2026-12-01T09:38:33Z: PR121 (merge 77f86c1e57e262cdd4463d1a2f856a4ad1265113) was already merged and in production. Nosso page/hub match current deployed Git; page visually and technically checked on Hostinger (six gallery photos loaded); no translation approval or Google indexation inferred. No new URL published this run. 2026-12-01 2026-12-01T10:40:46Z: PR128 Kurt Leblon current-source candidate prepared (commit eb553885), static checks 16 images preserved, one form, noindex/follow, self canonical and five hreflang. Nested Hostinger staging URL prefix causes shared site.js to detect Spanish; actual canonical /fr runtime therefore remains untested. Viewport 340/document 337/no overflow, but only 2/16 images initially loaded and lazy gallery not checked. Adega da Velha then reconciled: current source 40,516 chars vs old 22,366, dictionary 25/25 literal key presence only, with 16 images, form, Carioc-IA markers and WhatsApp; no page generated. Live sitemaps: root 3,588 (1,196 each ES/PT-BR/EN), FR 175/1,196 (14.63% presence), neither candidate listed; zero production changes, GSC not checked."
 }
