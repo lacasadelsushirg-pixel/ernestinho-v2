@@ -7,8 +7,8 @@
         94,
         120
       ],
-      "status": "AP805/AP1008 are already in the live FR sitemap; AP805 26/26 and AP1008 15/15 photos verified. Casa Cândida is live index/follow, in sitemap, and 11/11 photos load. PR94's Casa Cândida file is stale (noindex,nofollow, 15 refs); AP1008/Casa Cândida are absent from the release branch although live in Hostinger. PR120 Studio stays draft/noindex and fact-blocked.",
-      "action": "Do not merge PR94 whole or copy its stale Casa Cândida HTML; preserve live files in any narrow future release reconciliation. Keep PR120 noindex. Next visually check Casa Nata/Venti or move to the next genuinely missing route.",
+      "status": "AP805 26/26, AP1008 15/15, Casa Cândida 11/11, Casa Ñata 18/18, Casa Venti 34/34 gallery images loaded on their existing live FR routes. Ñata/Venti visually confirmed French, index/follow, self canonical, five hreflang, WhatsApp CTA, 340px viewport / 337px document with no overflow. All are already listed in FR sitemap; none are new pages. PR94 remains unsafe as a whole: its Casa Cândida file is stale noindex/nofollow; AP1008 and Candida are absent from release branch while live in Hostinger. PR120 Studio remains fact-blocked/noindex.",
+      "action": "Do not merge PR94 whole or overwrite current Hostinger lodging HTML. No new Hospedaje URL was added this run. Next resume with the next FR-missing candidate only after reconciling the current Hostinger source, assets and dynamic components; PR26 atardeceres remains incomplete/source-drifted.",
       "live_reconciliation": {
         "date": "2026-12-01",
         "ap1008": {
@@ -16,7 +16,8 @@
           "sitemap": true,
           "photos": "15/15",
           "pr94_live_match": true,
-          "release_branch_file": false
+          "release_branch_file": false,
+          "visual_qa": "340px viewport; 337px document; no overflow; carousel next works"
         },
         "casa_candida": {
           "robots": "index,follow",
@@ -25,13 +26,37 @@
           "pr94_robots": "noindex,nofollow",
           "pr94_photo_refs": 15,
           "release_branch_file": false,
-          "live_equals_pr94": false
+          "live_equals_pr94": false,
+          "visual_qa": "340px viewport; 337px document; no overflow; next/previous work"
         },
         "casa_nata_venti": {
           "robots": "index,follow",
           "sitemap": true,
-          "visual_qa": "pending"
-        }
+          "visual_qa": "complete",
+          "routes": {
+            "nata": {
+              "lang": "fr",
+              "canonical_self": true,
+              "hreflang_count": 5,
+              "viewport_css_px": 340,
+              "document_width_css_px": 337,
+              "horizontal_overflow": false,
+              "photos": "18/18",
+              "whatsapp": true
+            },
+            "venti": {
+              "lang": "fr",
+              "canonical_self": true,
+              "hreflang_count": 5,
+              "viewport_css_px": 340,
+              "document_width_css_px": 337,
+              "horizontal_overflow": false,
+              "photos": "34/34",
+              "whatsapp": true
+            }
+          }
+        },
+        "checked_at_utc": "2026-12-01T08:54:09Z"
       }
     },
     {
@@ -292,8 +317,8 @@
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T08:41:16Z",
-    "control_branch_head_before": "09308c0a31de7c67993fea7e116bfcd130b11eaa",
+    "checked_at_utc": "2026-12-01T08:54:09Z",
+    "control_branch_head_before": "7ec81f9467a2e69044005028569bf10a68566890",
     "production_branch_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "pr94_head": "21d939d608723a8caa86fd817e900f374c750842",
     "production_unchanged": true,
@@ -309,23 +334,28 @@
       "pt_BR": 1196,
       "en": 1196,
       "fr": 175,
-      "fr_coverage_percent": 14.63
+      "fr_coverage_percent": 14.63,
+      "meaning": "sitemap presence only; not translation QA or Google indexation"
     },
     "pages": {
       "new_public": 0,
       "new_indexable": 0,
-      "ap1008_existing": "index/follow, sitemap, 15/15 photos",
-      "casa_candida_existing": "index/follow, sitemap, 11/11 photos",
-      "casa_nata_venti": "index/follow and sitemap present; visual QA not done"
+      "existing_hospitality_visual_qa": {
+        "ap805": "26/26 photos",
+        "ap1008": "15/15 photos",
+        "casa_candida": "11/11 photos",
+        "casa_nata": "18/18 photos",
+        "casa_venti": "34/34 photos"
+      }
     },
     "blockers": [
-      "Casa Cândida live page differs from PR94 noindex candidate; release branch lacks the route",
-      "AP1008 live page absent from release branch though PR94 page matches Hostinger",
-      "PR120 Studio factual information insufficient; keep noindex",
-      "PR26 atardeceres dictionary omits main headings/body and dynamic widget copy"
+      "PR94 Casa Cândida file stale noindex/nofollow compared with live page; do not merge or overwrite",
+      "AP1008 and Casa Cândida live files absent from release branch",
+      "PR120 Studio has insufficient verified property facts; keep noindex",
+      "PR26 atardeceres source drift and dictionary omits current headings/body and dynamic-widget copy"
     ],
     "gsc": "not checked",
     "http_numeric_status": "not captured",
-    "next": "visually verify Casa Nata/Venti or recover the next source-complete FR-missing route"
+    "next": "Do not repeat existing lodging routes; select next genuinely missing FR route and verify current source/assets/runtime before creating a small candidate."
   }
 }
