@@ -67,7 +67,7 @@
         36,
         40
       ],
-      "status": "Oteque recuperado desde la fuente Hostinger actual (36,324 caracteres, SHA-256 4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e); diccionario PR35: 60 entradas y 59/60 coincidencias literales; memoria manual FR: 45 pares de borrador (31 añadidos ahora). Aún sin HTML, PR ni despliegue; 9 imágenes, formulario, mapa, seis marcas Carioc-IA y CTA WhatsApp preservados en la fuente.",
+      "status": "Oteque: 87 unique visible text nodes matched against PR35 dictionary and draft memory; zero text-node translation gaps (proper nouns/codes/flags retained). PR35 dictionary 60 entries/59 literal matches; manual memory 47 pairs total (33 added this run), still draft/unapproved. Source SHA-256 4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e; no HTML candidate generated; no deployment.",
       "translation_candidate_routes_not_in_fr_sitemap": [
         "/gastronomia/coisas-de-bamba/",
         "/gastronomia/iraja-redux/",
@@ -77,7 +77,7 @@
         "/gastronomia/talho-capixaba-ipanema/",
         "/gastronomia/adega-da-velha/"
       ],
-      "action": "Seguir Oteque por fuente actual; verificar metadatos, texto visible, alt de imágenes, navegación con destinos /fr, asistente, formulario, mapa, scripts y runtime de ruta canónica antes de preparar un borrador noindex.",
+      "action": "Next: create only a noindex candidate from the exact current source after validating metadata, nav links, language switching, all image alts, map/form, assistant/widget, WhatsApp and scripts. Require canonical /fr runtime visual/functional QA before merge.",
       "source_reconciliation": {
         "checked": "2026-12-01",
         "pr": 35,
@@ -346,12 +346,15 @@
     "checked_at_utc": "2026-12-01T13:33:58Z",
     "route": "/gastronomia/oteque/",
     "source_sha256": "4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e",
-    "manual_pairs_total": 45,
-    "manual_pairs_added_this_run": 31,
-    "prepared_page": false,
+    "source_literal_coverage": "87 unique visible text nodes; 0 untranslated except protected proper nouns/codes/flags",
+    "pr35_dictionary": "60 entries; 59 literal source matches",
+    "memory_pairs_total": 47,
+    "memory_pairs_added_this_run": 33,
+    "html_generated": false,
     "published": 0,
     "indexable": 0,
     "production_unchanged": true,
-    "next": "Continuar extracción de Oteque por hash fuente; generar página candidata noindex solo después de validar completo el DOM y disponer QA de runtime /fr."
+    "blocker": "Canonical /fr runtime staging unavailable; interactive and visual QA pending.",
+    "next": "Prepare noindex Oteque HTML candidate from exact source only after template/runtime can preserve all 9 images, map, form, Carioc-IA, WhatsApp, metadata and language-selector destinations; then QA canonical /fr."
   }
 }
