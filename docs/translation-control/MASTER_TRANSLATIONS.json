@@ -156,7 +156,7 @@
     ],
     "next": "Do not promote PR128 from nested staging. Continue with a distinct source-recovered route; find/prepare faithful canonical-path QA without changing production/DNS."
   },
-  "languages_content_qa": "Not assessed globally. PR128 Kurt Leblon remains draft/noindex; nested staging path causes shared script to detect ES, so canonical /fr runtime QA remains pending. This run reviewed stored PR35 Adega dictionary (25 entries, 25 literal key matches in current source but not full coverage) and added 15 manual French text pairs to translation memory from current Hostinger copy. No HTML generated or deployed. Live FR sitemap remains 175/1196; no new public/indexable routes; GSC not checked.",
+  "languages_content_qa": "Not assessed globally. PR128 Kurt Leblon remains draft/noindex; nested staging path causes shared script to detect ES, so canonical /fr runtime QA remains pending. This run reviewed stored PR35 Adega dictionary (25 entries, 25 literal key matches in current source but not full coverage) and added 15 manual French text pairs to translation memory from current Hostinger copy. No HTML generated or deployed. Live FR sitemap remains 175/1196; no new public/indexable routes; GSC not checked. Adega da Velha: 27 manually drafted FR pairs plus the 25-entry PR35 dictionary cover all 33 extracted visible article/header text blocks by exact string, but the page HTML, metadata, image alts, navigation and assistant runtime are not yet fully translated/QA'd. No page published.",
   "routes": [
     {
       "canonical_route": "/",
@@ -12161,7 +12161,7 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "draft translation memory saved for 15 headings/body/CTA strings; older PR35 dictionary 25/25 key spot-check only; HTML/QA/publication pending"
+        "fr": "draft translation memory now covers 33/33 extracted headings/paragraphs/figcaptions (27 manual pairs plus 25 recovered PR35 entries); title/description/nav/assistant controls/image alts and full runtime still need reconcile/QA"
       }
     },
     {
@@ -18623,12 +18623,17 @@
     "indexable": 0,
     "production_unchanged": true,
     "gsc": "not checked",
-    "next": "Complete remaining Adega strings and dynamic UI using saved PR35 material; keep unapproved and out of sitemap. Resume PR128 only when canonical /fr runtime can be tested.",
+    "next": "Reconcile metadata/nav/image alts and dynamic assistant from current source, create a noindex candidate and obtain canonical /fr runtime QA before promotion.",
     "route_denominator": 1196,
     "fr_sitemap": 175,
     "fr_sitemap_percent": 14.63,
     "adega_translation_pairs_saved": 23,
     "adega_page_generated": false,
-    "pr128": "open draft/noindex"
+    "pr128": "open draft/noindex",
+    "adega_manual_pairs": 27,
+    "adega_visible_text_blocks_covered": "33/33 combined with stored PR35 dictionary",
+    "adega_html_generated": false,
+    "production_urls_added": 0,
+    "indexable_added": 0
   }
 }
