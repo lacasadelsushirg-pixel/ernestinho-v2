@@ -1266,6 +1266,205 @@
         ],
         "attribute_note": "Ernestinho Carioca alt/ARIA is a proper brand string; retain unchanged."
       }
+    },
+    {
+      "route": "/gastronomia/coisas-de-bamba/",
+      "language": "fr",
+      "status": "draft_current_source_dictionary_plus_reused_draft_memory_not_page_not_approved",
+      "translation_origin": {
+        "pr": 35,
+        "branch": "work/france-continue-20261114",
+        "dictionary_path": "assets/js/translations/fr/gastronomia-coisas-de-bamba-paralelo.json",
+        "dictionary_blob": "a1392a2ccb0bafb141a85a8eb84fa0990b18364e",
+        "dictionary_entries": 60,
+        "literal_key_matches": 59,
+        "shared_draft_memory_from": "/gastronomia/oteque/",
+        "editorial_approval": "not claimed"
+      },
+      "source_hostinger_chars": 46546,
+      "source_hostinger_sha256": "af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59",
+      "old_pr35_source_chars": 27387,
+      "source_drift": true,
+      "visible_text_nodes_unique": 80,
+      "translatable_node_gaps_after_reuse_and_new_pair": 0,
+      "protected_untranslated_literals": [
+        "Búzios",
+        "PT-BR",
+        "ERNESTINHO",
+        "CARIOCA",
+        "Ernestinho Carioc-IA",
+        "emojis and flags"
+      ],
+      "image_refs": 11,
+      "form_count": 1,
+      "iframe_count": 1,
+      "carioc_ia_markers": 30,
+      "whatsapp": true,
+      "draft_pairs": [
+        {
+          "es": "Diseñamos tu itinerario o te acompaño en un tour privado exclusivo.",
+          "fr": "Nous concevons votre itinéraire ou je vous accompagne lors d’une visite privée exclusive."
+        },
+        {
+          "es": "© 2026 Ernestinho Carioca. Todos los derechos reservados.",
+          "fr": "© 2026 Ernestinho Carioca. Tous droits réservés."
+        },
+        {
+          "es": "Diseñado para viajeros que buscan vivir Río de forma real y auténtica.",
+          "fr": "Pensé pour les voyageurs qui souhaitent découvrir Rio de façon réelle et authentique."
+        },
+        {
+          "es": "¡Hola! Soy Ernestinho Carioc-IA. Te ayudo a encontrar la guía de Río que buscas. ¿Por dónde empezamos?",
+          "fr": "Bonjour ! Je suis Carioc-IA d’Ernestinho. Je vous aide à trouver le guide de Rio que vous cherchez. Par quoi commençons-nous ?"
+        },
+        {
+          "es": "Guía de Río",
+          "fr": "Guide de Rio"
+        },
+        {
+          "es": "Tours y Experiencias",
+          "fr": "Circuits et expériences"
+        },
+        {
+          "es": "Transportes",
+          "fr": "Transports"
+        },
+        {
+          "es": "Hospedaje",
+          "fr": "Hébergement"
+        },
+        {
+          "es": "Compras",
+          "fr": "Shopping"
+        },
+        {
+          "es": "Café Río",
+          "fr": "Café Rio"
+        },
+        {
+          "es": "Consejos",
+          "fr": "Conseils pratiques"
+        },
+        {
+          "es": "Navegación principal",
+          "fr": "Navigation principale"
+        },
+        {
+          "es": "Redes sociales",
+          "fr": "Réseaux sociaux"
+        },
+        {
+          "es": "Abrir TikTok",
+          "fr": "Ouvrir TikTok"
+        },
+        {
+          "es": "Abrir Instagram",
+          "fr": "Ouvrir Instagram"
+        },
+        {
+          "es": "Contactar por WhatsApp",
+          "fr": "Contacter via WhatsApp"
+        },
+        {
+          "es": "Español",
+          "fr": "Espagnol"
+        },
+        {
+          "es": "Português (Brasil)",
+          "fr": "Portugais (Brésil)"
+        },
+        {
+          "es": "English",
+          "fr": "Anglais"
+        },
+        {
+          "es": "Cambiar idioma",
+          "fr": "Changer de langue"
+        },
+        {
+          "es": "Português",
+          "fr": "Portugais"
+        },
+        {
+          "es": "Abrir asistente",
+          "fr": "Ouvrir l’assistant"
+        },
+        {
+          "es": "Cerrar asistente",
+          "fr": "Fermer l’assistant"
+        },
+        {
+          "es": "Escribe tu pregunta…",
+          "fr": "Écrivez votre question…"
+        },
+        {
+          "es": "HABLAR CON ERNESTINHO POR WHATSAPP",
+          "fr": "ÉCRIRE À ERNESTINHO SUR WHATSAPP"
+        },
+        {
+          "es": "RÍO DE JANEIRO, DESDE MI MIRADA",
+          "fr": "RIO DE JANEIRO, VU PAR MON REGARD"
+        },
+        {
+          "es": "Privacidad, precios y condiciones",
+          "fr": "Confidentialité, tarifs et conditions"
+        },
+        {
+          "es": "Tu guía rápida de Río",
+          "fr": "Votre guide rapide de Rio"
+        },
+        {
+          "es": "Quiero un tour",
+          "fr": "Je veux une visite"
+        },
+        {
+          "es": "Necesito un traslado",
+          "fr": "J’ai besoin d’un transfert"
+        },
+        {
+          "es": "¿Dónde puedo comer?",
+          "fr": "Où puis-je manger ?"
+        },
+        {
+          "es": "¿Dónde puedo guardar mi maleta?",
+          "fr": "Où puis-je laisser ma valise ?"
+        },
+        {
+          "es": "¿Cómo me muevo por Río?",
+          "fr": "Comment me déplacer à Rio ?"
+        },
+        {
+          "es": "Enviar",
+          "fr": "Envoyer"
+        },
+        {
+          "es": "Respuestas preparadas con información de la guía.",
+          "fr": "Réponses préparées à partir des informations du guide."
+        },
+        {
+          "es": "¿QUIERES CONOCER RÍO",
+          "fr": "ENVIE DE DÉCOUVRIR RIO"
+        },
+        {
+          "es": "CONMIGO?",
+          "fr": "AVEC MOI ?"
+        },
+        {
+          "es": "Estamos registrados en Cadastur.",
+          "fr": "Nous sommes enregistrés auprès de Cadastur."
+        }
+      ],
+      "reused_pairs_count": 37,
+      "new_manual_pairs": [
+        {
+          "es": "Estamos registrados en Cadastur.",
+          "fr": "Nous sommes enregistrés auprès de Cadastur."
+        }
+      ],
+      "untranslated_ui_and_markup": "Static visible text nodes covered by PR35 dictionary plus shared draft strings and one new draft pair. Still check meta/social metadata, alt/ARIA, map/form runtime, assistant behavior, navigation and language switcher. This record is not an HTML page and not approved.",
+      "page_generated": false,
+      "published": false,
+      "gsc_indexed": null
     }
   ],
   "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive. Hostinger and GitHub source hashes must match before promoting; current route exists does not imply content is translation-complete.",
@@ -1539,5 +1738,5 @@
       "status": "source_recovered_and_14_FR_strings_drafted_no_page"
     }
   ],
-  "execution_note": "2026-12-01: Oteque literal coverage pass on current Hostinger source SHA 4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e: 87 unique visible text nodes, no remaining translatable nodes after adding CTA fragments; proper nouns/flags/language codes are explicitly retained. Total 47 manual pairs (33 added this run), plus 60-entry PR35 dictionary (59 literal matches). Draft only; no page generated/deployed."
+  "execution_note": "2026-12-01: recovered current Hostinger Coisas de Bamba (46,546 chars; SHA-256 af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59) before translation. Reused 37 matching draft UI strings from Oteque memory plus one manually drafted Cadastur line; PR35 dictionary has 60 entries and 59 literal matches. No HTML generated or published; draft only."
 }
