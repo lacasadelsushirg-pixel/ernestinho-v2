@@ -203,7 +203,8 @@
         "carousel_ui_verified": true,
         "viewport_css_px": 337,
         "horizontal_overflow": false,
-        "photo_1_and_2_load": true
+        "photo_1_and_2_load": true,
+        "gallery_photos_loaded_verified": "26/26 individually loaded after advancing gallery; each 1200x1600"
       },
       "source_alignment": {
         "pr94_es_source_blob_sha": "1141d45706b1dbb2b3f88a455288c91dc8cd4160",
@@ -215,22 +216,31 @@
       "gsc_indexed": null,
       "live_qa": {
         "date": "2026-12-01",
+        "checked_at_utc": "2026-12-01T07:48:32Z",
         "url": "https://www.ernestinhocarioca.com.br/fr/hospedaje/805/",
         "lang": "fr",
         "robots": "index,follow",
         "canonical": "self",
         "hreflang_count": 5,
         "viewport_css_px": 340,
-        "document_width_px": 337,
-        "photo_counter_seen": "2 sur 26",
-        "images_loaded_tested": [
-          "1/26",
-          "2/26"
-        ],
-        "next_button": "works",
-        "availability_cta": "WhatsApp link visible",
+        "document_width_css_px": 337,
+        "horizontal_overflow": false,
+        "gallery_slide_count": 26,
+        "gallery_photos_loaded": "26/26",
+        "gallery_photo_natural_dimensions": "1200x1600",
+        "carousel_next_previous_controls": "working",
+        "availability_cta": "WhatsApp visible and carries FR prompt",
+        "http_status": null,
         "gsc_indexed": null,
-        "http_status": null
+        "source_file": {
+          "hostinger_path": "fr/hospedaje/805/index.html",
+          "hostinger_chars": 12016,
+          "git_fr_branch": "release/fr-public-initial-20261115",
+          "git_path": "hospedaje/805/index.html",
+          "git_blob_sha": "1aff63d86d79edc079bfae0b4ecaf6bf40aac78e",
+          "hostinger_and_git_contents_equal": true
+        },
+        "responsive_390_1440": false
       }
     },
     {
@@ -666,6 +676,50 @@
       },
       "published": false,
       "gsc_indexed": null
+    },
+    {
+      "route": "/gastronomia/babbo-osteria/",
+      "language": "fr",
+      "status": "already_published_reconciled_not_new",
+      "translation_origin": {
+        "pr": 35,
+        "branch": "work/france-continue-20261114",
+        "dictionary_path": "assets/js/translations/fr/gastronomia-babbo-osteria-paralelo.json",
+        "dictionary_entries": 55,
+        "manual_review": "not claimed"
+      },
+      "hostinger": {
+        "path": "fr/gastronomia/babbo-osteria/index.html",
+        "sitemap_present": true,
+        "robots": "index, follow",
+        "canonical": "self",
+        "hreflang": [
+          "es",
+          "pt-BR",
+          "en",
+          "fr",
+          "x-default"
+        ],
+        "hostinger_git_contents_equal": true,
+        "hostinger_chars": 31694,
+        "git_branch": "release/fr-public-initial-20261115",
+        "git_blob_sha": "25af3a00841a34eda4abf7c1a37d023ed4bcabe6"
+      },
+      "live_qa": {
+        "date": "2026-12-01",
+        "lang": "fr",
+        "viewport_css_px": 340,
+        "document_width_css_px": 337,
+        "horizontal_overflow": false,
+        "initial_photo_images_loaded": "2/7; remainder lazy and not traversed",
+        "sitemap_presence": true,
+        "google_indexed": null,
+        "http_status": null
+      },
+      "source_alignment": {
+        "source_match": "not verified against Hostinger ES in this run"
+      },
+      "note": "Already in current FR sitemap and production, so do not create or count a duplicate."
     }
   ],
   "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive. Hostinger and GitHub source hashes must match before promoting; current route exists does not imply content is translation-complete.",
@@ -738,48 +792,114 @@
       "form_count": 1,
       "preview_created": false,
       "production_changed": false
+    },
+    {
+      "date": "2026-12-01",
+      "section": "gastronomia",
+      "language": "fr",
+      "pr": 35,
+      "routes": [
+        {
+          "route": "/gastronomia/coisas-de-bamba/",
+          "dict_keys": 60,
+          "current_html_literal_key_matches": 59,
+          "hostinger_html_chars": 46546,
+          "git_source_chars": 27387,
+          "hostinger_equals_git_source": false,
+          "dynamic": {
+            "cariocia_markers": 30,
+            "forms": 1,
+            "whatsapp": true
+          },
+          "status": "blocked_source_drift_widget_form"
+        },
+        {
+          "route": "/gastronomia/iraja-redux/",
+          "dict_keys": 62,
+          "current_html_literal_key_matches": 61,
+          "hostinger_html_chars": 39271,
+          "git_source_chars": 21673,
+          "hostinger_equals_git_source": false,
+          "dynamic": {
+            "cariocia_markers": 30,
+            "forms": 1,
+            "whatsapp": true
+          },
+          "status": "blocked_source_drift_widget_form"
+        },
+        {
+          "route": "/gastronomia/kurt-leblon/",
+          "dict_keys": 41,
+          "current_html_literal_key_matches": 41,
+          "hostinger_html_chars": 33853,
+          "git_source_chars": 15834,
+          "hostinger_equals_git_source": false,
+          "dynamic": {
+            "cariocia_markers": 30,
+            "forms": 1,
+            "whatsapp": true
+          },
+          "status": "blocked_source_drift_widget_form"
+        },
+        {
+          "route": "/gastronomia/oteque/",
+          "dict_keys": 60,
+          "current_html_literal_key_matches": 59,
+          "hostinger_html_chars": 36324,
+          "git_source_chars": 18862,
+          "hostinger_equals_git_source": false,
+          "dynamic": {
+            "cariocia_markers": 30,
+            "forms": 1,
+            "whatsapp": true
+          },
+          "status": "blocked_source_drift_widget_form"
+        },
+        {
+          "route": "/gastronomia/plage-cafe/",
+          "dict_keys": 27,
+          "current_html_literal_key_matches": 21,
+          "hostinger_html_chars": 30108,
+          "git_source_chars": 4939,
+          "hostinger_equals_git_source": false,
+          "dynamic": {
+            "cariocia_markers": 30,
+            "forms": 1,
+            "whatsapp": true
+          },
+          "status": "blocked_source_drift_missing_translation_for_temporary_closure_update"
+        },
+        {
+          "route": "/gastronomia/talho-capixaba-ipanema/",
+          "dict_keys": 42,
+          "current_html_literal_key_matches": 42,
+          "hostinger_html_chars": 34725,
+          "git_source_chars": 16368,
+          "hostinger_equals_git_source": false,
+          "dynamic": {
+            "cariocia_markers": 30,
+            "forms": 1,
+            "whatsapp": true
+          },
+          "status": "blocked_source_drift_widget_form"
+        },
+        {
+          "route": "/gastronomia/adega-da-velha/",
+          "dict_keys": 25,
+          "current_html_literal_key_matches": 25,
+          "hostinger_html_chars": 40516,
+          "git_source_chars": 22366,
+          "hostinger_equals_git_source": false,
+          "dynamic": {
+            "cariocia_markers": 30,
+            "forms": 1,
+            "whatsapp": true
+          },
+          "status": "blocked_source_drift_widget_form"
+        }
+      ],
+      "measurement_caveat": "Literal key presence only, not a full translation coverage test; no HTML generated/published."
     }
   ],
-  "execution_note": {
-    "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T06:28:45Z",
-    "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "control_head_before": "09cc2f931dc3be4dcc1836a65836ab2dd48a3ccc",
-    "staging_pr127": "unchanged draft/noindex; no production promotion",
-    "new_pages_published": 0,
-    "new_pages_indexable": 0,
-    "live_reference_runtime": {
-      "route": "/fr/consejos/electricidad-adaptadores/",
-      "lang": "fr",
-      "robots": "index,follow",
-      "canonical_self": true,
-      "hreflang_count": 5,
-      "viewport_css_px": 340,
-      "horizontal_overflow": false
-    },
-    "live_hospedaje_qa": {
-      "routes": [
-        "/fr/hospedaje/805/",
-        "/fr/hospedaje/1008/"
-      ],
-      "lang": "fr",
-      "robots": "index,follow",
-      "canonical_self": true,
-      "hreflang_count": 5,
-      "viewport_css_px": 340,
-      "overflow": false,
-      "ap805_gallery": "2/26 images tested and loaded; next button advances",
-      "ap1008_gallery": "all 15/15 images loaded and navigated",
-      "gsc": "not checked",
-      "http_status": "not instrumented"
-    },
-    "sitemaps": {
-      "es": 1196,
-      "pt_BR": 1196,
-      "en": 1196,
-      "fr": 175,
-      "fr_coverage": 14.63
-    },
-    "unresolved": "PR127 exact 390/1440 visual requirements and image placeholders on staging. Other PR26 candidates remain subject to source/asset/fact checks."
-  }
+  "execution_note": "2026-12-01 2026-12-01T07:48:32Z: AP805 gallery QA expanded from 2/26 to 26/26 loaded; Babbo Osteria confirmed already published/in sitemap; PR120 still factual-blocked. Seven PR35 candidates compared with current Hostinger: source content changed and shared widgets/forms must be preserved; no new HTML produced."
 }
