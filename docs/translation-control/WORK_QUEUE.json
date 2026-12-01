@@ -256,7 +256,7 @@
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "control_branch_head_before": "7c15c30281dbe2f72a240634bd9ccf5f95728024",
+    "control_branch_head_before": "d56f501e54fd2c7afd46b518c51ace55b5df6a15",
     "production_branch_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "preview_branch_head": "a04d5defb3582c1f0064118356d3dc111401ee09",
     "pr": 127,
@@ -264,7 +264,10 @@
     "hostinger_git_fr": {
       "branch": "release/fr-public-initial-20261115",
       "directory": "fr",
-      "production_updated": false
+      "production_updated": false,
+      "staging_branch": "preview/fr-consejos-lote1-20261201",
+      "staging_directory": "fr-qa-consejos-lote1-20261201",
+      "staging_deployed": true
     },
     "hostinger_staging": {
       "directory": "fr-qa-consejos-lote1-20261201",
@@ -312,7 +315,7 @@
       "Responsive exact 390/1440 unavailable: only 340 and 1363 CSS pixel views."
     ],
     "new_site_routes_published": 0,
-    "blocker": "PR127 waiting exact viewport/runtime; two image 401 routes; two additional candidates source drift/factual review.",
+    "blocker": "PR127 still needs exact 390/1440 responsive and public /fr runtime lang validation. New candidates have source drift and external image HTTP cannot be verified with available media tool.",
     "additional_candidate_triage": [
       {
         "route": "/consejos/seguro-viaje/",
@@ -337,6 +340,87 @@
         "editorial_review_required": "PR26 manifest requires factual review of INEA/balneability and beach-safety claims."
       }
     ],
-    "staged_previews": 3
+    "staged_previews": 3,
+    "checked_at_utc": "2026-12-01T04:45:29Z",
+    "fr_folder_file_entries": 180,
+    "consejos_routes_present": [
+      "/fr/consejos/",
+      "/fr/consejos/20-consejos/",
+      "/fr/consejos/electricidad-adaptadores/",
+      "/fr/consejos/errores-rio/",
+      "/fr/consejos/revisar-alojamiento/"
+    ],
+    "duplicate_route_skipped": "/consejos/errores-rio/",
+    "candidate_triage": [
+      {
+        "route": "/consejos/trampas-turista/",
+        "language": "fr",
+        "status": "not_generated_source_drift_assets_unverified",
+        "pr26_source_git_blob_sha": "2152f1e7c6a5ba5c035ab8f010a089a279c8b8f5",
+        "hostinger_current_git_blob_sha": "90a7328fb864b071b515b499f0c8205c9d4a67b8",
+        "exact_source_match": false,
+        "dictionary": "assets/js/translations/fr/consejos-trampas-turista-paralelo.json",
+        "dictionary_git_blob_sha": "8bec3cfa5d25bad51e1f4744790892d786ccc5b5",
+        "dictionary_entries": 72,
+        "raw_key_matches": 70,
+        "missing_common_brand_strings": 2,
+        "external_image_refs": 2,
+        "external_image_http_status": "not verified; web fetch tool could not access media URLs",
+        "script_refs": [
+          "/assets/js/site.js"
+        ],
+        "form_count": 1,
+        "preview_created": false,
+        "production_changed": false
+      },
+      {
+        "route": "/consejos/atardeceres-inolvidables/",
+        "language": "fr",
+        "status": "not_generated_source_drift_assets_unverified",
+        "pr26_source_git_blob_sha": "ef7c1c2b634e338d80fadd745f6d35abc70dec79",
+        "hostinger_current_git_blob_sha": "a699f32142a4538e7a0590405a659bea3c0f57f3",
+        "exact_source_match": false,
+        "dictionary": "assets/js/translations/fr/consejos-atardeceres-inolvidables-paralelo.json",
+        "dictionary_git_blob_sha": "561b7c5cc0a5bb676fdc7ca8e2aa6dac94987c86",
+        "dictionary_entries": 25,
+        "raw_key_matches": 22,
+        "missing_strings": [
+          "Atardeceres inolvidables | Ernestinho Carioca",
+          "ERNESTINHO CARIOCA",
+          "Río no se visita. Se vive."
+        ],
+        "external_image_refs": 8,
+        "external_image_http_status": "not verified; web fetch tool could not access media URLs",
+        "script_refs": [
+          "/assets/js/site.js",
+          "/assets/js/translations/editorial-lote1.js?v=20261102a"
+        ],
+        "form_count": 1,
+        "preview_created": false,
+        "production_changed": false
+      },
+      {
+        "route": "/consejos/perfiles-viajero/",
+        "language": "fr",
+        "status": "not_generated_source_drift_assets_unverified",
+        "pr26_source_git_blob_sha": "33700a3349486820ad300945b2770e828e15a17a",
+        "hostinger_current_git_blob_sha": "ffdf8797353b05e936ba33629ff058783e679ba6",
+        "exact_source_match": false,
+        "dictionary": "assets/js/translations/fr/consejos-perfiles-viajero-paralelo.json",
+        "dictionary_git_blob_sha": "cec89dd80b1600dea56834f4327203b6adc46db8",
+        "dictionary_entries": 56,
+        "raw_key_matches": 54,
+        "missing_common_brand_strings": 2,
+        "external_image_refs": 2,
+        "external_image_http_status": "not verified; web fetch tool could not access media URLs",
+        "script_refs": [
+          "/assets/js/site.js"
+        ],
+        "form_count": 1,
+        "preview_created": false,
+        "production_changed": false
+      }
+    ],
+    "next": "Keep PR127 noindex/draft. Resolve visual/runtime validation; continue only with source-current Consejos candidates whose images/dynamic behavior can be QAed, without copying stale PR26 render output."
   }
 }

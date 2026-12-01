@@ -634,5 +634,114 @@
     }
   ],
   "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive. Hostinger and GitHub source hashes must match before promoting; current route exists does not imply content is translation-complete.",
-  "updated": "2026-12-01"
+  "updated": "2026-12-01",
+  "source_triage": [
+    {
+      "route": "/consejos/trampas-turista/",
+      "language": "fr",
+      "status": "not_generated_source_drift_assets_unverified",
+      "pr26_source_git_blob_sha": "2152f1e7c6a5ba5c035ab8f010a089a279c8b8f5",
+      "hostinger_current_git_blob_sha": "90a7328fb864b071b515b499f0c8205c9d4a67b8",
+      "exact_source_match": false,
+      "dictionary": "assets/js/translations/fr/consejos-trampas-turista-paralelo.json",
+      "dictionary_git_blob_sha": "8bec3cfa5d25bad51e1f4744790892d786ccc5b5",
+      "dictionary_entries": 72,
+      "raw_key_matches": 70,
+      "missing_common_brand_strings": 2,
+      "external_image_refs": 2,
+      "external_image_http_status": "not verified; web fetch tool could not access media URLs",
+      "script_refs": [
+        "/assets/js/site.js"
+      ],
+      "form_count": 1,
+      "preview_created": false,
+      "production_changed": false
+    },
+    {
+      "route": "/consejos/atardeceres-inolvidables/",
+      "language": "fr",
+      "status": "not_generated_source_drift_assets_unverified",
+      "pr26_source_git_blob_sha": "ef7c1c2b634e338d80fadd745f6d35abc70dec79",
+      "hostinger_current_git_blob_sha": "a699f32142a4538e7a0590405a659bea3c0f57f3",
+      "exact_source_match": false,
+      "dictionary": "assets/js/translations/fr/consejos-atardeceres-inolvidables-paralelo.json",
+      "dictionary_git_blob_sha": "561b7c5cc0a5bb676fdc7ca8e2aa6dac94987c86",
+      "dictionary_entries": 25,
+      "raw_key_matches": 22,
+      "missing_strings": [
+        "Atardeceres inolvidables | Ernestinho Carioca",
+        "ERNESTINHO CARIOCA",
+        "Río no se visita. Se vive."
+      ],
+      "external_image_refs": 8,
+      "external_image_http_status": "not verified; web fetch tool could not access media URLs",
+      "script_refs": [
+        "/assets/js/site.js",
+        "/assets/js/translations/editorial-lote1.js?v=20261102a"
+      ],
+      "form_count": 1,
+      "preview_created": false,
+      "production_changed": false
+    },
+    {
+      "route": "/consejos/perfiles-viajero/",
+      "language": "fr",
+      "status": "not_generated_source_drift_assets_unverified",
+      "pr26_source_git_blob_sha": "33700a3349486820ad300945b2770e828e15a17a",
+      "hostinger_current_git_blob_sha": "ffdf8797353b05e936ba33629ff058783e679ba6",
+      "exact_source_match": false,
+      "dictionary": "assets/js/translations/fr/consejos-perfiles-viajero-paralelo.json",
+      "dictionary_git_blob_sha": "cec89dd80b1600dea56834f4327203b6adc46db8",
+      "dictionary_entries": 56,
+      "raw_key_matches": 54,
+      "missing_common_brand_strings": 2,
+      "external_image_refs": 2,
+      "external_image_http_status": "not verified; web fetch tool could not access media URLs",
+      "script_refs": [
+        "/assets/js/site.js"
+      ],
+      "form_count": 1,
+      "preview_created": false,
+      "production_changed": false
+    }
+  ],
+  "execution_note": {
+    "date": "2026-12-01",
+    "checked_at_utc": "2026-12-01T04:45:29Z",
+    "control_branch_head_before": "d56f501e54fd2c7afd46b518c51ace55b5df6a15",
+    "pr127_head": "a04d5defb3582c1f0064118356d3dc111401ee09",
+    "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+    "existing_fr_consejos_route_not_duplicated": "/consejos/errores-rio/ (memory entry PR124; Hostinger /fr tree confirms present)",
+    "new_candidates_triaged": [
+      {
+        "route": "/consejos/trampas-turista/",
+        "hostinger_source_sha": "90a7328fb864b071b515b499f0c8205c9d4a67b8",
+        "pr26_manifest_source_sha": "2152f1e7c6a5ba5c035ab8f010a089a279c8b8f5",
+        "exact_match": false,
+        "dictionary_sha": "8bec3cfa5d25bad51e1f4744790892d786ccc5b5",
+        "raw_key_matches": "70/72",
+        "status": "not_generated_source_drift_assets_unverified"
+      },
+      {
+        "route": "/consejos/atardeceres-inolvidables/",
+        "hostinger_source_sha": "a699f32142a4538e7a0590405a659bea3c0f57f3",
+        "pr26_manifest_source_sha": "ef7c1c2b634e338d80fadd745f6d35abc70dec79",
+        "exact_match": false,
+        "dictionary_sha": "561b7c5cc0a5bb676fdc7ca8e2aa6dac94987c86",
+        "raw_key_matches": "22/25",
+        "status": "not_generated_source_drift_assets_unverified"
+      },
+      {
+        "route": "/consejos/perfiles-viajero/",
+        "hostinger_source_sha": "ffdf8797353b05e936ba33629ff058783e679ba6",
+        "pr26_manifest_source_sha": "33700a3349486820ad300945b2770e828e15a17a",
+        "exact_match": false,
+        "dictionary_sha": "cec89dd80b1600dea56834f4327203b6adc46db8",
+        "raw_key_matches": "54/56",
+        "status": "not_generated_source_drift_assets_unverified"
+      }
+    ],
+    "new_pages_generated": 0,
+    "new_pages_published": 0
+  }
 }

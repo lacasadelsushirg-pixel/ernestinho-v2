@@ -18212,5 +18212,61 @@
         "fr": "not_assessed"
       }
     }
-  ]
+  ],
+  "execution_reconciliation": {
+    "date": "2026-12-01",
+    "checked_at_utc": "2026-12-01T04:45:29Z",
+    "control_branch_head_before": "d56f501e54fd2c7afd46b518c51ace55b5df6a15",
+    "production_branch_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+    "production_changed": false,
+    "pr127": {
+      "state": "open_draft",
+      "head": "a04d5defb3582c1f0064118356d3dc111401ee09",
+      "base": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "routes": [
+        "/fr/consejos/maletas-rio/",
+        "/fr/consejos/rodizio/",
+        "/fr/consejos/souvenirs/"
+      ],
+      "production_published": 0,
+      "still_blocked_on": [
+        "exact responsive 390x/1440px",
+        "public /fr runtime lang validation"
+      ]
+    },
+    "hostinger_fr_tree": {
+      "file_entries_under_fr": 180,
+      "consejos_index_html_routes": [
+        "/fr/consejos/",
+        "/fr/consejos/20-consejos/",
+        "/fr/consejos/electricidad-adaptadores/",
+        "/fr/consejos/errores-rio/",
+        "/fr/consejos/revisar-alojamiento/"
+      ],
+      "all_five_already_in_translation_memory": true,
+      "duplicate_candidate_skipped": "/consejos/errores-rio/"
+    },
+    "candidate_triage": [
+      {
+        "route": "/consejos/trampas-turista/",
+        "source_match": false,
+        "preview_created": false,
+        "blocker": "source drift plus external image responses unverified"
+      },
+      {
+        "route": "/consejos/atardeceres-inolvidables/",
+        "source_match": false,
+        "preview_created": false,
+        "blocker": "source drift plus external image responses unverified"
+      },
+      {
+        "route": "/consejos/perfiles-viajero/",
+        "source_match": false,
+        "preview_created": false,
+        "blocker": "source drift plus external image responses unverified"
+      }
+    ],
+    "new_public_urls": 0,
+    "gsc": "not checked"
+  }
 }

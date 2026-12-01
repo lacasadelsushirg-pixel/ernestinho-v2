@@ -219,6 +219,57 @@
       "published": 0,
       "indexable": 0,
       "reason": "source drift and required fact/assets review; no outdated HTML copied"
+    },
+    {
+      "event": "scheduled-run-reconciliation",
+      "date": "2026-12-01",
+      "checked_at_utc": "2026-12-01T04:45:29Z",
+      "control_branch_head_before": "d56f501e54fd2c7afd46b518c51ace55b5df6a15",
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "production_head_unchanged": true,
+      "preview_branch_head": "a04d5defb3582c1f0064118356d3dc111401ee09",
+      "pr": 127,
+      "pr_state": "open draft",
+      "hostinger_git": {
+        "production_branch": "release/fr-public-initial-20261115",
+        "production_directory": "fr",
+        "preview_branch": "preview/fr-consejos-lote1-20261201",
+        "preview_directory": "fr-qa-consejos-lote1-20261201"
+      },
+      "hostinger_fr_tree_entries": 180,
+      "consejos_routes_present": [
+        "/fr/consejos/",
+        "/fr/consejos/20-consejos/",
+        "/fr/consejos/electricidad-adaptadores/",
+        "/fr/consejos/errores-rio/",
+        "/fr/consejos/revisar-alojamiento/"
+      ],
+      "new_production_urls": 0,
+      "new_indexable_urls": 0,
+      "new_candidates_triaged": [
+        {
+          "route": "/consejos/trampas-turista/",
+          "source_match": false,
+          "external_image_refs": 2,
+          "preview": false,
+          "reason": "source drift; image HTTP status unavailable"
+        },
+        {
+          "route": "/consejos/atardeceres-inolvidables/",
+          "source_match": false,
+          "external_image_refs": 8,
+          "preview": false,
+          "reason": "source drift; image HTTP status unavailable"
+        },
+        {
+          "route": "/consejos/perfiles-viajero/",
+          "source_match": false,
+          "external_image_refs": 2,
+          "preview": false,
+          "reason": "source drift; image HTTP status unavailable"
+        }
+      ],
+      "gsc": "not checked"
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
