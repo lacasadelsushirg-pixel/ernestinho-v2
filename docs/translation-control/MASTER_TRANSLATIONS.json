@@ -67,7 +67,7 @@
       "directory": "fr"
     },
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T17:42:38Z",
+    "checked_at_utc": "2026-12-01T18:28:56Z",
     "live_sitemaps": {
       "root": 3588,
       "unique_canonical_routes": 1196,
@@ -183,9 +183,20 @@
       "github_file_chars": 28108,
       "exact_match": false,
       "root_git_deployment_mapping": "no repository targeting document-root directory appeared in Hostinger Git repository list; do not deploy ES/PT-BR/EN until the actual root publication mechanism is identified"
+    },
+    "cafe_do_alto": {
+      "blob": "a82518303798fb192ec12a68c120f00dd7062882",
+      "exact": true,
+      "sitemap": true,
+      "robots": "index, follow",
+      "canonical": "self",
+      "hreflang": 5,
+      "images": 8,
+      "forms": 0,
+      "qa": "static only"
     }
   },
-  "languages_content_qa": "Plage Café source 30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09; PR35 dictionary 27 entries/21 matches; 13 manual French draft pairs added for source text. Closure/restoration claims from Nov 2026 were not fact-checked; page remains unpublished. Total today: 47 manual draft pairs added, 103 dictionary pairs recovered, 37 shared draft strings reused; zero HTML pages prepared/deployed. Production unchanged; FR sitemap 175/1196 (14.63% presence only), GSC not checked. Canonical /fr visual and interaction QA unavailable. Same-day live reconciliation: Confeitaria Colombo already exists in Hostinger /fr, byte-identical to release branch blob dae912484923d99faf4047fd37c50bbde8de084b; French lang, index/follow, self-canonical, five hreflang, sitemap inclusion, all 15 images loaded, 340px viewport/document 337px without overflow. Assistant remains Spanish; some links fall back to ES; map rendering and 1440px remain unverified. This was recovery/verification, not a new publication; no GSC confirmation. Root ES Confeitaria Colombo source also checked: live Hostinger file 52,146 chars differs from branch revision/rendimiento-traducciones-81a904c snapshot blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); Hostinger Git repository listing shows no document-root Git mapping. Do not deploy ES/PT-BR/EN via this stale/uncertain ref.",
+  "languages_content_qa": "Plage Café source 30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09; PR35 dictionary 27 entries/21 matches; 13 manual French draft pairs added for source text. Closure/restoration claims from Nov 2026 were not fact-checked; page remains unpublished. Total today: 47 manual draft pairs added, 103 dictionary pairs recovered, 37 shared draft strings reused; zero HTML pages prepared/deployed. Production unchanged; FR sitemap 175/1196 (14.63% presence only), GSC not checked. Canonical /fr visual and interaction QA unavailable. Same-day live reconciliation: Confeitaria Colombo already exists in Hostinger /fr, byte-identical to release branch blob dae912484923d99faf4047fd37c50bbde8de084b; French lang, index/follow, self-canonical, five hreflang, sitemap inclusion, all 15 images loaded, 340px viewport/document 337px without overflow. Assistant remains Spanish; some links fall back to ES; map rendering and 1440px remain unverified. This was recovery/verification, not a new publication; no GSC confirmation. Root ES Confeitaria Colombo source also checked: live Hostinger file 52,146 chars differs from branch revision/rendimiento-traducciones-81a904c snapshot blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); Hostinger Git repository listing shows no document-root Git mapping. Do not deploy ES/PT-BR/EN via this stale/uncertain ref. Cafe do Alto already live in FR sitemap; current Hostinger file exactly matches release branch blob a82518303798fb192ec12a68c120f00dd7062882; lang=fr,index/follow,self canonical,five hreflang,8 images,0 forms. Visual/dynamic/responsive QA not checked; no new page or deployment.",
   "routes": [
     {
       "canonical_route": "/",
@@ -12730,7 +12741,7 @@
         "es": "not_assessed",
         "pt-BR": "not_assessed",
         "en": "not_assessed",
-        "fr": "not_assessed"
+        "fr": "static_partial: exact live/release blob a82518303798fb192ec12a68c120f00dd7062882; lang=fr,index/follow,self canonical, five hreflang; visual/dynamic/responsive and GSC unchecked"
       }
     },
     {
@@ -18642,64 +18653,49 @@
     "gsc_checked": false
   },
   "last_run": {
-    "event": "reconciled-existing-live-fr-confeitaria-colombo",
+    "event": "reconciled-existing-live-fr-cafe-do-alto",
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T17:42:38Z",
-    "control_head_before": "c923582bfa10836c369b18e2fd6aafe210ce6fb5",
+    "checked_at_utc": "2026-12-01T18:28:56Z",
+    "control_head_before": "b0b07636e3f1eea00dad4116db133eb5c334411d",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/confeitaria-colombo/",
+    "route": "/gastronomia/cafe-do-alto/",
     "source": {
-      "hostinger_path": "fr/gastronomia/confeitaria-colombo/index.html",
-      "release_branch_path": "gastronomia/confeitaria-colombo/index.html",
-      "release_blob": "dae912484923d99faf4047fd37c50bbde8de084b",
+      "hostinger_path": "fr/gastronomia/cafe-do-alto/index.html",
+      "release_branch_path": "gastronomia/cafe-do-alto/index.html",
+      "release_blob": "a82518303798fb192ec12a68c120f00dd7062882",
       "hostinger_equals_release_exactly": true,
-      "hostinger_chars": 33493,
-      "root_es_source_chars": 52146,
-      "current_source_sha256": "not computed in this run",
-      "root_es_comparison": {
-        "hostinger_live_chars": 52146,
-        "github_ref": "revision/rendimiento-traducciones-81a904c",
-        "github_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
-        "github_file_blob": "2c47c51647f5819905445620f641b587040d74a5",
-        "github_file_chars": 28108,
-        "exact_match": false,
-        "root_git_deployment_mapping": "no repository targeting document-root directory appeared in Hostinger Git repository list; do not deploy ES/PT-BR/EN until the actual root publication mechanism is identified"
-      }
+      "hostinger_chars": 31972,
+      "root_es_hostinger_chars": 47337,
+      "root_es_hash": "not captured"
     },
     "sitemap": {
-      "root_locs": 3588,
-      "canonical_groups": 1196,
-      "fr_locs": 175,
-      "fr_unique": 175,
+      "fr_count": 175,
       "route_present": true
     },
-    "runtime": {
-      "page_loaded": true,
-      "numeric_http_status": "not captured",
+    "static_qa": {
       "lang": "fr",
       "robots": "index, follow",
       "canonical_self": true,
       "hreflang_count": 5,
-      "viewport_css_px": 340,
-      "document_width_css_px": 337,
-      "horizontal_overflow": false,
-      "images": "15/15 loaded after scrolling through page",
-      "map_iframe": "Google Maps iframe present; AX exposed about:blank/cross-origin frame, successful map rendering not confirmed",
+      "images": 8,
       "forms": 0,
-      "whatsapp_cta": true,
-      "observed_french_dynamic_ui": false,
-      "issue": "assistant reports Spanish; several nav/footer links for sections without FR routes fall back to ES"
+      "scripts": 3,
+      "visual_runtime": "not checked",
+      "dynamic_ui": "not checked",
+      "responsive": "not checked",
+      "http_status": "numeric status not captured"
     },
     "outcome": {
-      "page_already_live": true,
-      "already_in_sitemap": true,
+      "already_live": true,
+      "already_indexable_directive": true,
       "new_page_generated": false,
-      "production_urls_added": 0,
-      "indexable_urls_added": 0,
+      "urls_added": 0,
+      "indexable_added": 0,
       "production_changed": false,
-      "gsc": "not checked; sitemap presence is not Google indexation"
+      "gsc": "not checked"
     },
-    "next": "Resume /gastronomia/coisas-de-bamba/ from the saved current-source FR draft memory; do not translate its already mapped strings again. First reconcile any open branch/PR against the current Hostinger source, existing /fr route and sitemap; use the saved host source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59 and 38 draft/shared pairs as checkpoint. Generate or promote only after dynamic/UI and canonical-path QA; if that canonical runtime QA remains unavailable, record the precise block and move to a different unique current-source candidate."
+    "blocker": "Already-live route; not promoted. Visual/dynamic/responsive QA and GSC not checked.",
+    "next": "Resume /gastronomia/coisas-de-bamba/ from saved current-source French memory; no open PR/branch, no release file, and route absent from FR sitemap were found this run. Use the existing 38 draft/shared pairs; recheck live source/asset hash and dynamic components, then generate only if canonical-path QA is possible. Otherwise log blocker and move on."
   },
-  "next": "Resume /gastronomia/coisas-de-bamba/ from the saved current-source FR draft memory; do not translate its already mapped strings again. First reconcile any open branch/PR against the current Hostinger source, existing /fr route and sitemap; use the saved host source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59 and 38 draft/shared pairs as checkpoint. Generate or promote only after dynamic/UI and canonical-path QA; if that canonical runtime QA remains unavailable, record the precise block and move to a different unique current-source candidate."
+  "next": "Resume /gastronomia/coisas-de-bamba/ from saved current-source French memory; no open PR/branch, no release file, and route absent from FR sitemap were found this run. Use the existing 38 draft/shared pairs; recheck live source/asset hash and dynamic components, then generate only if canonical-path QA is possible. Otherwise log blocker and move on."
 }
