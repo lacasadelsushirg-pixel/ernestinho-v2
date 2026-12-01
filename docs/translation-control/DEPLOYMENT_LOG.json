@@ -1647,12 +1647,12 @@
         "new_indexable_urls_this_run": 0,
         "prepared_pages_this_run": 0,
         "prepared_draft_urls_this_run": 0,
-        "prepared_translation_pairs_this_run": 28,
+        "prepared_translation_pairs_this_run": 35,
         "reused_draft_pairs_this_run": 0,
         "recovered_dictionary_pairs_this_run": 0,
         "source_routes_reconciled_this_run": 3,
         "production_changed": false,
-        "note": "Current run reconciled 3 current sources (Plage Café, Coisas de Bamba, Boa Praça Leblon) and added 28 manual FR draft pairs: 7 Plage, 21 Boa Praça. Drafts are unapproved and not pages; no HTML/preview/deploy. FR sitemap presence 175/1196=14.63%; GSC not checked."
+        "note": "This run added 35 manual French draft pairs total: 7 Plage Café, 21 Boa Praça body/metadata/captions and 7 new Boa Praça shared UI; 6 shared UI pairs reused from unapproved Plage drafts. None are approved pages. 3 current sources reconciled. No HTML/preview/deploy; FR sitemap 175/1196=14.63% presence only; GSC not checked."
       },
       "run_totals": {
         "routes_reconciled": [
@@ -1667,6 +1667,13 @@
         "public_urls": 0,
         "indexable_urls": 0,
         "production_changed": false
+      },
+      "shared_ui": {
+        "pairs_added_or_reused": 13,
+        "new_pairs": 7,
+        "reused_from_plage_drafts": 6,
+        "approval": "not recorded",
+        "form_assistant_runtime_tested": false
       }
     }
   ],
@@ -1741,12 +1748,12 @@
       "new_indexable_urls_this_run": 0,
       "prepared_pages_this_run": 0,
       "prepared_draft_urls_this_run": 0,
-      "prepared_translation_pairs_this_run": 28,
+      "prepared_translation_pairs_this_run": 35,
       "reused_draft_pairs_this_run": 0,
       "recovered_dictionary_pairs_this_run": 0,
       "source_routes_reconciled_this_run": 3,
       "production_changed": false,
-      "note": "Current run reconciled 3 current sources (Plage Café, Coisas de Bamba, Boa Praça Leblon) and added 28 manual FR draft pairs: 7 Plage, 21 Boa Praça. Drafts are unapproved and not pages; no HTML/preview/deploy. FR sitemap presence 175/1196=14.63%; GSC not checked."
+      "note": "This run added 35 manual French draft pairs total: 7 Plage Café, 21 Boa Praça body/metadata/captions and 7 new Boa Praça shared UI; 6 shared UI pairs reused from unapproved Plage drafts. None are approved pages. 3 current sources reconciled. No HTML/preview/deploy; FR sitemap 175/1196=14.63% presence only; GSC not checked."
     },
     "run_totals": {
       "routes_reconciled": [
@@ -1761,6 +1768,13 @@
       "public_urls": 0,
       "indexable_urls": 0,
       "production_changed": false
+    },
+    "shared_ui": {
+      "pairs_added_or_reused": 13,
+      "new_pairs": 7,
+      "reused_from_plage_drafts": 6,
+      "approval": "not recorded",
+      "form_assistant_runtime_tested": false
     }
   },
   "counts": {
@@ -1777,11 +1791,11 @@
     "new_indexable_urls_this_run": 0,
     "prepared_pages_this_run": 0,
     "prepared_draft_urls_this_run": 0,
-    "prepared_translation_pairs_this_run": 28,
+    "prepared_translation_pairs_this_run": 35,
     "reused_draft_pairs_this_run": 0,
     "recovered_dictionary_pairs_this_run": 0,
     "source_routes_reconciled_this_run": 3,
     "production_changed": false,
-    "note": "Current run reconciled 3 current sources (Plage Café, Coisas de Bamba, Boa Praça Leblon) and added 28 manual FR draft pairs: 7 Plage, 21 Boa Praça. Drafts are unapproved and not pages; no HTML/preview/deploy. FR sitemap presence 175/1196=14.63%; GSC not checked."
+    "note": "This run added 35 manual French draft pairs total: 7 Plage Café, 21 Boa Praça body/metadata/captions and 7 new Boa Praça shared UI; 6 shared UI pairs reused from unapproved Plage drafts. None are approved pages. 3 current sources reconciled. No HTML/preview/deploy; FR sitemap 175/1196=14.63% presence only; GSC not checked."
   }
 }
