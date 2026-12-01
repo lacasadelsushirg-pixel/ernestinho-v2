@@ -1807,7 +1807,32 @@
       "page_generated": false,
       "published": false,
       "gsc_indexed": null,
-      "note": "Recovered dictionary key-value strings matching current source only; not editorially approved. Dynamic UI, metadata, assets, links and responsive QA pending."
+      "note": "Recovered dictionary key-value strings matching current source only; not editorially approved. Dynamic UI, metadata, assets, links and responsive QA pending.",
+      "latest_source_recheck": {
+        "checked_at_utc": "2026-12-01T20:21:10Z",
+        "hostinger_chars": 39271,
+        "hostinger_sha256": "8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1",
+        "matches_saved_hash": true,
+        "dictionary_entries": 62,
+        "literal_matches": 61,
+        "saved_pairs_reused": 61,
+        "unmapped_visible_nodes": 0,
+        "assets": {
+          "images": 10,
+          "forms": 1,
+          "iframes": 1,
+          "whatsapp": true,
+          "carioc_ia_markers": 30
+        },
+        "fr_file_missing": true,
+        "site_http_status": "not tested",
+        "fr_sitemap_present": false,
+        "open_pr": false,
+        "matching_branch": false,
+        "new_pairs": 0,
+        "html_generated": false,
+        "status": "current_source_recovered_saved_pairs_reused_runtime_qa_blocked_not_approved"
+      }
     },
     {
       "route": "/gastronomia/talho-capixaba-ipanema/",
@@ -2540,5 +2565,5 @@
       "status": "source_recovered_and_14_FR_strings_drafted_no_page"
     }
   ],
-  "execution_note": "2026-12-01: Plage Café current source recovered (30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09); old PR35 dictionary 27 entries/21 literal matches. Added 10 current-source manual French draft pairs for missing article content; no page generated or deployed. Current run reconciled existing Confeitaria Colombo live page against Hostinger/release branch; no new translation strings were added and no page was generated. Do not count it as newly published. Next checkpoint: resume /gastronomia/coisas-de-bamba/ using existing source-aligned memory (38 draft/shared pairs; source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59); reconcile open PR/live sitemap first; don't retranslate from scratch. Root-source check: Hostinger ES source Confeitaria Colombo (52,146 chars) differs from revision/rendimiento-traducciones-81a904c blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); no root directory Git mapping in Hostinger repository list. No ES/PT-BR/EN write/deployment authorized from that stale snapshot. Cafe do Alto was found already live/indexable and in FR sitemap; exact source blob verified; no new translations or page generated. Next checkpoint: Coisas de Bamba (saved 38 pairs; no PR/branch or release file; absent from FR sitemap) and runtime QA gating. Reverified Coisas source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59 and saved 38 pair checkpoint; added 9 metadata/alt draft pairs; no page generated or deployed. Remote browser recheck 2026-12-01T19:33:26Z: existing Confeitaria Colombo is visibly French, but fallback section links and assistant remain Spanish and map iframe is about:blank; no numeric HTTP status captured, no changes made. Oteque current Hostinger HTML rechecked at 36,324 chars; PR35 dictionary 59/60 literal matches, with the unmatched © line absent from current source (stale key, not a translation gap); reused 47 saved draft pairs, added none. Existing audit branch audit/continuidad-50-oteque-20261114 contains only the Spanish source blob; no Oteque FR page, PR or FR sitemap entry found. No page generated/published. Talho Capixaba Ipanema source rechecked 2026-12-01T19:41:22Z: Hostinger HTML 34,725 chars and SHA-256 d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38 exactly matches saved source hash; PR35 dictionary 42/42 literal matches; existing memory 42 pairs and 0 saved unmapped nodes reused, no new translations. Hostinger file-content API returned HTTP 422 File does not exist; direct website route HTTP status was not tested; route absent from FR sitemap; no matching open PR/branch; static source has 17 images, 1 form, no iframe, WhatsApp. No HTML generated or deployed due canonical runtime QA blocker."
+  "execution_note": "2026-12-01: Plage Café current source recovered (30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09); old PR35 dictionary 27 entries/21 literal matches. Added 10 current-source manual French draft pairs for missing article content; no page generated or deployed. Current run reconciled existing Confeitaria Colombo live page against Hostinger/release branch; no new translation strings were added and no page was generated. Do not count it as newly published. Next checkpoint: resume /gastronomia/coisas-de-bamba/ using existing source-aligned memory (38 draft/shared pairs; source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59); reconcile open PR/live sitemap first; don't retranslate from scratch. Root-source check: Hostinger ES source Confeitaria Colombo (52,146 chars) differs from revision/rendimiento-traducciones-81a904c blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); no root directory Git mapping in Hostinger repository list. No ES/PT-BR/EN write/deployment authorized from that stale snapshot. Cafe do Alto was found already live/indexable and in FR sitemap; exact source blob verified; no new translations or page generated. Next checkpoint: Coisas de Bamba (saved 38 pairs; no PR/branch or release file; absent from FR sitemap) and runtime QA gating. Reverified Coisas source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59 and saved 38 pair checkpoint; added 9 metadata/alt draft pairs; no page generated or deployed. Remote browser recheck 2026-12-01T19:33:26Z: existing Confeitaria Colombo is visibly French, but fallback section links and assistant remain Spanish and map iframe is about:blank; no numeric HTTP status captured, no changes made. Oteque current Hostinger HTML rechecked at 36,324 chars; PR35 dictionary 59/60 literal matches, with the unmatched © line absent from current source (stale key, not a translation gap); reused 47 saved draft pairs, added none. Existing audit branch audit/continuidad-50-oteque-20261114 contains only the Spanish source blob; no Oteque FR page, PR or FR sitemap entry found. No page generated/published. Talho Capixaba Ipanema source rechecked 2026-12-01T19:41:22Z: Hostinger HTML 34,725 chars and SHA-256 d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38 exactly matches saved source hash; PR35 dictionary 42/42 literal matches; existing memory 42 pairs and 0 saved unmapped nodes reused, no new translations. Hostinger file-content API returned HTTP 422 File does not exist; direct website route HTTP status was not tested; route absent from FR sitemap; no matching open PR/branch; static source has 17 images, 1 form, no iframe, WhatsApp. No HTML generated or deployed due canonical runtime QA blocker. Irajá Redux rechecked 2026-12-01T20:21:10Z: current Hostinger source 39,271 chars, SHA-256 8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1 exactly matches saved source; PR35 dictionary 62 entries, 61 literal matches, 61 saved pairs, zero saved unmapped nodes. Ten images, one form, one map iframe, WhatsApp and 30 Carioc-IA markers in saved/source inventory. FR file-manager lookup reports absent (not a website HTTP check); route absent from sitemap; no open PR/matching branch. No new translation/page; canonical runtime QA remains blocked."
 }
