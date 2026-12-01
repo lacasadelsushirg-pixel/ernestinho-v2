@@ -277,150 +277,66 @@
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "control_branch_head_before": "054a639ff8cf10f0065c2444c5d5e24f9f6cf279",
+    "checked_at_utc": "2026-12-01T04:45:29Z",
+    "control_branch_head_before": "d56f501e54fd2c7afd46b518c51ace55b5df6a15",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "hostinger_sitemaps": {
-      "root_loc_count": 3588,
-      "unique_canonical_routes": 1196,
+    "preview_branch_head": "a04d5defb3582c1f0064118356d3dc111401ee09",
+    "pr": 127,
+    "pr_state": "open draft",
+    "hostinger": {
+      "production_branch": "release/fr-public-initial-20261115",
+      "production_directory": "fr",
+      "staging_branch": "preview/fr-consejos-lote1-20261201",
+      "staging_directory": "fr-qa-consejos-lote1-20261201",
+      "staging_deployed": true,
+      "fr_folder_file_entries": 180,
+      "consejos_routes": [
+        "/fr/consejos/",
+        "/fr/consejos/20-consejos/",
+        "/fr/consejos/electricidad-adaptadores/",
+        "/fr/consejos/errores-rio/",
+        "/fr/consejos/revisar-alojamiento/"
+      ]
+    },
+    "route_denominator": 1196,
+    "sitemap": {
       "es": 1196,
       "pt_BR": 1196,
       "en": 1196,
-      "fr_loc_count": 175,
-      "fr_html_files": 175
+      "fr": 175,
+      "fr_coverage_percent": 14.63
     },
-    "pages_newly_published_this_run": 0,
-    "pr35_source_drift": {
-      "branch": "work/france-continue-20261114",
-      "routes": [
-        "/gastronomia/coisas-de-bamba/",
-        "/gastronomia/iraja-redux/",
-        "/gastronomia/kurt-leblon/",
-        "/gastronomia/oteque/",
-        "/gastronomia/plage-cafe/",
-        "/gastronomia/talho-capixaba-ipanema/",
-        "/gastronomia/adega-da-velha/"
-      ],
-      "candidates": 7,
-      "exact_current_source_matches": 0,
-      "chars": [
-        {
-          "route": "/gastronomia/coisas-de-bamba/",
-          "reviewed_source": 27387,
-          "hostinger_current": 46546
-        },
-        {
-          "route": "/gastronomia/iraja-redux/",
-          "reviewed_source": 21673,
-          "hostinger_current": 39271
-        },
-        {
-          "route": "/gastronomia/kurt-leblon/",
-          "reviewed_source": 15834,
-          "hostinger_current": 33853
-        },
-        {
-          "route": "/gastronomia/oteque/",
-          "reviewed_source": 18862,
-          "hostinger_current": 36324
-        },
-        {
-          "route": "/gastronomia/plage-cafe/",
-          "reviewed_source": 4939,
-          "hostinger_current": 30108
-        },
-        {
-          "route": "/gastronomia/talho-capixaba-ipanema/",
-          "reviewed_source": 16368,
-          "hostinger_current": 34725
-        },
-        {
-          "route": "/gastronomia/adega-da-velha/",
-          "reviewed_source": 22366,
-          "hostinger_current": 40516
-        }
-      ],
-      "status": "blocked; current-source content and facts not revalidated"
-    },
-    "pr26_recovery": {
-      "branch": "traduccion/consejos-fr-paralelo-20261110",
-      "routes_examined": [
-        "/consejos/revisar-alojamiento/",
-        "/consejos/electricidad-adaptadores/",
-        "/consejos/maletas-rio/",
-        "/consejos/rodizio/",
-        "/consejos/souvenirs/",
-        "/consejos/seguro-viaje/",
-        "/consejos/sol-calor/",
-        "/consejos/lluvia/",
-        "/consejos/estado-del-mar-playas/",
-        "/consejos/errores-rio/"
-      ],
-      "new_candidate_routes": [
-        "/consejos/maletas-rio/",
-        "/consejos/rodizio/",
-        "/consejos/souvenirs/",
-        "/consejos/sol-calor/",
-        "/consejos/lluvia/"
-      ],
-      "raw_dictionary_key_spotcheck": {
-        "/consejos/maletas-rio/": "49/51; two common brand/claim keys absent from current raw HTML",
-        "/consejos/rodizio/": "33/35; two common brand/claim keys absent from current raw HTML",
-        "/consejos/souvenirs/": "35/37; two common brand/claim keys absent from current raw HTML",
-        "/consejos/sol-calor/": "42/44; two common brand/claim keys absent from current raw HTML",
-        "/consejos/lluvia/": "45/47; two common brand/claim keys absent from current raw HTML"
-      },
-      "status": "dictionaries recovered; no HTML generated; no visual/function QA; no deployment"
-    },
-    "next": "Resolve PR127 visual/runtime QA; then reconcile current source + editorial facts for seguro-viaje and estado-del-mar-playas; keep other blockers out of production.",
-    "indexation": {
-      "gsc": "not checked",
-      "count": null
-    },
-    "preview_branch_head": "a04d5defb3582c1f0064118356d3dc111401ee09",
-    "pr": 127,
-    "pages_prepared_this_run": 3,
-    "pr127": {
-      "branch": "preview/fr-consejos-lote1-20261201",
-      "commit": "a04d5defb3582c1f0064118356d3dc111401ee09",
-      "staging_directory": "fr-qa-consejos-lote1-20261201",
-      "routes": [
-        "/fr/consejos/maletas-rio/",
-        "/fr/consejos/rodizio/",
-        "/fr/consejos/souvenirs/"
-      ],
-      "state": "draft/noindex",
-      "nav_corrected": true,
-      "visual_partial": "340 and 1363 CSS px; exact target sizes not available",
-      "runtime_language_stage": "es due directory prefix"
-    },
-    "blocked_routes": {
-      "/consejos/sol-calor/": "10 image refs return 401",
-      "/consejos/lluvia/": "7 image refs return 401"
-    },
-    "pages_newly_indexable_this_run": 0,
-    "google_indexation": "not checked",
-    "additional_candidate_triage": [
+    "production_urls_added": 0,
+    "indexable_urls_added": 0,
+    "gsc_indexation": "not checked",
+    "existing_route_not_duplicated": "/consejos/errores-rio/ already in FR tree and translation memory as PR124",
+    "candidates_triaged": [
       {
-        "route": "/consejos/seguro-viaje/",
-        "source_pr26": "3dd9266f4740ea2d7bed768791a624296c80c2d3",
-        "hostinger_current": "30484a5e167ecbab46dccd80b2951ce77c762340",
-        "exact_match": false,
-        "dictionary": "assets/js/translations/fr/consejos-seguro-viaje-paralelo.json",
-        "dictionary_sha": "ce816ec69768b2de03180eaf4a801006fe91d5ae",
-        "keys": "24/26",
-        "preview": "not generated"
+        "route": "/consejos/trampas-turista/",
+        "source_match": false,
+        "dictionary": "8bec3cfa5d25bad51e1f4744790892d786ccc5b5",
+        "raw_keys": "70/72",
+        "external_images_unverified": 2,
+        "generated": false
       },
       {
-        "route": "/consejos/estado-del-mar-playas/",
-        "source_pr26": "20cb802009b0fc42b7ef1f79e1d330a230ab8565",
-        "hostinger_current": "beee8083a1c4034148692cbab243d5907c754632",
-        "exact_match": false,
-        "dictionary": "assets/js/translations/fr/consejos-estado-del-mar-playas-paralelo.json",
-        "dictionary_sha": "4316d62b5bca9a8a0f66139476c8a8ea0cb77010",
-        "keys": "46/48",
-        "preview": "not generated"
+        "route": "/consejos/atardeceres-inolvidables/",
+        "source_match": false,
+        "dictionary": "561b7c5cc0a5bb676fdc7ca8e2aa6dac94987c86",
+        "raw_keys": "22/25",
+        "external_images_unverified": 8,
+        "generated": false
+      },
+      {
+        "route": "/consejos/perfiles-viajero/",
+        "source_match": false,
+        "dictionary": "cec89dd80b1600dea56834f4327203b6adc46db8",
+        "raw_keys": "54/56",
+        "external_images_unverified": 2,
+        "generated": false
       }
-    ]
+    ],
+    "blocker": "PR127 exact responsive 390/1440 and public /fr runtime language validation unavailable; new candidates source drift and images could not be checked with available media fetch."
   },
   "counts": {
     "route_denominator_verified": 1196,
