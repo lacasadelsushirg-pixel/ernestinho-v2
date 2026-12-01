@@ -1099,48 +1099,116 @@
       "gsc": "not checked",
       "blocker": "Canonical /fr runtime QA missing; dynamic metadata/nav/assistant/images/form/responsive untested.",
       "next": "Continue current-source route recovery; only create static draft when dynamic runtime adaptations are safe; no production changes."
+    },
+    {
+      "event": "talho-capixaba-source-recovery-memory-only",
+      "date": "2026-12-01",
+      "checked_at_utc": "2026-12-01T15:23:45Z",
+      "control_head_before": "0d4489277365369a42ceaafa79068adf7baaa8a7",
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "route": "/gastronomia/talho-capixaba-ipanema/",
+      "source": {
+        "hostinger_chars": 34725,
+        "sha256": "d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38",
+        "pr35_chars": 16368,
+        "dictionary_blob": "b56403482d2f4ad7c39fb81ff77aad741dea8200",
+        "dictionary_entries": 42,
+        "literal_matches": "42/42"
+      },
+      "translation": {
+        "recovered_dictionary_pairs": 42,
+        "manual_pairs_added_this_run": 0,
+        "status": "source-matched dictionary strings; not approved"
+      },
+      "coverage": {
+        "visible_text_nodes": 60,
+        "unmapped_translatable_nodes": 0,
+        "retained_proper_nouns": [
+          "Búzios",
+          "PT-BR",
+          "Carioc-IA",
+          "Ernestinho Carioca"
+        ]
+      },
+      "structure": {
+        "images": 17,
+        "forms": 1,
+        "map_iframes": 0,
+        "carioc_ia_markers": 30,
+        "whatsapp": true
+      },
+      "qa": {
+        "metadata": "pending",
+        "image_alt_and_load": "pending",
+        "assistant": "pending",
+        "form_and_whatsapp": "pending",
+        "navigation": "pending",
+        "responsive": "pending",
+        "canonical_fr_runtime": "pending"
+      },
+      "html_generated": false,
+      "published": 0,
+      "indexable": 0,
+      "production_unchanged": true,
+      "gsc": "not checked",
+      "next": "Continue with next current-source Gastronomy route; no HTML/publication until dynamic and canonical /fr QA is available."
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
   "rules": "Append actual URLs, commit, timestamp, HTTP and QA evidence, deployment outcome, counts and blockers. Never mark indexed without GSC evidence.",
   "updated": "2026-12-01",
   "last_run": {
-    "event": "iraja-redux-source-recovery-memory-only",
+    "event": "talho-capixaba-source-recovery-memory-only",
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T14:30:48Z",
-    "control_head_before": "ea76e966841aaca5cb293af89988eeaf2dfb6526",
+    "checked_at_utc": "2026-12-01T15:23:45Z",
+    "control_head_before": "0d4489277365369a42ceaafa79068adf7baaa8a7",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/iraja-redux/",
+    "route": "/gastronomia/talho-capixaba-ipanema/",
     "source": {
-      "hostinger_chars": 39271,
-      "sha256": "8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1",
-      "pr35_chars": 21673,
-      "dictionary_blob": "ba73c9b252ebd1cb8318279c884296cbc36ca7ba",
-      "dictionary_entries": 62,
-      "literal_matches": "61/62"
+      "hostinger_chars": 34725,
+      "sha256": "d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38",
+      "pr35_chars": 16368,
+      "dictionary_blob": "b56403482d2f4ad7c39fb81ff77aad741dea8200",
+      "dictionary_entries": 42,
+      "literal_matches": "42/42"
     },
     "translation": {
-      "recovered_pairs": 61,
+      "recovered_dictionary_pairs": 42,
       "manual_pairs_added_this_run": 0,
-      "status": "recovered dictionary memory only; not approved"
+      "status": "source-matched dictionary strings; not approved"
     },
-    "visible_text_nodes": 87,
-    "unmapped_translatable_nodes": 0,
-    "images": 10,
-    "forms": 1,
-    "map_iframe": 1,
-    "carioc_ia_markers": 30,
-    "whatsapp": true,
+    "coverage": {
+      "visible_text_nodes": 60,
+      "unmapped_translatable_nodes": 0,
+      "retained_proper_nouns": [
+        "Búzios",
+        "PT-BR",
+        "Carioc-IA",
+        "Ernestinho Carioca"
+      ]
+    },
+    "structure": {
+      "images": 17,
+      "forms": 1,
+      "map_iframes": 0,
+      "carioc_ia_markers": 30,
+      "whatsapp": true
+    },
+    "qa": {
+      "metadata": "pending",
+      "image_alt_and_load": "pending",
+      "assistant": "pending",
+      "form_and_whatsapp": "pending",
+      "navigation": "pending",
+      "responsive": "pending",
+      "canonical_fr_runtime": "pending"
+    },
     "html_generated": false,
     "published": 0,
     "indexable": 0,
     "production_unchanged": true,
-    "fr_sitemap": 175,
-    "canonical_routes": 1196,
-    "fr_sitemap_presence_percent": 14.63,
     "gsc": "not checked",
-    "blocker": "Canonical /fr runtime QA missing; dynamic metadata/nav/assistant/images/form/responsive untested.",
-    "next": "Continue current-source route recovery; only create static draft when dynamic runtime adaptations are safe; no production changes."
+    "next": "Continue with next current-source Gastronomy route; no HTML/publication until dynamic and canonical /fr QA is available."
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -1154,13 +1222,13 @@
     "fr_file_count": null,
     "google_indexed": null,
     "new_public_urls_this_run": 0,
-    "note": "175/1196 is sitemap presence only; GSC not checked.",
+    "note": "FR sitemap presence only; not translation QA or Google indexation; GSC not checked.",
     "new_indexable_urls_this_run": 0,
     "prepared_draft_urls_this_run": 0,
     "production_changed": false,
     "prepared_translation_pairs_this_run": 34,
     "prepared_pages_this_run": 0,
     "reused_draft_pairs_this_run": 37,
-    "recovered_dictionary_pairs_this_run": 61
+    "recovered_dictionary_pairs_this_run": 103
   }
 }
