@@ -67,7 +67,7 @@
         36,
         40
       ],
-      "status": "Plage Café current source 30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09; PR35 dictionary 27/21 literal entries; 13 unmatched article strings manually drafted. Restoration claims dated Nov 2026 remain unverified. 11 images, form, 30 Carioc-IA markers, WhatsApp; no HTML.",
+      "status": "Plage Café current source 30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09; PR35 dictionary 27/21 literal entries; 13 unmatched article strings manually drafted. Restoration claims dated Nov 2026 remain unverified. 11 images, form, 30 Carioc-IA markers, WhatsApp; no HTML. Confeitaria Colombo is already served at /fr/gastronomia/confeitaria-colombo/, included in the 175-URL FR sitemap, index/follow, self-canonical, five hreflang, 15/15 images loaded, and exact Hostinger/release-branch match. Runtime partial: assistant Spanish, fallback links to sections not yet FR, map render and 1440px not verified; not a new URL.",
       "translation_candidate_routes_not_in_fr_sitemap": [
         "/gastronomia/coisas-de-bamba/",
         "/gastronomia/iraja-redux/",
@@ -77,7 +77,7 @@
         "/gastronomia/talho-capixaba-ipanema/",
         "/gastronomia/adega-da-velha/"
       ],
-      "action": "Verify Plage Café status against current official source before rendering. Continue another candidate; do not publish without fact, dynamic, visual and canonical /fr QA.",
+      "action": "Do not duplicate Colombo. Continue with a different FR-missing route; keep untranslated dynamic/UI destinations and map checks explicit, no promotion without route-specific QA.",
       "source_reconciliation": {
         "checked": "2026-12-01",
         "pr": 35,
@@ -124,7 +124,25 @@
           }
         ],
         "action": "No reutilizar HTML ni diccionarios como si fueran de la fuente vigente; comparar claves y datos actuales antes de regenerar."
-      }
+      },
+      "live_existing_routes": [
+        {
+          "route": "/gastronomia/confeitaria-colombo/",
+          "robots": "index,follow",
+          "sitemap": true,
+          "canonical": "self",
+          "hreflang": 5,
+          "hostinger_branch_exact": true,
+          "visual": "340px/337px no overflow; 15/15 images loaded",
+          "remaining": [
+            "assistant FR",
+            "fallback navigation routes",
+            "map render",
+            "1440px",
+            "GSC"
+          ]
+        }
+      ]
     },
     {
       "section": "vida-nocturna",
@@ -342,57 +360,54 @@
   "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push.",
   "updated": "2026-12-01",
   "last_run": {
+    "event": "reconciled-existing-live-fr-confeitaria-colombo",
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T16:28:36Z",
-    "control_head_before": "93cda5d344d652607fb250dd4fefaa42b17b2d75",
+    "checked_at_utc": "2026-12-01T17:42:38Z",
+    "control_head_before": "c923582bfa10836c369b18e2fd6aafe210ce6fb5",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/plage-cafe/",
+    "route": "/gastronomia/confeitaria-colombo/",
     "source": {
-      "hostinger_chars": 30108,
-      "sha256": "56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09",
-      "pr35_chars": 4939,
-      "dictionary_blob": "9391fc0b79303ba331ba5f598612b0b5c3d47236",
-      "dictionary_entries": 27,
-      "literal_matches": "21/27"
+      "hostinger_path": "fr/gastronomia/confeitaria-colombo/index.html",
+      "release_branch_path": "gastronomia/confeitaria-colombo/index.html",
+      "release_blob": "dae912484923d99faf4047fd37c50bbde8de084b",
+      "hostinger_equals_release_exactly": true,
+      "hostinger_chars": 33493,
+      "root_es_source_chars": 52146,
+      "current_source_sha256": "not computed in this run"
     },
-    "translation": {
-      "manual_draft_pairs_added": 13,
-      "dictionary_strings_recovered": 21,
-      "status": "draft only; factual freshness unchecked"
+    "sitemap": {
+      "root_locs": 3588,
+      "canonical_groups": 1196,
+      "fr_locs": 175,
+      "fr_unique": 175,
+      "route_present": true
     },
-    "coverage": {
-      "visible_nodes": 56,
-      "manually_translated_unmatched_blocks": 13,
-      "protected": [
-        "Búzios",
-        "PT-BR",
-        "JARDIM BOTÂNICO",
-        "Carioc-IA"
-      ]
+    "runtime": {
+      "page_loaded": true,
+      "numeric_http_status": "not captured",
+      "lang": "fr",
+      "robots": "index, follow",
+      "canonical_self": true,
+      "hreflang_count": 5,
+      "viewport_css_px": 340,
+      "document_width_css_px": 337,
+      "horizontal_overflow": false,
+      "images": "15/15 loaded after scrolling through page",
+      "map_iframe": "Google Maps iframe present; AX exposed about:blank/cross-origin frame, successful map rendering not confirmed",
+      "forms": 0,
+      "whatsapp_cta": true,
+      "observed_french_dynamic_ui": false,
+      "issue": "assistant reports Spanish; several nav/footer links for sections without FR routes fall back to ES"
     },
-    "structure": {
-      "images": 11,
-      "forms": 1,
-      "maps": 0,
-      "carioc_ia_markers": 30,
-      "whatsapp": true
+    "outcome": {
+      "page_already_live": true,
+      "already_in_sitemap": true,
+      "new_page_generated": false,
+      "production_urls_added": 0,
+      "indexable_urls_added": 0,
+      "production_changed": false,
+      "gsc": "not checked; sitemap presence is not Google indexation"
     },
-    "qa": {
-      "factual_freshness": "not independently verified",
-      "metadata": "pending",
-      "image_alt_and_load": "pending",
-      "assistant": "pending",
-      "form_and_whatsapp": "pending",
-      "navigation": "pending",
-      "responsive": "pending",
-      "canonical_fr_runtime": "pending"
-    },
-    "html_generated": false,
-    "published": 0,
-    "indexable": 0,
-    "production_unchanged": true,
-    "gsc": "not checked",
-    "blocker": "No faithful canonical /fr runtime preview; page remains memory-only.",
-    "next": "Verify Plage Café restoration status against a current official source before any candidate; continue next independent route."
+    "next": "Do not duplicate or republish this route. Continue with a distinct genuinely missing FR candidate; keep dynamic-ui/fallback destinations as explicit QA items and do not claim this route fully runtime-approved."
   }
 }
