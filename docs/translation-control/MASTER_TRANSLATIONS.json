@@ -18757,30 +18757,29 @@
     "gsc_checked": false
   },
   "last_run": {
-    "event": "boa-praca-shared-ui-memory-reused-source-reverified",
+    "event": "adega-da-velha-current-source-and-dictionary-recovered",
     "date": "2026-12-01",
     "checked_at_utc": "2026-12-01T23:30:48Z",
-    "control_head_before": "3086b1b407797659bdd504fdc090006e0d5595a5",
+    "control_head_before": "a6e8c6367bdb9f6865f0b030dda95d6c5fb2aafd",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/vida-nocturna/boa-praca-leblon/",
-    "source_sha256": "a6f9e852e98cec639849be4c84c810ef2f8ac54c9893be6d8accbef27c57ae21",
-    "saved_hash_match": true,
-    "source_chars": 28734,
-    "shared_unapproved_pairs_reused": 6,
-    "new_shared_draft_pairs": 1,
-    "unresolved_proper_nouns": [
-      "Café Río",
-      "Búzios",
-      "PT-BR",
-      "Boa Praça Leblon",
-      "language flags"
-    ],
-    "production_changed": false,
-    "html_generated": false,
+    "route": "/gastronomia/adega-da-velha/",
+    "source_chars": 40516,
+    "source_sha256": "8075e43b59c07e5113c8414c5fd57e663f7d1a260b567df373a67dde57812c16",
+    "old_pr35_source_chars": 22366,
+    "source_drift": true,
+    "dictionary_entries": 25,
+    "current_literal_key_matches": 25,
+    "visible_nodes": 54,
+    "uncovered_visible_nodes": 38,
+    "images": 16,
+    "forms": 1,
+    "iframes": 1,
+    "whatsapp": true,
     "fr_file_missing": true,
-    "fr_sitemap_count": 175,
-    "route_listed": false,
-    "next": "Continue next missing candidate only if independent; keep Boa Praça draft held until shared UI/editorial review and canonical /fr QA."
+    "sitemap_route_present": false,
+    "html_generated": false,
+    "production_changed": false,
+    "next": "Review the 25 recovered exact-key pairs and cover remaining current-source text before any HTML; canonical /fr QA remains prerequisite."
   },
-  "next": "Boa Praça: 21 body drafts and shared labels saved. Six generic draft pairs were reused from Plage Café and the copyright footer was drafted; all remain unapproved. Canonical /fr QA still blocks HTML/publication."
+  "next": "Adega da Velha has 25 recovered dictionary pairs exact against current source, but 38 visible nodes remain unmapped and runtime QA blocks generation. Continue recovery/translation without deploying."
 }
