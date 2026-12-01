@@ -1471,18 +1471,92 @@
       "production_changed": false,
       "blocker": "canonical /fr runtime and route QA unavailable; nested staging selects ES",
       "next": "/gastronomia/iraja-redux/"
+    },
+    {
+      "type": "source_recovery_checkpoint",
+      "date": "2026-12-01",
+      "checked_at_utc": "2026-12-01T20:21:10Z",
+      "control_head_before": "f42c2679446151c3210f6a98000d8e63611da326",
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "route": "/gastronomia/iraja-redux/",
+      "source": {
+        "path": "gastronomia/iraja-redux/index.html",
+        "chars": 39271,
+        "sha256": "8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1",
+        "saved_hash_matches": true,
+        "dictionary_entries": 62,
+        "literal_matches": 61,
+        "saved_manual_pairs": 61,
+        "unmapped_nodes": 0
+      },
+      "assets": {
+        "images": 10,
+        "forms": 1,
+        "iframes": 1,
+        "whatsapp": true,
+        "carioc_ia_markers": 30
+      },
+      "fr": {
+        "file_manager_reports_missing": true,
+        "website_http_status": "not tested",
+        "sitemap_urls": 175,
+        "route_present": false,
+        "open_pr": false,
+        "matching_branch": false
+      },
+      "outcome": {
+        "new_pairs": 0,
+        "html_generated": false,
+        "production_changed": false,
+        "new_urls": 0
+      },
+      "blocker": "No faithful canonical /fr runtime QA; nested staging selects ES",
+      "next": "/gastronomia/plage-cafe/"
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
   "rules": "Append actual URLs, commit, timestamp, HTTP and QA evidence, deployment outcome, counts and blockers. Never mark indexed without GSC evidence.",
   "updated": "2026-12-01",
   "last_run": {
-    "event": "talho-capixaba-current-source-and-saved-memory-recovery",
+    "event": "iraja-redux-current-source-and-saved-memory-recovery",
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T19:41:22Z",
-    "control_head_before": "14e0484cf80ae18af3c6d6652e881782c20d5394",
+    "checked_at_utc": "2026-12-01T20:21:10Z",
+    "control_head_before": "f42c2679446151c3210f6a98000d8e63611da326",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/talho-capixaba-ipanema/",
+    "route": "/gastronomia/iraja-redux/",
+    "source": {
+      "path": "gastronomia/iraja-redux/index.html",
+      "chars": 39271,
+      "sha256": "8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1",
+      "saved_hash_matches": true,
+      "dictionary_entries": 62,
+      "literal_matches": 61,
+      "saved_manual_pairs": 61,
+      "unmapped_nodes": 0
+    },
+    "assets": {
+      "images": 10,
+      "forms": 1,
+      "iframes": 1,
+      "whatsapp": true,
+      "carioc_ia_markers": 30
+    },
+    "fr": {
+      "file_manager_reports_missing": true,
+      "website_http_status": "not tested",
+      "sitemap_urls": 175,
+      "route_present": false,
+      "open_pr": false,
+      "matching_branch": false
+    },
+    "outcome": {
+      "new_pairs": 0,
+      "html_generated": false,
+      "production_changed": false,
+      "new_urls": 0
+    },
+    "blocker": "No faithful canonical /fr runtime QA; nested staging selects ES",
+    "next": "/gastronomia/plage-cafe/",
     "counts": {
       "route_denominator_verified": 1196,
       "root_sitemap": {
@@ -1495,59 +1569,17 @@
       "fr_file_count": null,
       "google_indexed": null,
       "new_public_urls_this_run": 0,
-      "note": "This run reused 47 saved Oteque draft pairs and verified/reused 42 Talho Capixaba dictionary pairs; these are 89 unique route-specific pairs, no new translations/pages. Existing Confeitaria Colombo remote QA still shows Spanish fallback links/assistant and a blank map iframe. FR sitemap presence 175/1196 (14.63%) is not Google indexation; GSC not checked.",
+      "note": "Today’s documented recovery reused 150 route-specific pairs across Oteque, Talho Capixaba Ipanema and Irajá Redux (135 unique exact pairs); no new strings/pages or deployments. FR sitemap 175/1196=14.63% presence only; GSC not checked.",
       "new_indexable_urls_this_run": 0,
       "prepared_draft_urls_this_run": 0,
       "production_changed": false,
       "prepared_translation_pairs_this_run": 0,
       "prepared_pages_this_run": 0,
-      "reused_draft_pairs_this_run": 89,
+      "reused_draft_pairs_this_run": 150,
       "recovered_dictionary_pairs_this_run": 0,
-      "current_source_dictionary_pairs_verified_this_run": 42
-    },
-    "source": {
-      "route": "/gastronomia/talho-capixaba-ipanema/",
-      "hostinger_path": "gastronomia/talho-capixaba-ipanema/index.html",
-      "source_chars": 34725,
-      "source_sha256": "d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38",
-      "saved_source_sha256_matches": true,
-      "pr35_dictionary": {
-        "path": "assets/js/translations/fr/gastronomia-talho-capixaba-ipanema-paralelo.json",
-        "entries": 42,
-        "literal_current_source_matches": 42
-      },
-      "saved_visible_text_nodes": 60,
-      "saved_unmapped_translatable_nodes": 0,
-      "current_static_features": {
-        "image_refs": 17,
-        "forms": 1,
-        "iframes": 0,
-        "static_carioc_ia_markers": 2,
-        "whatsapp": true
-      },
-      "fr_sitemap_present": false,
-      "matching_open_pr": false,
-      "matching_branch": false,
-      "existing_translation_memory_pairs": 42,
-      "editorial_approval": "not recorded",
-      "html_generated": false,
-      "production_changed": false,
-      "blocker": "canonical /fr runtime and route QA unavailable; nested staging selects ES",
-      "next": "/gastronomia/iraja-redux/",
-      "hostinger_file_api_missing_response": true,
-      "website_route_http_status": "not tested"
-    },
-    "previous_same_run_qa": {
-      "route": "/gastronomia/confeitaria-colombo/",
-      "observed": {
-        "article": "French",
-        "fallback_links": "Spanish",
-        "assistant_language": "Spanish",
-        "map_iframe": "about:blank"
-      },
-      "http_numeric_status": "not captured"
-    },
-    "next": "/gastronomia/iraja-redux/: recheck current source/assets and reuse only exact-source memory; no page generation/deploy until canonical /fr runtime QA."
+      "current_source_dictionary_pairs_verified_this_run": 61,
+      "unique_pairs_reused_this_run": 135
+    }
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -1561,14 +1593,15 @@
     "fr_file_count": null,
     "google_indexed": null,
     "new_public_urls_this_run": 0,
-    "note": "This run reused 47 saved Oteque draft pairs and verified/reused 42 Talho Capixaba dictionary pairs; these are 89 unique route-specific pairs, no new translations/pages. Existing Confeitaria Colombo remote QA still shows Spanish fallback links/assistant and a blank map iframe. FR sitemap presence 175/1196 (14.63%) is not Google indexation; GSC not checked.",
+    "note": "Today’s documented recovery reused 150 route-specific pairs across Oteque, Talho Capixaba Ipanema and Irajá Redux (135 unique exact pairs); no new strings/pages or deployments. FR sitemap 175/1196=14.63% presence only; GSC not checked.",
     "new_indexable_urls_this_run": 0,
     "prepared_draft_urls_this_run": 0,
     "production_changed": false,
     "prepared_translation_pairs_this_run": 0,
     "prepared_pages_this_run": 0,
-    "reused_draft_pairs_this_run": 89,
+    "reused_draft_pairs_this_run": 150,
     "recovered_dictionary_pairs_this_run": 0,
-    "current_source_dictionary_pairs_verified_this_run": 42
+    "current_source_dictionary_pairs_verified_this_run": 61,
+    "unique_pairs_reused_this_run": 135
   }
 }
