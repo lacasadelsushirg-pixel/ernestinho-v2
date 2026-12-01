@@ -156,7 +156,7 @@
     ],
     "next": "Do not promote PR128 from nested staging. Continue with a distinct source-recovered route; find/prepare faithful canonical-path QA without changing production/DNS."
   },
-  "languages_content_qa": "Not assessed globally. PR128 Kurt Leblon remains draft/noindex; nested staging path causes shared script to detect ES, so canonical /fr runtime QA remains pending. This run reviewed stored PR35 Adega dictionary (25 entries, 25 literal key matches in current source but not full coverage) and added 15 manual French text pairs to translation memory from current Hostinger copy. No HTML generated or deployed. Live FR sitemap remains 175/1196; no new public/indexable routes; GSC not checked. Adega da Velha: 27 manually drafted FR pairs plus the 25-entry PR35 dictionary cover all 33 extracted visible article/header text blocks by exact string, but the page HTML, metadata, image alts, navigation and assistant runtime are not yet fully translated/QA'd. No page published. Adega da Velha: new draft PR129 from current source, with 27 manual pairs and 25 recovered PR35 dictionary strings covering 33 extracted article text blocks. Static structure preserves 16 image references, form, map iframe and scripts; noindex/follow and self-canonical/five hreflang. No visual/dynamic/canonical-path QA, no deployment, no indexable URL added.",
+  "languages_content_qa": "Global language content QA not assessed. This run recovered Oteque from Hostinger (36,324 chars; SHA-256 4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e); PR35 dictionary 60 entries with 59/60 literal source matches, plus 45 manual French draft memory pairs (31 new this run). Not approved. No HTML candidate, PR, deployment or sitemap changes. Production HEAD 4126658... unchanged; FR sitemap 175/1196 (14.63% presence only), GSC not checked. Canonical /fr runtime, navigation/language selector, assistant, image lazy-load, form and responsive QA pending.",
   "routes": [
     {
       "canonical_route": "/",
@@ -18614,83 +18614,54 @@
   },
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T11:26:45Z",
-    "control_head_before": "a0047b6c4d641e874e58ca1fc1bd966a65fd0381",
+    "checked_at_utc": "2026-12-01T13:33:58Z",
+    "control_head_before": "a92fe560eeb69387466ab07611aaa026525e388e",
+    "control_memory_commit": "3fc70883e61cd44f2a68cca721d25b14e9d43cd7",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/adega-da-velha/",
-    "branch": "preview/fr-adega-da-velha-current-20261201",
-    "commit": "92af0624317391c3179af1f6fc1a0514c54f1d2a",
-    "pr": 129,
-    "pr_state": "open_draft",
+    "route": "/gastronomia/oteque/",
     "source": {
-      "hostinger_chars": 40516,
-      "hostinger_bytes": 40981,
-      "pr35_git_chars": 22366,
-      "pr35_dict_entries": 25,
-      "dict_literal_matches": "25/25"
+      "hostinger_path": "gastronomia/oteque/index.html",
+      "chars": 36324,
+      "sha256": "4d8512a06600cf4395195f4149cc0d8d02912e848ce73c620fab63ede93c4a9e",
+      "pr35_source_chars": 18862,
+      "pr35_source_blob": "9129914e9b78ceaa06301cd7e5fcbe12326901f7"
     },
-    "translation": {
-      "manual_pairs": 27,
-      "visible_heading_paragraph_figcaption_blocks": "33/33 covered together with PR35 dictionary",
-      "status": "draft_not_editorially_approved"
+    "recovered_translation": {
+      "pr35_dictionary_blob": "ad5e04e02dcce39c3889d64a1c96d5cdf82ef05a",
+      "entries": 60,
+      "literal_matches": "59/60",
+      "manual_pairs_before": 14,
+      "manual_pairs_added": 31,
+      "manual_pairs_total": 45,
+      "status": "draft manual memory; not approved"
     },
-    "static_qa": {
-      "images_preserved": "16/16 src refs",
-      "forms": 1,
-      "iframes": 1,
-      "scripts": 6,
-      "lang": "fr",
-      "robots": "noindex,follow",
-      "canonical": "self",
-      "hreflang": [
-        "fr",
-        "es",
-        "pt-BR",
-        "en",
-        "x-default"
-      ]
+    "structure": {
+      "visible_text_blocks": 48,
+      "image_refs": 9,
+      "form_count": 1,
+      "map_iframe_count": 1,
+      "carioc_ia_markers": 6,
+      "whatsapp": true
     },
-    "live_sitemaps": {
-      "root": 3588,
-      "unique": 3588,
-      "canonical_groups": 1196,
-      "fr": 175,
-      "fr_unique": 175,
-      "adega_fr_present": false,
-      "kurt_fr_present": false
+    "qa": {
+      "content_mapping": "not fully assessed; dictionary matches are not full DOM coverage",
+      "metadata": "pending",
+      "navigation_and_language_selector": "pending",
+      "assistant_runtime": "pending",
+      "image_loads": "pending",
+      "form_behavior": "pending",
+      "responsive": "pending",
+      "canonical_runtime": "pending"
     },
-    "preview": {
-      "created": false,
-      "canonical_runtime_qa": false
-    },
-    "published": 0,
-    "indexable": 0,
+    "pages_prepared": 0,
+    "urls_published": 0,
+    "indexable_urls_added": 0,
     "production_changed": false,
     "gsc": "not checked",
-    "blocker": "No valid canonical /fr runtime preview. Existing nested staging path triggers language fallback to ES; metadata/nav/assistant/assets and real image/form behavior not browser-tested.",
-    "next": "Build Oteque only from current Hostinger source; preserve its nine images, form, map, assistant and WhatsApp; runtime QA must use canonical /fr path.",
-    "prepared_fr_pages": 0,
-    "published_fr_pages": 0,
-    "indexable_fr_pages_added": 0,
-    "production_unchanged": true,
-    "oteque": {
-      "hostinger_chars": 36324,
-      "old_source_chars": 18862,
-      "dict_entries": 60,
-      "literal_matches": "59/60",
-      "manual_pairs": 14,
-      "page_generated": false,
-      "images": 9,
-      "form": 1,
-      "map_iframe": 1,
-      "production_unchanged": true
-    },
-    "production_urls_added": 0,
-    "indexable_urls_added": 0,
-    "prepared_translation_pairs_this_run": 14,
-    "existing_open_draft_prs": [
-      128,
-      129
-    ]
+    "blockers": [
+      "No valid canonical /fr runtime preview; nested staging prefix causes shared locale script to identify ES.",
+      "Oteque translations are draft-only; no HTML candidate or runtime QA."
+    ],
+    "next": "Continue Oteque from this source SHA; reconcile all visible text, metadata, nav, image alt and dynamic UI against memory and dictionary; noindex candidate only after preserving assets and runtime."
   }
 }
