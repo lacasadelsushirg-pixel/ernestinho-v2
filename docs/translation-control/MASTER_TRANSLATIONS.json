@@ -67,7 +67,7 @@
       "directory": "fr"
     },
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T21:37:28Z",
+    "checked_at_utc": "2026-12-01T21:44:49Z",
     "live_sitemaps": {
       "root": 3588,
       "unique_canonical_routes": 1196,
@@ -18758,7 +18758,7 @@
   },
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T21:45:00Z",
+    "checked_at_utc": "2026-12-01T21:44:49Z",
     "control_head_before": "c2ec975f48479f0d9b18b79350de1c562013c2a1",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "event": "boa-praca-leblon-source-recovered-and-french-draft-created",
@@ -18802,7 +18802,22 @@
       "gsc": "not checked"
     },
     "blocker": "Canonical /fr runtime QA unavailable; nested staging selects ES. Shared navigation, assistant, form behavior, image loads and responsive coverage remain unverified.",
-    "next": "Complete the remaining shared UI translations for Boa Praça only from existing approved memory when available; retain all 21 new body drafts as unapproved. No HTML/deploy until canonical runtime QA."
+    "next": "Complete the remaining shared UI translations for Boa Praça only from existing approved memory when available; retain all 21 new body drafts as unapproved. No HTML/deploy until canonical runtime QA.",
+    "run_totals": {
+      "current_source_routes_reconciled": 3,
+      "routes": [
+        "/gastronomia/plage-cafe/",
+        "/gastronomia/coisas-de-bamba/",
+        "/vida-nocturna/boa-praca-leblon/"
+      ],
+      "new_manual_fr_draft_pairs": 28,
+      "new_html_pages": 0,
+      "new_preview_pages": 0,
+      "new_public_urls": 0,
+      "new_indexable_urls": 0,
+      "production_changed": false,
+      "gsc": "not checked"
+    }
   },
   "next": "Continue missing French content in navigation order; Boa Praça Leblon source and 21 route-specific FR drafts are saved but not approved. Complete/reuse shared UI translations and wait for canonical /fr QA before generating HTML."
 }
