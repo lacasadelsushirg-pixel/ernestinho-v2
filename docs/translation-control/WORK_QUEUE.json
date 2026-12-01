@@ -7,8 +7,8 @@
         94,
         120
       ],
-      "status": "reconciliado parcial; no reabrir rutas ya públicas",
-      "action": "No desplegar PR94 completo. AP805 (26 fotos) y AP1008 (15 fotos) ya existen en /fr y sitemap. El bloque de datos AP1008 en PR94 contiene 14 rutas de imagen AP1221 y el HTML fuente ES de PR94 no coincide con Hostinger. Mantener #120 Studio 1/1 noindex/draft por contenido factual insuficiente. Próximo hospedaje: comparar original Hostinger y origen actual antes de cualquier cambio; no copiar fotos ajenas."
+      "status": "AP805 (26-slide gallery) and AP1008 (15 photos) already published/index-follow and present in FR sitemap; live QA confirms lang/canonical/hreflang. AP1008 15/15 photos loaded; AP805 2/26 tested and loaded. PR94 must not be merged wholesale.",
+      "action": "Do not duplicate AP805/AP1008. Continue with the next missing hospedaje route only after source/assets/factual details are compared against current Hostinger; PR120 Studio remains draft/noindex until its factual content passes. For AP805, remaining gallery slides are not fully enumerated in this run."
     },
     {
       "section": "gastronomia",
@@ -251,12 +251,12 @@
       "action": "siguiente después"
     }
   ],
-  "target_batch": "Cerrar QA de PR127 (3 rutas noindex) con 390/1440 y runtime FR en /fr; si esos controles no son posibles, conservar draft y avanzar otra ruta desde fuente actual. No promover /consejos/seguro-viaje/ ni /estado-del-mar-playas/ hasta reconciliar source hashes, validar las cadenas nuevas y revisar hechos; no tocar /sol-calor/ ni /lluvia/ hasta recuperar imágenes 401.",
+  "target_batch": "Resume PR127 but keep noindex/draft until viewport 390 and 1440 are checked; the shared public /fr runtime is now verified through existing live pages. In parallel proceed to the next missing Hospedaje candidate after current-source/hash/assets/facts reconciliation; do not duplicate AP805/AP1008 or merge PR94 wholesale.",
   "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push.",
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "control_branch_head_before": "d56f501e54fd2c7afd46b518c51ace55b5df6a15",
+    "control_branch_head_before": "09cc2f931dc3be4dcc1836a65836ab2dd48a3ccc",
     "production_branch_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "preview_branch_head": "a04d5defb3582c1f0064118356d3dc111401ee09",
     "pr": 127,
@@ -314,7 +314,7 @@
       "Responsive exact 390/1440 unavailable: only 340 and 1363 CSS pixel views."
     ],
     "new_site_routes_published": 0,
-    "blocker": "No exact 390/1440 viewport; staging directory causes lang=es and cannot prove the runtime on public /fr; images with empty/lazy source remain unverified. Keep PR127 draft/noindex.",
+    "blocker": "PR127 exact 390/1440 still unavailable and staging lang remains es due path prefix; candidate media unresolved. Public /fr runtime has been confirmed on current live pages.",
     "additional_candidate_triage": [
       {
         "route": "/consejos/seguro-viaje/",
@@ -340,7 +340,7 @@
       }
     ],
     "staged_previews": 3,
-    "checked_at_utc": "2026-12-01T05:24:57Z",
+    "checked_at_utc": "2026-12-01T06:28:45Z",
     "fr_folder_file_entries": 180,
     "consejos_routes_present": [
       "/fr/consejos/",
@@ -431,6 +431,35 @@
       "exact_390_1440": false,
       "image_lazy_states": "some loaded, some unresolved",
       "forms": 1
+    },
+    "production_unchanged": true,
+    "live_checks": {
+      "electricity_adaptors": {
+        "lang": "fr",
+        "canonical": true,
+        "robots": "index,follow",
+        "hreflang_count": 5,
+        "viewport": 340,
+        "overflow": false
+      },
+      "ap805": {
+        "lang": "fr",
+        "canonical": true,
+        "robots": "index,follow",
+        "hreflang_count": 5,
+        "viewport": 340,
+        "overflow": false,
+        "gallery": "2/26 tested, loaded"
+      },
+      "ap1008": {
+        "lang": "fr",
+        "canonical": true,
+        "robots": "index,follow",
+        "hreflang_count": 5,
+        "viewport": 340,
+        "overflow": false,
+        "gallery": "15/15 loaded and navigated"
+      }
     }
   }
 }
