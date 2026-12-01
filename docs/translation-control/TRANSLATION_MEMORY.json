@@ -2069,7 +2069,7 @@
     {
       "route": "/gastronomia/plage-cafe/",
       "language": "fr",
-      "status": "current_source_manual_translation_draft_plus_pr35_dictionary_incomplete_source_drift_not_approved",
+      "status": "current_source_manual_french_draft_plus_pr35_dictionary_incomplete_not_approved_runtime_qa_blocked",
       "translation_origin": {
         "pr": 35,
         "branch": "work/france-continue-20261114",
@@ -2136,6 +2136,34 @@
         [
           "Antes de salir confirma horario de acceso al parque, condiciones meteorológicas y cualquier cierre temporal. Para las fotografías usa la vegetación y los senderos abiertos en vez de intentar ingresar al palacete en restauración. Si la visita te interesa por la arquitectura y el arte, consulta también la programación actual de la EAV: algunas actividades pueden tener funcionamiento diferente al de los jardines.",
           "Avant de partir, vérifiez les horaires d’accès au parc, la météo et tout éventuel avis de fermeture temporaire. Pour vos photos, profitez de la végétation et des sentiers ouverts au lieu d’essayer d’entrer dans le palais en restauration. Si l’architecture et l’art vous intéressent, consultez aussi le programme actuel de l’EAV : certaines activités peuvent avoir des conditions d’accès différentes de celles des jardins."
+        ],
+        [
+          "EAV Parque Lage · visita y estado del edificio · EAV · restauración del palacete",
+          "EAV Parque Lage · visite et état du bâtiment · EAV · restauration du palais"
+        ],
+        [
+          "Diseñamos tu itinerario o te acompaño en un tour privado exclusivo.",
+          "Nous concevons votre itinéraire ou vous accompagnons lors d’une visite privée exclusive."
+        ],
+        [
+          "Diseñado para viajeros que buscan vivir Río de forma real y auténtica.",
+          "Conçu pour les voyageurs qui souhaitent vivre Rio de manière authentique."
+        ],
+        [
+          "Estamos registrados en Cadastur.",
+          "Nous sommes enregistrés auprès de Cadastur."
+        ],
+        [
+          "Privacidad, precios y condiciones",
+          "Confidentialité, tarifs et conditions"
+        ],
+        [
+          "¡Hola! Soy Ernestinho Carioc-IA. Te ayudo a encontrar la guía de Río que buscas. ¿Por dónde empezamos?",
+          "Bonjour ! Je suis Ernestinho Carioc-IA. Je peux vous aider à trouver le guide de Rio que vous cherchez. Par où commencer ?"
+        ],
+        [
+          "¿Dónde puedo guardar mi maleta?",
+          "Où puis-je laisser ma valise ?"
         ]
       ],
       "draft_pairs": [
@@ -2190,6 +2218,34 @@
         [
           "Antes de salir confirma horario de acceso al parque, condiciones meteorológicas y cualquier cierre temporal. Para las fotografías usa la vegetación y los senderos abiertos en vez de intentar ingresar al palacete en restauración. Si la visita te interesa por la arquitectura y el arte, consulta también la programación actual de la EAV: algunas actividades pueden tener funcionamiento diferente al de los jardines.",
           "Avant de partir, vérifiez les horaires d’accès au parc, la météo et tout éventuel avis de fermeture temporaire. Pour vos photos, profitez de la végétation et des sentiers ouverts au lieu d’essayer d’entrer dans le palais en restauration. Si l’architecture et l’art vous intéressent, consultez aussi le programme actuel de l’EAV : certaines activités peuvent avoir des conditions d’accès différentes de celles des jardins."
+        ],
+        [
+          "EAV Parque Lage · visita y estado del edificio · EAV · restauración del palacete",
+          "EAV Parque Lage · visite et état du bâtiment · EAV · restauration du palais"
+        ],
+        [
+          "Diseñamos tu itinerario o te acompaño en un tour privado exclusivo.",
+          "Nous concevons votre itinéraire ou vous accompagnons lors d’une visite privée exclusive."
+        ],
+        [
+          "Diseñado para viajeros que buscan vivir Río de forma real y auténtica.",
+          "Conçu pour les voyageurs qui souhaitent vivre Rio de manière authentique."
+        ],
+        [
+          "Estamos registrados en Cadastur.",
+          "Nous sommes enregistrés auprès de Cadastur."
+        ],
+        [
+          "Privacidad, precios y condiciones",
+          "Confidentialité, tarifs et conditions"
+        ],
+        [
+          "¡Hola! Soy Ernestinho Carioc-IA. Te ayudo a encontrar la guía de Río que buscas. ¿Por dónde empezamos?",
+          "Bonjour ! Je suis Ernestinho Carioc-IA. Je peux vous aider à trouver le guide de Rio que vous cherchez. Par où commencer ?"
+        ],
+        [
+          "¿Dónde puedo guardar mi maleta?",
+          "Où puis-je laisser ma valise ?"
         ]
       ],
       "protected_untranslated_literals": [
@@ -2207,7 +2263,33 @@
       "page_generated": false,
       "published": false,
       "gsc_indexed": null,
-      "note": "PR35 dictionary covers 21/27 literal entries in current source; manual draft adds large unmatched body copy, but metadata, image alt, assistant, nav, form and responsive QA remain pending. Source facts are retained as supplied, not independently re-verified."
+      "note": "PR35 dictionary covers 21/27 literal entries in current source; manual draft adds large unmatched body copy, but metadata, image alt, assistant, nav, form and responsive QA remain pending. Source facts are retained as supplied, not independently re-verified.",
+      "unmapped_visible_strings_before_draft": 7,
+      "latest_source_recheck": {
+        "checked_at_utc": "2026-12-01T21:37:28Z",
+        "hostinger_path": "gastronomia/plage-cafe/index.html",
+        "hostinger_chars": 30108,
+        "hostinger_sha256": "56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09",
+        "matches_saved_hash": true,
+        "pr35_dictionary_entries": 27,
+        "literal_matches": 21,
+        "existing_saved_pairs_reused": 13,
+        "new_manual_draft_pairs": 7,
+        "remaining_unmapped_translatable_strings": 0,
+        "fr_file_manager_response": "HTTP 422 File does not exist",
+        "fr_sitemap_count": 175,
+        "fr_sitemap_route_present": false,
+        "website_route_http_status": "not tested",
+        "image_refs": 11,
+        "forms": 1,
+        "iframes": 0,
+        "carioc_ia_markers": 30,
+        "whatsapp": true,
+        "editorial_approval": "not recorded",
+        "html_generated": false,
+        "production_changed": false,
+        "blocker": "Canonical /fr runtime QA unavailable because nested staging makes site.js detect ES."
+      }
     },
     {
       "route": "/gastronomia/confeitaria-colombo/",
@@ -2565,5 +2647,5 @@
       "status": "source_recovered_and_14_FR_strings_drafted_no_page"
     }
   ],
-  "execution_note": "2026-12-01: Plage Café current source recovered (30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09); old PR35 dictionary 27 entries/21 literal matches. Added 10 current-source manual French draft pairs for missing article content; no page generated or deployed. Current run reconciled existing Confeitaria Colombo live page against Hostinger/release branch; no new translation strings were added and no page was generated. Do not count it as newly published. Next checkpoint: resume /gastronomia/coisas-de-bamba/ using existing source-aligned memory (38 draft/shared pairs; source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59); reconcile open PR/live sitemap first; don't retranslate from scratch. Root-source check: Hostinger ES source Confeitaria Colombo (52,146 chars) differs from revision/rendimiento-traducciones-81a904c blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); no root directory Git mapping in Hostinger repository list. No ES/PT-BR/EN write/deployment authorized from that stale snapshot. Cafe do Alto was found already live/indexable and in FR sitemap; exact source blob verified; no new translations or page generated. Next checkpoint: Coisas de Bamba (saved 38 pairs; no PR/branch or release file; absent from FR sitemap) and runtime QA gating. Reverified Coisas source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59 and saved 38 pair checkpoint; added 9 metadata/alt draft pairs; no page generated or deployed. Remote browser recheck 2026-12-01T19:33:26Z: existing Confeitaria Colombo is visibly French, but fallback section links and assistant remain Spanish and map iframe is about:blank; no numeric HTTP status captured, no changes made. Oteque current Hostinger HTML rechecked at 36,324 chars; PR35 dictionary 59/60 literal matches, with the unmatched © line absent from current source (stale key, not a translation gap); reused 47 saved draft pairs, added none. Existing audit branch audit/continuidad-50-oteque-20261114 contains only the Spanish source blob; no Oteque FR page, PR or FR sitemap entry found. No page generated/published. Talho Capixaba Ipanema source rechecked 2026-12-01T19:41:22Z: Hostinger HTML 34,725 chars and SHA-256 d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38 exactly matches saved source hash; PR35 dictionary 42/42 literal matches; existing memory 42 pairs and 0 saved unmapped nodes reused, no new translations. Hostinger file-content API returned HTTP 422 File does not exist; direct website route HTTP status was not tested; route absent from FR sitemap; no matching open PR/branch; static source has 17 images, 1 form, no iframe, WhatsApp. No HTML generated or deployed due canonical runtime QA blocker. Irajá Redux rechecked 2026-12-01T20:21:10Z: current Hostinger source 39,271 chars, SHA-256 8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1 exactly matches saved source; PR35 dictionary 62 entries, 61 literal matches, 61 saved pairs, zero saved unmapped nodes. Ten images, one form, one map iframe, WhatsApp and 30 Carioc-IA markers in saved/source inventory. FR file-manager lookup reports absent (not a website HTTP check); route absent from sitemap; no open PR/matching branch. No new translation/page; canonical runtime QA remains blocked."
+  "execution_note": "2026-12-01: Plage Café current source recovered (30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09); old PR35 dictionary 27 entries/21 literal matches. Added 10 current-source manual French draft pairs for missing article content; no page generated or deployed. Current run reconciled existing Confeitaria Colombo live page against Hostinger/release branch; no new translation strings were added and no page was generated. Do not count it as newly published. Next checkpoint: resume /gastronomia/coisas-de-bamba/ using existing source-aligned memory (38 draft/shared pairs; source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59); reconcile open PR/live sitemap first; don't retranslate from scratch. Root-source check: Hostinger ES source Confeitaria Colombo (52,146 chars) differs from revision/rendimiento-traducciones-81a904c blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); no root directory Git mapping in Hostinger repository list. No ES/PT-BR/EN write/deployment authorized from that stale snapshot. Cafe do Alto was found already live/indexable and in FR sitemap; exact source blob verified; no new translations or page generated. Next checkpoint: Coisas de Bamba (saved 38 pairs; no PR/branch or release file; absent from FR sitemap) and runtime QA gating. Reverified Coisas source SHA af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59 and saved 38 pair checkpoint; added 9 metadata/alt draft pairs; no page generated or deployed. Remote browser recheck 2026-12-01T19:33:26Z: existing Confeitaria Colombo is visibly French, but fallback section links and assistant remain Spanish and map iframe is about:blank; no numeric HTTP status captured, no changes made. Oteque current Hostinger HTML rechecked at 36,324 chars; PR35 dictionary 59/60 literal matches, with the unmatched © line absent from current source (stale key, not a translation gap); reused 47 saved draft pairs, added none. Existing audit branch audit/continuidad-50-oteque-20261114 contains only the Spanish source blob; no Oteque FR page, PR or FR sitemap entry found. No page generated/published. Talho Capixaba Ipanema source rechecked 2026-12-01T19:41:22Z: Hostinger HTML 34,725 chars and SHA-256 d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38 exactly matches saved source hash; PR35 dictionary 42/42 literal matches; existing memory 42 pairs and 0 saved unmapped nodes reused, no new translations. Hostinger file-content API returned HTTP 422 File does not exist; direct website route HTTP status was not tested; route absent from FR sitemap; no matching open PR/branch; static source has 17 images, 1 form, no iframe, WhatsApp. No HTML generated or deployed due canonical runtime QA blocker. Irajá Redux rechecked 2026-12-01T20:21:10Z: current Hostinger source 39,271 chars, SHA-256 8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1 exactly matches saved source; PR35 dictionary 62 entries, 61 literal matches, 61 saved pairs, zero saved unmapped nodes. Ten images, one form, one map iframe, WhatsApp and 30 Carioc-IA markers in saved/source inventory. FR file-manager lookup reports absent (not a website HTTP check); route absent from sitemap; no open PR/matching branch. No new translation/page; canonical runtime QA remains blocked. Current run 2026-12-01 21:37Z: reread Hostinger source (30,108 chars); FR file-manager API returned HTTP 422 missing, and live FR sitemap (175 URLs) excludes Plage Café. Saved source hash matches the hash verified earlier this run. Added 7 manual French draft pairs for unmatched visible strings (manual draft only; not approved); combined dictionary and saved memory now cover the identified visible strings. 11 images, 1 form, no iframe and WhatsApp in the current source inventory. No HTML generated or deployed because canonical /fr runtime remains untestable; route HTTP and GSC not checked."
 }
