@@ -67,7 +67,7 @@
         36,
         40
       ],
-      "status": "PR128 Kurt Leblon is an open one-file draft, deployed only to nested staging. Static candidate checks pass, but the staging prefix makes shared site.js detect ES and render Spanish shared UI; not valid /fr runtime QA. Adega da Velha source was reconciled independently; current source differs from PR35 snapshot and 25/25 dictionary key matches do not prove full coverage. No page published. Saved 15 current-source FR narrative/heading/CTA pairs for Adega in TRANSLATION_MEMORY; not an HTML page, not approved or deployed. Adega da Velha: saved 27 manual pairs; together with the recovered 25-key PR35 dictionary all 33 extracted visible text blocks are covered; metadata, image alts, nav, assistant and HTML QA remain.",
+      "status": "PR129 Adega da Velha current-source HTML candidate prepared (commit 92af062, one file, draft/noindex). 33 extracted article text blocks are covered by saved memory+PR35 dictionary; only static checks completed. No staging deploy or production change.",
       "translation_candidate_routes_not_in_fr_sitemap": [
         "/gastronomia/coisas-de-bamba/",
         "/gastronomia/iraja-redux/",
@@ -77,7 +77,7 @@
         "/gastronomia/talho-capixaba-ipanema/",
         "/gastronomia/adega-da-velha/"
       ],
-      "action": "Next reconcile title/description/social metadata, nav, image alt strings and dynamic assistant using current source, then generate noindex HTML and test canonical /fr runtime. Do not publish before browser path and photo/form checks.",
+      "action": "Get canonical /fr runtime QA for PR129; check metadata, nav, assistant, all photos, form/map, 390/1440 responsive, HTTP and sitemap. Keep both PR129 and PR128 draft/noindex until these pass.",
       "source_reconciliation": {
         "checked": "2026-12-01",
         "pr": 35,
@@ -343,21 +343,63 @@
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01",
-    "control_head_before": "3648bd084f843f554daebf48113b1c8a26c8d528",
+    "checked_at_utc": "2026-12-01T11:26:45Z",
+    "control_head_before": "a0047b6c4d641e874e58ca1fc1bd966a65fd0381",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "recovered_existing": "PR35 Adega dictionary 25 entries; 25/25 literal strings matched current Hostinger HTML but not full translation coverage",
-    "draft_translation": "15 current French headings/body/CTA/footer pairs manually added to TRANSLATION_MEMORY; source 40,516 chars; no HTML produced",
+    "route": "/gastronomia/adega-da-velha/",
+    "branch": "preview/fr-adega-da-velha-current-20261201",
+    "commit": "92af0624317391c3179af1f6fc1a0514c54f1d2a",
+    "pr": 129,
+    "pr_state": "open_draft",
+    "source": {
+      "hostinger_chars": 40516,
+      "hostinger_bytes": 40981,
+      "pr35_git_chars": 22366,
+      "pr35_dict_entries": 25,
+      "dict_literal_matches": "25/25"
+    },
+    "translation": {
+      "manual_pairs": 27,
+      "visible_heading_paragraph_figcaption_blocks": "33/33 covered together with PR35 dictionary",
+      "status": "draft_not_editorially_approved"
+    },
+    "static_qa": {
+      "images_preserved": "16/16 src refs",
+      "forms": 1,
+      "iframes": 1,
+      "scripts": 6,
+      "lang": "fr",
+      "robots": "noindex,follow",
+      "canonical": "self",
+      "hreflang": [
+        "fr",
+        "es",
+        "pt-BR",
+        "en",
+        "x-default"
+      ]
+    },
+    "live_sitemaps": {
+      "root": 3588,
+      "unique": 3588,
+      "canonical_groups": 1196,
+      "fr": 175,
+      "fr_unique": 175,
+      "adega_fr_present": false,
+      "kurt_fr_present": false
+    },
+    "preview": {
+      "created": false,
+      "canonical_runtime_qa": false
+    },
     "published": 0,
     "indexable": 0,
-    "production_unchanged": true,
+    "production_changed": false,
     "gsc": "not checked",
-    "next": "Finish metadata and dynamic-string reconciliation for Adega; keep Kurt PR128 draft until canonical /fr runtime QA is available.",
-    "branch": "work/translation-control-master",
-    "prepared_translation_pairs": 23,
-    "prepared_pages": 0,
-    "adega_manual_pairs": 27,
-    "visible_article_blocks_covered": "33/33 with existing dictionary",
-    "prepared_html_pages": 0
+    "blocker": "No valid canonical /fr runtime preview. Existing nested staging path triggers language fallback to ES; metadata/nav/assistant/assets and real image/form behavior not browser-tested.",
+    "next": "Canonical-path QA for both independent FR drafts; keep noindex and do not merge if runtime cannot be observed.",
+    "prepared_fr_pages": 1,
+    "published_fr": 0,
+    "indexable_fr": 0
   }
 }
