@@ -354,7 +354,7 @@
     "gsc": "not checked",
     "next": "Complete remaining Adega strings and dynamic UI using saved PR35 material; keep unapproved and out of sitemap. Resume PR128 only when canonical /fr runtime can be tested.",
     "branch": "work/translation-control-master",
-    "prepared_translation_pairs": 15,
+    "prepared_translation_pairs": 23,
     "prepared_pages": 0
   }
 }
