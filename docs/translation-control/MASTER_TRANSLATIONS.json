@@ -18757,73 +18757,30 @@
     "gsc_checked": false
   },
   "last_run": {
+    "event": "boa-praca-shared-ui-memory-reused-source-reverified",
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T21:51:00Z",
-    "control_head_before": "c2ec975f48479f0d9b18b79350de1c562013c2a1",
+    "checked_at_utc": "2026-12-01T23:30:48Z",
+    "control_head_before": "3086b1b407797659bdd504fdc090006e0d5595a5",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "event": "boa-praca-leblon-source-recovered-and-french-draft-created",
     "route": "/vida-nocturna/boa-praca-leblon/",
-    "source": {
-      "hostinger_path": "vida-nocturna/boa-praca-leblon/index.html",
-      "chars": 28734,
-      "sha256": "a6f9e852e98cec639849be4c84c810ef2f8ac54c9893be6d8accbef27c57ae21",
-      "lang": "es",
-      "pr17_source_chars": 8517,
-      "exact_pr17_source_match": false,
-      "pr17_dictionary_used": false
-    },
-    "recovery": {
-      "current_visible_nodes": 46,
-      "current_dictionary_used_keys": 16,
-      "pr17_en_values_exact_es_source_matches": 0,
-      "new_manual_french_draft_pairs": 21,
-      "editorial_approval": "not recorded"
-    },
-    "assets": {
-      "images": 9,
-      "forms": 1,
-      "iframes": 0,
-      "carioc_ia_markers": 6,
-      "whatsapp": true
-    },
-    "fr_state": {
-      "hostinger_fr_file_response": "HTTP 422 File does not exist",
-      "sitemap_routes": 175,
-      "route_in_sitemap": false,
-      "release_branch_fr_file": false,
-      "website_route_http_status": "not tested"
-    },
-    "outcome": {
-      "html_generated": false,
-      "preview_created": false,
-      "production_changed": false,
-      "new_public_urls": 0,
-      "new_indexable_urls": 0,
-      "gsc": "not checked"
-    },
-    "blocker": "Canonical /fr runtime QA unavailable; nested staging selects ES. Shared navigation, assistant, form behavior, image loads and responsive coverage remain unverified.",
-    "next": "Complete remaining Boa Praça text/interaction mapping and wait for canonical /fr runtime QA; drafts are not approved or published.",
-    "run_totals": {
-      "current_source_routes_reconciled": 3,
-      "routes": [
-        "/gastronomia/plage-cafe/",
-        "/gastronomia/coisas-de-bamba/",
-        "/vida-nocturna/boa-praca-leblon/"
-      ],
-      "new_manual_fr_draft_pairs": 28,
-      "new_html_pages": 0,
-      "new_preview_pages": 0,
-      "new_public_urls": 0,
-      "new_indexable_urls": 0,
-      "production_changed": false,
-      "gsc": "not checked"
-    },
-    "shared_ui_draft_pairs": 13,
-    "new_shared_ui_pairs": 7,
-    "reused_unapproved_shared_pairs": 6,
-    "editorial_approval": "not recorded",
+    "source_sha256": "a6f9e852e98cec639849be4c84c810ef2f8ac54c9893be6d8accbef27c57ae21",
+    "saved_hash_match": true,
+    "source_chars": 28734,
+    "shared_unapproved_pairs_reused": 6,
+    "new_shared_draft_pairs": 1,
+    "unresolved_proper_nouns": [
+      "Café Río",
+      "Búzios",
+      "PT-BR",
+      "Boa Praça Leblon",
+      "language flags"
+    ],
     "production_changed": false,
-    "html_generated": false
+    "html_generated": false,
+    "fr_file_missing": true,
+    "fr_sitemap_count": 175,
+    "route_listed": false,
+    "next": "Continue next missing candidate only if independent; keep Boa Praça draft held until shared UI/editorial review and canonical /fr QA."
   },
-  "next": "Boa Praça current-source draft now includes article and shared labels. Validate remaining runtime-dependent states; no HTML/deploy until faithful canonical /fr QA passes."
+  "next": "Boa Praça: 21 body drafts and shared labels saved. Six generic draft pairs were reused from Plage Café and the copyright footer was drafted; all remain unapproved. Canonical /fr QA still blocks HTML/publication."
 }
