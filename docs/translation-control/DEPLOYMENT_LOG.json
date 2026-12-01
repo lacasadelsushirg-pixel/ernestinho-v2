@@ -1418,7 +1418,6 @@
           "oteque_dictionary_entries": 60,
           "oteque_literal_matches": "59/60; unmatched copyright key absent from current source",
           "oteque_existing_audit_branch": "audit/continuidad-50-oteque-20261114 (ES source only)",
-          "oteque_page_missing_http_422": true,
           "oteque_open_pr": false,
           "confeitaria_live_browser": {
             "article_language": "French",
@@ -1427,7 +1426,9 @@
             "map_iframe": "about:blank",
             "screenshot_css_width": 340,
             "http_numeric_status": "not captured"
-          }
+          },
+          "hostinger_file_api_missing_response": true,
+          "website_route_http_status": "not tested"
         },
         "next": "Resume /gastronomia/talho-capixaba-ipanema/ source and asset recovery; do not generate or publish until the canonical /fr runtime and full route QA are available."
       },
@@ -1524,7 +1525,6 @@
         "static_carioc_ia_markers": 2,
         "whatsapp": true
       },
-      "live_fr_file_http_422_missing": true,
       "fr_sitemap_present": false,
       "matching_open_pr": false,
       "matching_branch": false,
@@ -1533,7 +1533,9 @@
       "html_generated": false,
       "production_changed": false,
       "blocker": "canonical /fr runtime and route QA unavailable; nested staging selects ES",
-      "next": "/gastronomia/iraja-redux/"
+      "next": "/gastronomia/iraja-redux/",
+      "hostinger_file_api_missing_response": true,
+      "website_route_http_status": "not tested"
     },
     "previous_same_run_qa": {
       "route": "/gastronomia/confeitaria-colombo/",
