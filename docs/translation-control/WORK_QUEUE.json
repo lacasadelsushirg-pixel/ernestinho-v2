@@ -67,7 +67,7 @@
         36,
         40
       ],
-      "status": "Plage Café current source 30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09; PR35 dictionary 27/21 literal entries; 13 unmatched article strings manually drafted. Restoration claims dated Nov 2026 remain unverified. 11 images, form, 30 Carioc-IA markers, WhatsApp; no HTML. Confeitaria Colombo is already served at /fr/gastronomia/confeitaria-colombo/, included in the 175-URL FR sitemap, index/follow, self-canonical, five hreflang, 15/15 images loaded, and exact Hostinger/release-branch match. Runtime partial: assistant Spanish, fallback links to sections not yet FR, map render and 1440px not verified; not a new URL. Cafe do Alto already exists live in FR sitemap and exact-matches release branch blob a82518303798fb192ec12a68c120f00dd7062882; static-only checks, no new publication. Coisas de Bamba reverified: current source hash matches saved SHA; PR35 dictionary 59/60 exact keys; 38 existing draft/shared body pairs cover 80 nodes; 9 metadata/alt pairs added this run. Route absent from FR sitemap, no PR/branch. Oteque rechecked from current Hostinger source (36,324 chars); PR35 dictionary has 59/60 literal hits, but unmatched copyright key is absent from current source; 47 saved draft pairs reused, no new pair/page; existing audit branch is ES source only, no FR PR/page/sitemap. Remote browser QA on existing Confeitaria Colombo confirmed Spanish fallback links/assistant and blank map iframe; no production edits. Talho Capixaba Ipanema current source SHA-256 verified exact against saved source; PR35 dictionary 42/42 literal source matches, 42 saved pairs reused, 17 image refs and 1 form in source; route absent from live FR/sitemap, no matching PR/branch. No page generated because nested staging still resolves ES.",
+      "status": "Plage Café current source 30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09; PR35 dictionary 27/21 literal entries; 13 unmatched article strings manually drafted. Restoration claims dated Nov 2026 remain unverified. 11 images, form, 30 Carioc-IA markers, WhatsApp; no HTML. Confeitaria Colombo is already served at /fr/gastronomia/confeitaria-colombo/, included in the 175-URL FR sitemap, index/follow, self-canonical, five hreflang, 15/15 images loaded, and exact Hostinger/release-branch match. Runtime partial: assistant Spanish, fallback links to sections not yet FR, map render and 1440px not verified; not a new URL. Cafe do Alto already exists live in FR sitemap and exact-matches release branch blob a82518303798fb192ec12a68c120f00dd7062882; static-only checks, no new publication. Coisas de Bamba reverified: current source hash matches saved SHA; PR35 dictionary 59/60 exact keys; 38 existing draft/shared body pairs cover 80 nodes; 9 metadata/alt pairs added this run. Route absent from FR sitemap, no PR/branch. Oteque rechecked from current Hostinger source (36,324 chars); PR35 dictionary has 59/60 literal hits, but unmatched copyright key is absent from current source; 47 saved draft pairs reused, no new pair/page; existing audit branch is ES source only, no FR PR/page/sitemap. Remote browser QA on existing Confeitaria Colombo confirmed Spanish fallback links/assistant and blank map iframe; no production edits. Talho Capixaba Ipanema current source SHA-256 verified exact against saved source; PR35 dictionary 42/42 literal source matches, 42 saved pairs reused, 17 image refs and 1 form in source; route absent from live FR/sitemap, no matching PR/branch. No page generated because nested staging still resolves ES. Irajá Redux source SHA verified against saved hash; 61/62 dictionary literals match and 61 saved pairs cover source nodes; 10 images, form, map, WhatsApp preserved. FR file absent, not in sitemap, no matching PR/branch. No page generated because canonical runtime QA remains blocked.",
       "translation_candidate_routes_not_in_fr_sitemap": [
         "/gastronomia/coisas-de-bamba/",
         "/gastronomia/iraja-redux/",
@@ -372,55 +372,47 @@
   "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push.",
   "updated": "2026-12-01",
   "last_run": {
-    "event": "talho-capixaba-current-source-and-saved-memory-recovery",
+    "event": "iraja-redux-current-source-and-saved-memory-recovery",
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T19:41:22Z",
-    "control_head_before": "1351e59e6b8eac2edc003868bca7162c3d8777d5",
+    "checked_at_utc": "2026-12-01T20:21:10Z",
+    "control_head_before": "f7e0ac02d73d2d0c74ebb5602dc33f43097c1d7b",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/talho-capixaba-ipanema/",
+    "route": "/gastronomia/iraja-redux/",
     "source": {
-      "hostinger_path": "gastronomia/talho-capixaba-ipanema/index.html",
-      "chars": 34725,
-      "sha256": "d92387bf03c38eaefddcfa29ed3e036a102b27955b61204c906260995f79bf38",
+      "path": "gastronomia/iraja-redux/index.html",
+      "chars": 39271,
+      "sha256": "8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1",
       "saved_hash_matches": true,
-      "dictionary_path": "assets/js/translations/fr/gastronomia-talho-capixaba-ipanema-paralelo.json",
-      "dictionary_entries": 42,
-      "literal_matches": "42/42",
-      "saved_visible_nodes": 60,
-      "unmapped_translatable_nodes": 0
-    },
-    "recovery": {
-      "existing_memory_pairs_reused": 42,
-      "new_pairs": 0,
-      "editorial_approval": "not recorded"
+      "dictionary_entries": 62,
+      "literal_matches": 61,
+      "saved_manual_pairs": 61,
+      "unmapped_nodes": 0
     },
     "assets": {
-      "image_refs": 17,
+      "images": 10,
       "forms": 1,
-      "iframes": 0,
-      "static_carioc_ia_markers": 2,
-      "whatsapp": true
+      "iframes": 1,
+      "whatsapp": true,
+      "carioc_ia_markers": 30
     },
-    "fr_state": {
-      "sitemap_count": 175,
-      "route_in_sitemap": false,
-      "matching_pr": false,
-      "matching_branch": false,
-      "hostinger_file_api_missing_response": true,
-      "website_route_http_status": "not tested"
+    "fr": {
+      "file_manager_reports_missing": true,
+      "website_http_status": "not tested",
+      "sitemap_urls": 175,
+      "route_present": false,
+      "open_pr": false,
+      "matching_branch": false
     },
     "outcome": {
+      "new_pairs": 0,
       "html_generated": false,
-      "preview_created": false,
-      "new_urls_published": 0,
-      "indexable_added": 0,
       "production_changed": false,
-      "gsc": "not checked"
+      "new_urls": 0
     },
-    "blocker": "canonical /fr runtime and route QA unavailable; nested staging selects ES",
-    "next": "Next source-backed missing FR route /gastronomia/iraja-redux/: verify current source hash, assets, existing PR/branch and sitemap; reuse saved matching pairs; retain noindex/unpublished until canonical runtime QA can be completed."
+    "blocker": "No faithful canonical /fr runtime QA; nested staging selects ES",
+    "next": "/gastronomia/plage-cafe/"
   },
-  "next": "Continue to /gastronomia/iraja-redux/ using saved memory; reconcile current Hostinger source and assets, recheck PR/branch and live sitemap. Preserve the shared canonical-runtime QA gate; do not create or deploy the page until verified.",
+  "next": "Continue to /gastronomia/plage-cafe/: reconcile its current Hostinger source/hash and saved translations before reuse; verify PR/branch/sitemap, then only generate after canonical /fr runtime and full QA are available.",
   "root_deploy_blocker": {
     "hostinger_live_chars": 52146,
     "github_ref": "revision/rendimiento-traducciones-81a904c",
