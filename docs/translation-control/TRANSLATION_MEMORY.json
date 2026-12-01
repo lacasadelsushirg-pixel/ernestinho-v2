@@ -184,6 +184,15 @@
       "commit": "eb55388574e64ac78ef8fde6e319744526752cfc",
       "source": "current Hostinger HTML; PR35 dictionary blob 5f1ad5c23f7c8d438c3556d517893d329119eeb0; 41 literal key matches, current content supplemented",
       "status": "draft_noindex; not approved or published; canonical-path runtime QA pending"
+    },
+    {
+      "pr": 129,
+      "route": "/gastronomia/adega-da-velha/",
+      "language": "fr",
+      "branch": "preview/fr-adega-da-velha-current-20261201",
+      "commit": "92af0624317391c3179af1f6fc1a0514c54f1d2a",
+      "base": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "status": "open draft; not published; runtime QA pending"
     }
   ],
   "entries": [
@@ -867,8 +876,8 @@
     {
       "route": "/gastronomia/adega-da-velha/",
       "language": "fr",
-      "status": "draft_translation_memory_27_pairs_static_body_covered_not_page_not_approved",
-      "translation_origin": "Manual draft from current Hostinger source, cross-checked against PR35 dictionary; current source hash mismatch with PR35; source git blob fa3cff2ed68f067b77680c2977366365ab7dd2aa; 25/25 dictionary literal keys are only spot-check, not full coverage.",
+      "status": "pr129_draft_noindex_static_body_text_covered_runtime_qa_pending",
+      "translation_origin": "Manual draft from current Hostinger source, cross-checked against PR35 dictionary; current source hash mismatch with PR35; source git blob fa3cff2ed68f067b77680c2977366365ab7dd2aa; 25/25 dictionary literal keys are only spot-check, not full coverage.; candidate HTML commit 92af0624317391c3179af1f6fc1a0514c54f1d2a in PR #129 (draft)",
       "source_chars": 40516,
       "source_bytes": 40981,
       "existing_dictionary_blob": "e43c351067c848d9bf7e9f75fd7cc0f5a8714adf",
@@ -986,7 +995,32 @@
       "published": false,
       "gsc_indexed": null,
       "visible_body_coverage": "33/33 heading/paragraph/figcaption blocks are covered by the 27 manual draft pairs plus 25 recovered PR35 dictionary entries; this is source-string coverage, not rendered DOM QA",
-      "untranslated_static_visible": "meta title/description/social metadata; navigation labels; assistant controls; image alts if not included in reused dictionary; map and form labels"
+      "untranslated_static_visible": "meta title/description/social metadata; navigation labels; assistant controls; image alts if not included in reused dictionary; map and form labels",
+      "candidate": {
+        "pr": 129,
+        "branch": "preview/fr-adega-da-velha-current-20261201",
+        "commit": "92af0624317391c3179af1f6fc1a0514c54f1d2a",
+        "path": "fr/gastronomia/adega-da-velha/index.html",
+        "robots": "noindex,follow",
+        "sitemap_added": false,
+        "production_changed": false,
+        "static_qa": {
+          "images_preserved": "16/16 src refs",
+          "forms": 1,
+          "iframes": 1,
+          "scripts": 6,
+          "lang": "fr",
+          "robots": "noindex,follow",
+          "canonical": "self",
+          "hreflang": [
+            "fr",
+            "es",
+            "pt-BR",
+            "en",
+            "x-default"
+          ]
+        }
+      }
     }
   ],
   "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive. Hostinger and GitHub source hashes must match before promoting; current route exists does not imply content is translation-complete.",
@@ -1236,5 +1270,5 @@
       "status": "source_recovered_source_drift_triaged_no_fr_page_generated"
     }
   ],
-  "execution_note": "2026-12-01 2026-12-01T07:48:32Z: AP805 gallery QA expanded from 2/26 to 26/26 loaded; Babbo Osteria confirmed already published/in sitemap; PR120 still factual-blocked. Seven PR35 candidates compared with current Hostinger: source content changed and shared widgets/forms must be preserved; no new HTML produced. 2026-12-01 08:54 UTC: Casa Ñata and Casa Venti were already published FR routes; runtime QA logged in MASTER_TRANSLATIONS. These checks document live page behavior only, not translation approval. No new translation-memory text extracted or approved this run; no route or production branch changed. 2026-12-01 2026-12-01T09:38:33Z: PR121 (merge 77f86c1e57e262cdd4463d1a2f856a4ad1265113) was already merged and in production. Nosso page/hub match current deployed Git; page visually and technically checked on Hostinger (six gallery photos loaded); no translation approval or Google indexation inferred. No new URL published this run. 2026-12-01 2026-12-01T10:40:46Z: PR128 Kurt Leblon current-source candidate prepared (commit eb553885), static checks 16 images preserved, one form, noindex/follow, self canonical and five hreflang. Nested Hostinger staging URL prefix causes shared site.js to detect Spanish; actual canonical /fr runtime therefore remains untested. Viewport 340/document 337/no overflow, but only 2/16 images initially loaded and lazy gallery not checked. Adega da Velha then reconciled: current source 40,516 chars vs old 22,366, dictionary 25/25 literal key presence only, with 16 images, form, Carioc-IA markers and WhatsApp; no page generated. Live sitemaps: root 3,588 (1,196 each ES/PT-BR/EN), FR 175/1,196 (14.63% presence), neither candidate listed; zero production changes, GSC not checked. 2026-12-01: Reviewed stored PR35 dictionary for Adega da Velha (25/25 literal keys in current source; not full coverage) and manually drafted FR for 15 current article headings/paragraphs plus CTA/footer copy, stored with exact source provenance. No HTML generated, no images/markup changed, no publication. Continue with remaining dynamic/static strings and canonical-path QA before PR. 2026-12-01: Completed the four previously uncovered Adega visible text blocks (address, hours, assistant greeting, footer rights). In combination with 25 recovered PR35 dictionary entries, all 33 extracted heading/paragraph/figcaption blocks are now covered; this is not full DOM/script QA. No HTML or PR created; no publication."
+  "execution_note": "2026-12-01 2026-12-01T07:48:32Z: AP805 gallery QA expanded from 2/26 to 26/26 loaded; Babbo Osteria confirmed already published/in sitemap; PR120 still factual-blocked. Seven PR35 candidates compared with current Hostinger: source content changed and shared widgets/forms must be preserved; no new HTML produced. 2026-12-01 08:54 UTC: Casa Ñata and Casa Venti were already published FR routes; runtime QA logged in MASTER_TRANSLATIONS. These checks document live page behavior only, not translation approval. No new translation-memory text extracted or approved this run; no route or production branch changed. 2026-12-01 2026-12-01T09:38:33Z: PR121 (merge 77f86c1e57e262cdd4463d1a2f856a4ad1265113) was already merged and in production. Nosso page/hub match current deployed Git; page visually and technically checked on Hostinger (six gallery photos loaded); no translation approval or Google indexation inferred. No new URL published this run. 2026-12-01 2026-12-01T10:40:46Z: PR128 Kurt Leblon current-source candidate prepared (commit eb553885), static checks 16 images preserved, one form, noindex/follow, self canonical and five hreflang. Nested Hostinger staging URL prefix causes shared site.js to detect Spanish; actual canonical /fr runtime therefore remains untested. Viewport 340/document 337/no overflow, but only 2/16 images initially loaded and lazy gallery not checked. Adega da Velha then reconciled: current source 40,516 chars vs old 22,366, dictionary 25/25 literal key presence only, with 16 images, form, Carioc-IA markers and WhatsApp; no page generated. Live sitemaps: root 3,588 (1,196 each ES/PT-BR/EN), FR 175/1,196 (14.63% presence), neither candidate listed; zero production changes, GSC not checked. 2026-12-01: Reviewed stored PR35 dictionary for Adega da Velha (25/25 literal keys in current source; not full coverage) and manually drafted FR for 15 current article headings/paragraphs plus CTA/footer copy, stored with exact source provenance. No HTML generated, no images/markup changed, no publication. Continue with remaining dynamic/static strings and canonical-path QA before PR. 2026-12-01: Completed the four previously uncovered Adega visible text blocks (address, hours, assistant greeting, footer rights). In combination with 25 recovered PR35 dictionary entries, all 33 extracted heading/paragraph/figcaption blocks are now covered; this is not full DOM/script QA. No HTML or PR created; no publication. 2026-12-01: PR129 opened as draft from current Hostinger source, commit 92af062. It reuses 25 PR35 dict entries and 27 current-source manual pairs; 33 extracted article heading/body/caption blocks covered, but shared nav/assistant/rendered DOM/lazy images/form and canonical runtime remain unverified. Static: 16/16 img src preserved, one form, one iframe/map, six scripts, FR self-canonical/five hreflang, noindex. No Hostinger deployment or production change."
 }
