@@ -794,6 +794,66 @@
         "release_branch_route": "404/not present"
       },
       "note": "Already in FR sitemap and index/follow. Preserve the Hostinger copy; do not overwrite with PR94's stale noindex candidate or count as newly published."
+    },
+    {
+      "route": "/vida-nocturna/nosso/",
+      "language": "fr",
+      "status": "already_published_live_reconciled_not_new",
+      "translation_origin": {
+        "pr": 121,
+        "pr_head": "5d0a6fa98415632f269b10b2480564f6b275f87f",
+        "branch": "release/fr-nosso-20261130",
+        "merge_commit": "77f86c1e57e262cdd4463d1a2f856a4ad1265113",
+        "sources_as_recorded_in_pr": [
+          "Nosso official website (facts checked 2026-11-30)",
+          "Guide Michelin"
+        ],
+        "current_github_path": "vida-nocturna/nosso/index.html",
+        "current_github_blob_sha": "b22c7d67807876f577e3dd374816081e6021924d",
+        "live_hostinger_path": "fr/vida-nocturna/nosso/index.html",
+        "live_file_exactly_matches_current_github": true,
+        "editorial_translation_review": "not independently reassessed in this reconciliation"
+      },
+      "hostinger": {
+        "lang": "fr",
+        "robots": "index,follow",
+        "canonical": "self",
+        "hreflang": [
+          "es",
+          "pt-BR",
+          "en",
+          "fr",
+          "x-default"
+        ],
+        "sitemap_present": true,
+        "fr_sitemap_urls": 175,
+        "viewport_css_px": 340,
+        "document_width_css_px": 337,
+        "horizontal_overflow": false,
+        "gallery_loaded": "6/6",
+        "natural_widths_px": [
+          1100,
+          1080,
+          1132,
+          1600,
+          1400,
+          1100
+        ],
+        "official_booking_link": true,
+        "google_maps_link": true,
+        "instagram_link": true,
+        "whatsapp": false,
+        "form_count": 0,
+        "http_numeric_status": null
+      },
+      "source_alignment": {
+        "current_live_french_file_exactly_matches_deployed_git": true,
+        "spanish_source_compared": false,
+        "translation_completeness_not_assessed": true
+      },
+      "published": true,
+      "new_publication_this_run": false,
+      "gsc_indexed": null
     }
   ],
   "rules": "Deduplicate by route/language/source hash. Verify source version and preserve approved translations; record provenance. Counts overlap and are not additive. Hostinger and GitHub source hashes must match before promoting; current route exists does not imply content is translation-complete.",
@@ -1000,5 +1060,5 @@
       "next": "translate all current source text and dynamic labels, preserve image refs/form/WhatsApp, then QA preview; do not use 25-key dictionary as complete page translation."
     }
   ],
-  "execution_note": "2026-12-01 2026-12-01T07:48:32Z: AP805 gallery QA expanded from 2/26 to 26/26 loaded; Babbo Osteria confirmed already published/in sitemap; PR120 still factual-blocked. Seven PR35 candidates compared with current Hostinger: source content changed and shared widgets/forms must be preserved; no new HTML produced. 2026-12-01 08:54 UTC: Casa Ñata and Casa Venti were already published FR routes; runtime QA logged in MASTER_TRANSLATIONS. These checks document live page behavior only, not translation approval. No new translation-memory text extracted or approved this run; no route or production branch changed."
+  "execution_note": "2026-12-01 2026-12-01T07:48:32Z: AP805 gallery QA expanded from 2/26 to 26/26 loaded; Babbo Osteria confirmed already published/in sitemap; PR120 still factual-blocked. Seven PR35 candidates compared with current Hostinger: source content changed and shared widgets/forms must be preserved; no new HTML produced. 2026-12-01 08:54 UTC: Casa Ñata and Casa Venti were already published FR routes; runtime QA logged in MASTER_TRANSLATIONS. These checks document live page behavior only, not translation approval. No new translation-memory text extracted or approved this run; no route or production branch changed. 2026-12-01 2026-12-01T09:38:33Z: PR121 (merge 77f86c1e57e262cdd4463d1a2f856a4ad1265113) was already merged and in production. Nosso page/hub match current deployed Git; page visually and technically checked on Hostinger (six gallery photos loaded); no translation approval or Google indexation inferred. No new URL published this run."
 }
