@@ -1512,51 +1512,121 @@
       },
       "blocker": "No faithful canonical /fr runtime QA; nested staging selects ES",
       "next": "/gastronomia/plage-cafe/"
+    },
+    {
+      "type": "daily_run_checkpoint",
+      "date": "2026-12-01",
+      "checked_at_utc": "2026-12-01T21:37:28Z",
+      "control_branch": "work/translation-control-master",
+      "previous_control_head": "fb436d483f4bcc45d0ec0c0da426070c295c90e4",
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "route": "/gastronomia/plage-cafe/",
+      "source": {
+        "path": "gastronomia/plage-cafe/index.html",
+        "chars": 30108,
+        "sha256": "56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09",
+        "saved_hash_matches": true,
+        "dictionary_entries": 27,
+        "literal_matches": 21,
+        "prior_saved_manual_pairs_reused": 13,
+        "manual_french_draft_pairs_added": 7
+      },
+      "verified": {
+        "images": 11,
+        "forms": 1,
+        "iframes": 0,
+        "carioc_ia_markers": 30,
+        "whatsapp": true,
+        "fr_sitemap_urls": 175,
+        "fr_route_present": false,
+        "hostinger_fr_file_api": "HTTP 422 File does not exist",
+        "website_route_http_status": "not tested",
+        "gsc": "not checked"
+      },
+      "outcome": {
+        "new_translation_pairs": 7,
+        "all_new_pairs_unapproved": true,
+        "html_pages_prepared": 0,
+        "preview_pages_created": 0,
+        "new_public_urls": 0,
+        "new_indexable_urls": 0,
+        "production_changed": false
+      },
+      "blocked_by": [
+        "Canonical /fr runtime preview unavailable: nested staging prefix makes site.js detect ES.",
+        "Dynamic UI/navigation/forms and responsive behavior on canonical /fr remain unverified."
+      ],
+      "next": "Resume /gastronomia/coisas-de-bamba/ using saved source-aligned memory; recheck current Hostinger source/PR/sitemap. Do not generate or publish until canonical runtime QA passes.",
+      "counts": {
+        "route_denominator_verified": 1196,
+        "root_sitemap": {
+          "es": 1196,
+          "pt_BR": 1196,
+          "en": 1196
+        },
+        "fr_sitemap": 175,
+        "fr_sitemap_coverage_percent": 14.63,
+        "google_indexed": null,
+        "new_public_urls_this_run": 0,
+        "new_indexable_urls_this_run": 0,
+        "prepared_pages_this_run": 0,
+        "prepared_draft_urls_this_run": 0,
+        "prepared_translation_pairs_this_run": 7,
+        "reused_draft_pairs_this_run": 13,
+        "recovered_dictionary_pairs_this_run": 0,
+        "current_source_dictionary_pairs_verified_this_run": 21,
+        "production_changed": false,
+        "note": "Added seven manual FR draft pairs for Plage Café’s uncovered visible strings. They remain unapproved and are not pages. No HTML, preview, publication, indexable URL or GSC verification. FR sitemap presence remains 175/1196=14.63%, not Google indexation."
+      }
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
   "rules": "Append actual URLs, commit, timestamp, HTTP and QA evidence, deployment outcome, counts and blockers. Never mark indexed without GSC evidence.",
   "updated": "2026-12-01",
   "last_run": {
-    "event": "iraja-redux-current-source-and-saved-memory-recovery",
+    "type": "daily_run_checkpoint",
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T20:21:10Z",
-    "control_head_before": "f42c2679446151c3210f6a98000d8e63611da326",
+    "checked_at_utc": "2026-12-01T21:37:28Z",
+    "control_branch": "work/translation-control-master",
+    "previous_control_head": "fb436d483f4bcc45d0ec0c0da426070c295c90e4",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/iraja-redux/",
+    "route": "/gastronomia/plage-cafe/",
     "source": {
-      "path": "gastronomia/iraja-redux/index.html",
-      "chars": 39271,
-      "sha256": "8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1",
+      "path": "gastronomia/plage-cafe/index.html",
+      "chars": 30108,
+      "sha256": "56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09",
       "saved_hash_matches": true,
-      "dictionary_entries": 62,
-      "literal_matches": 61,
-      "saved_manual_pairs": 61,
-      "unmapped_nodes": 0
+      "dictionary_entries": 27,
+      "literal_matches": 21,
+      "prior_saved_manual_pairs_reused": 13,
+      "manual_french_draft_pairs_added": 7
     },
-    "assets": {
-      "images": 10,
+    "verified": {
+      "images": 11,
       "forms": 1,
-      "iframes": 1,
+      "iframes": 0,
+      "carioc_ia_markers": 30,
       "whatsapp": true,
-      "carioc_ia_markers": 30
-    },
-    "fr": {
-      "file_manager_reports_missing": true,
-      "website_http_status": "not tested",
-      "sitemap_urls": 175,
-      "route_present": false,
-      "open_pr": false,
-      "matching_branch": false
+      "fr_sitemap_urls": 175,
+      "fr_route_present": false,
+      "hostinger_fr_file_api": "HTTP 422 File does not exist",
+      "website_route_http_status": "not tested",
+      "gsc": "not checked"
     },
     "outcome": {
-      "new_pairs": 0,
-      "html_generated": false,
-      "production_changed": false,
-      "new_urls": 0
+      "new_translation_pairs": 7,
+      "all_new_pairs_unapproved": true,
+      "html_pages_prepared": 0,
+      "preview_pages_created": 0,
+      "new_public_urls": 0,
+      "new_indexable_urls": 0,
+      "production_changed": false
     },
-    "blocker": "No faithful canonical /fr runtime QA; nested staging selects ES",
-    "next": "/gastronomia/plage-cafe/",
+    "blocked_by": [
+      "Canonical /fr runtime preview unavailable: nested staging prefix makes site.js detect ES.",
+      "Dynamic UI/navigation/forms and responsive behavior on canonical /fr remain unverified."
+    ],
+    "next": "Resume /gastronomia/coisas-de-bamba/ using saved source-aligned memory; recheck current Hostinger source/PR/sitemap. Do not generate or publish until canonical runtime QA passes.",
     "counts": {
       "route_denominator_verified": 1196,
       "root_sitemap": {
@@ -1566,19 +1636,17 @@
       },
       "fr_sitemap": 175,
       "fr_sitemap_coverage_percent": 14.63,
-      "fr_file_count": null,
       "google_indexed": null,
       "new_public_urls_this_run": 0,
-      "note": "Today’s documented recovery reused 150 route-specific pairs across Oteque, Talho Capixaba Ipanema and Irajá Redux (135 unique exact pairs); no new strings/pages or deployments. FR sitemap 175/1196=14.63% presence only; GSC not checked.",
       "new_indexable_urls_this_run": 0,
-      "prepared_draft_urls_this_run": 0,
-      "production_changed": false,
-      "prepared_translation_pairs_this_run": 0,
       "prepared_pages_this_run": 0,
-      "reused_draft_pairs_this_run": 150,
+      "prepared_draft_urls_this_run": 0,
+      "prepared_translation_pairs_this_run": 7,
+      "reused_draft_pairs_this_run": 13,
       "recovered_dictionary_pairs_this_run": 0,
-      "current_source_dictionary_pairs_verified_this_run": 61,
-      "unique_pairs_reused_this_run": 135
+      "current_source_dictionary_pairs_verified_this_run": 21,
+      "production_changed": false,
+      "note": "Added seven manual FR draft pairs for Plage Café’s uncovered visible strings. They remain unapproved and are not pages. No HTML, preview, publication, indexable URL or GSC verification. FR sitemap presence remains 175/1196=14.63%, not Google indexation."
     }
   },
   "counts": {
@@ -1590,18 +1658,16 @@
     },
     "fr_sitemap": 175,
     "fr_sitemap_coverage_percent": 14.63,
-    "fr_file_count": null,
     "google_indexed": null,
     "new_public_urls_this_run": 0,
-    "note": "Today’s documented recovery reused 150 route-specific pairs across Oteque, Talho Capixaba Ipanema and Irajá Redux (135 unique exact pairs); no new strings/pages or deployments. FR sitemap 175/1196=14.63% presence only; GSC not checked.",
     "new_indexable_urls_this_run": 0,
-    "prepared_draft_urls_this_run": 0,
-    "production_changed": false,
-    "prepared_translation_pairs_this_run": 0,
     "prepared_pages_this_run": 0,
-    "reused_draft_pairs_this_run": 150,
+    "prepared_draft_urls_this_run": 0,
+    "prepared_translation_pairs_this_run": 7,
+    "reused_draft_pairs_this_run": 13,
     "recovered_dictionary_pairs_this_run": 0,
-    "current_source_dictionary_pairs_verified_this_run": 61,
-    "unique_pairs_reused_this_run": 135
+    "current_source_dictionary_pairs_verified_this_run": 21,
+    "production_changed": false,
+    "note": "Added seven manual FR draft pairs for Plage Café’s uncovered visible strings. They remain unapproved and are not pages. No HTML, preview, publication, indexable URL or GSC verification. FR sitemap presence remains 175/1196=14.63%, not Google indexation."
   }
 }
