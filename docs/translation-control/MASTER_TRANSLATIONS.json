@@ -60,14 +60,14 @@
     "legacy": "Hostinger root sitemap"
   },
   "last_reconciled": {
-    "control_head_before": "91cb945a94d353274e205b5dc60772deedd46b09",
+    "control_head_before": "fb436d483f4bcc45d0ec0c0da426070c295c90e4",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "hostinger_fr_deploy": {
       "branch": "release/fr-public-initial-20261115",
       "directory": "fr"
     },
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T20:21:10Z",
+    "checked_at_utc": "2026-12-01T21:37:28Z",
     "live_sitemaps": {
       "root": 3588,
       "unique_canonical_routes": 1196,
@@ -79,9 +79,10 @@
       "fr_coverage_percent": 14.63,
       "kurt_present": false,
       "adega_present": false,
-      "confeitaria_fr_present": true
+      "confeitaria_fr_present": true,
+      "plage_cafe_present": false
     },
-    "notes": "PR128 remains draft/noindex. Candidate source is current Hostinger content; nested staging path causes site.js to render shared UI in Spanish, so runtime QA is not representative. Adega da Velha was separately source-reconciled only. No production deployment.",
+    "notes": "Plage Café current Hostinger HTML was re-read (30,108 characters); saved source SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09 had been verified against this source earlier in the run. FR file-manager lookup still returns 422 missing; /fr/sitemap.xml does not include Plage Café. Seven uncovered visible strings now have manual FR draft pairs in memory, all unapproved. Canonical runtime QA blocker persists; no HTML/page/production change.",
     "hostinger_git_deploy": {
       "branch": "release/fr-public-initial-20261115",
       "directory": "fr"
@@ -18756,51 +18757,47 @@
     "gsc_checked": false
   },
   "last_run": {
-    "event": "coisas-de-bamba-reverified-current-source-and-added-metadata-alt-memory",
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T18:28:56Z",
-    "control_head_before": "b9b1bef00100968c318971b75d276cf7148fea49",
+    "checked_at_utc": "2026-12-01T21:37:28Z",
+    "control_head_before": "fb436d483f4bcc45d0ec0c0da426070c295c90e4",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/coisas-de-bamba/",
+    "route": "/gastronomia/plage-cafe/",
+    "event": "plage-cafe-source-reconciled-seven-manual-fr-drafts",
     "source": {
-      "hostinger_path": "gastronomia/coisas-de-bamba/index.html",
-      "chars": 46546,
-      "sha256": "af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59",
-      "dictionary_blob": "a1392a2ccb0bafb141a85a8eb84fa0990b18364e",
-      "dictionary_entries": 60,
-      "current_literal_matches": "59/60",
-      "saved_visible_nodes": 80,
-      "saved_body_gaps": 0
-    },
-    "recovery": {
-      "existing_manual_body_pairs": 38,
-      "metadata_alt_pairs_added": 9,
-      "translation_status": "draft; not editorially approved"
+      "hostinger_path": "gastronomia/plage-cafe/index.html",
+      "chars": 30108,
+      "sha256": "56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09",
+      "saved_hash_matches": true,
+      "dictionary_entries": 27,
+      "literal_matches": 21,
+      "existing_manual_pairs": 13,
+      "new_manual_draft_pairs": 7,
+      "unmapped_visible_strings_before": 7
     },
     "assets": {
       "images": 11,
       "forms": 1,
-      "maps": 1,
+      "iframes": 0,
       "carioc_ia_markers": 30,
       "whatsapp": true
     },
     "fr_state": {
-      "page_exists": false,
+      "file_manager_response": "HTTP 422 File does not exist",
       "sitemap_count": 175,
       "route_in_fr_sitemap": false,
-      "open_pr": false,
-      "open_branch": false
+      "website_route_http_status": "not tested"
     },
     "outcome": {
+      "manual_draft_pairs_added": 7,
       "html_generated": false,
       "preview_created": false,
-      "new_urls_published": 0,
+      "new_public_urls": 0,
       "indexable_added": 0,
       "production_changed": false,
       "gsc": "not checked"
     },
-    "blocker": "A canonical /fr runtime preview for a new page is unavailable; nested staging detects ES. Dynamic assistant, form/map behavior, images at runtime, navigation and responsive remain unverified.",
-    "next": "Next distinct source-aligned missing FR candidate after Coisas de Bamba; resume its saved memory and recheck PR/branch, Hostinger source/hash, route/sitemap before adding any text. Do not generate or publish until canonical runtime and route QA pass."
+    "blocker": "Nested staging prefix makes site.js detect ES rather than canonical /fr; dynamic UI, true /fr runtime and responsive QA remain incomplete.",
+    "next": "Continue with the next distinct current-source candidate /gastronomia/coisas-de-bamba/ using saved memory; recheck source, PR and sitemap first. Do not generate or publish until canonical /fr runtime QA is available."
   },
-  "next": "Continue with /gastronomia/plage-cafe/ after current-source recovery. Preserve existing memory and compare exact text/assets; do not generate or deploy before canonical /fr runtime QA passes."
+  "next": "Continue with /gastronomia/coisas-de-bamba/ source/memory reconciliation; preserve drafts and do not generate or deploy until canonical /fr runtime QA passes."
 }
