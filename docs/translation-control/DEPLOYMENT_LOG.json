@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "pr": 123,
+      "commit": "4c6b5cc64d02fddab0e1e737aef2cef1b6757ddd",
+      "route": "/fr/consejos/revisar-alojamiento/",
+      "status": "reported published",
+      "fr_sitemap": 173
+    },
+    {
+      "pr": 124,
+      "commit": "58ddccd",
+      "route": "/fr/consejos/errores-rio/",
+      "status": "reported published",
+      "fr_sitemap": 174
+    }
+  ],
+  "indexation": "not verified",
+  "rules": "Append actual URLs, commit, timestamp, HTTP and QA evidence, deployment outcome, counts and blockers. Never mark indexed without GSC evidence."
+}
