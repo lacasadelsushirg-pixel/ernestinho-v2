@@ -60,14 +60,14 @@
     "legacy": "Hostinger root sitemap"
   },
   "last_reconciled": {
-    "control_head_before": "d25df79a44c3af09b7a693a1d636cac4a34e723e",
+    "control_head_before": "91cb945a94d353274e205b5dc60772deedd46b09",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "hostinger_fr_deploy": {
       "branch": "release/fr-public-initial-20261115",
       "directory": "fr"
     },
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T19:41:22Z",
+    "checked_at_utc": "2026-12-01T20:21:10Z",
     "live_sitemaps": {
       "root": 3588,
       "unique_canonical_routes": 1196,
@@ -158,7 +158,7 @@
       "Remote browser confirmed existing Confeitaria Colombo page still exposes Spanish fallback links/assistant and a blank map iframe; track as an existing-page QA fix, not a new translation/publication.",
       "New FR candidates still lack a faithful canonical /fr runtime preview; nested staging resolves shared UI as ES."
     ],
-    "next": "Resume /gastronomia/iraja-redux/ using saved memory; reconcile current Hostinger source/hash, assets and matching PR/branch/sitemap. Do not generate or deploy until canonical /fr runtime, images, form/map behavior, navigation and responsive QA pass.",
+    "next": "Continue with /gastronomia/plage-cafe/ after current-source recovery. Preserve existing memory and compare exact text/assets; do not generate or deploy before canonical /fr runtime QA passes.",
     "confeitaria_colombo": {
       "branch_blob": "dae912484923d99faf4047fd37c50bbde8de084b",
       "hostinger_exact_match": true,
@@ -261,6 +261,42 @@
       "next": "/gastronomia/iraja-redux/",
       "hostinger_file_api_missing_response": true,
       "website_route_http_status": "not tested"
+    },
+    "iraja_redux_current_source": {
+      "route": "/gastronomia/iraja-redux/",
+      "source": {
+        "path": "gastronomia/iraja-redux/index.html",
+        "chars": 39271,
+        "sha256": "8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1",
+        "saved_hash_matches": true,
+        "dictionary_entries": 62,
+        "literal_matches": 61,
+        "saved_manual_pairs": 61,
+        "unmapped_nodes": 0
+      },
+      "assets": {
+        "images": 10,
+        "forms": 1,
+        "iframes": 1,
+        "whatsapp": true,
+        "carioc_ia_markers": 30
+      },
+      "fr": {
+        "file_manager_reports_missing": true,
+        "website_http_status": "not tested",
+        "sitemap_urls": 175,
+        "route_present": false,
+        "open_pr": false,
+        "matching_branch": false
+      },
+      "outcome": {
+        "new_pairs": 0,
+        "html_generated": false,
+        "production_changed": false,
+        "new_urls": 0
+      },
+      "blocker": "No faithful canonical /fr runtime QA; nested staging selects ES",
+      "next": "/gastronomia/plage-cafe/"
     }
   },
   "languages_content_qa": "Plage Café source 30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09; PR35 dictionary 27 entries/21 matches; 13 manual French draft pairs added for source text. Closure/restoration claims from Nov 2026 were not fact-checked; page remains unpublished. Total today: 47 manual draft pairs added, 103 dictionary pairs recovered, 37 shared draft strings reused; zero HTML pages prepared/deployed. Production unchanged; FR sitemap 175/1196 (14.63% presence only), GSC not checked. Canonical /fr visual and interaction QA unavailable. Same-day live reconciliation: Confeitaria Colombo already exists in Hostinger /fr, byte-identical to release branch blob dae912484923d99faf4047fd37c50bbde8de084b; French lang, index/follow, self-canonical, five hreflang, sitemap inclusion, all 15 images loaded, 340px viewport/document 337px without overflow. Assistant remains Spanish; some links fall back to ES; map rendering and 1440px remain unverified. This was recovery/verification, not a new publication; no GSC confirmation. Root ES Confeitaria Colombo source also checked: live Hostinger file 52,146 chars differs from branch revision/rendimiento-traducciones-81a904c snapshot blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); Hostinger Git repository listing shows no document-root Git mapping. Do not deploy ES/PT-BR/EN via this stale/uncertain ref. Cafe do Alto already live in FR sitemap; current Hostinger file exactly matches release branch blob a82518303798fb192ec12a68c120f00dd7062882; lang=fr,index/follow,self canonical,five hreflang,8 images,0 forms. Visual/dynamic/responsive QA not checked; no new page or deployment. Coisas de Bamba source reverified at 46,546 chars and exact saved SHA-256 af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59; PR35 dictionary 60 entries/59 literal matches; existing 38 draft/shared pairs cover saved 80 visible nodes. Added 9 current-source metadata/alt draft pairs (title, description, 6 image alts, map title). No page/preview/publication; canonical /fr runtime QA still unavailable.",
@@ -18766,5 +18802,5 @@
     "blocker": "A canonical /fr runtime preview for a new page is unavailable; nested staging detects ES. Dynamic assistant, form/map behavior, images at runtime, navigation and responsive remain unverified.",
     "next": "Next distinct source-aligned missing FR candidate after Coisas de Bamba; resume its saved memory and recheck PR/branch, Hostinger source/hash, route/sitemap before adding any text. Do not generate or publish until canonical runtime and route QA pass."
   },
-  "next": "Resume /gastronomia/iraja-redux/ using saved memory; reconcile current Hostinger source/hash, assets and matching PR/branch/sitemap. Do not generate or deploy until canonical /fr runtime, images, form/map behavior, navigation and responsive QA pass."
+  "next": "Continue with /gastronomia/plage-cafe/ after current-source recovery. Preserve existing memory and compare exact text/assets; do not generate or deploy before canonical /fr runtime QA passes."
 }
