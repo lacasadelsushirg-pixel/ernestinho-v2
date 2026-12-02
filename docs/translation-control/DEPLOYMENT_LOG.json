@@ -1808,89 +1808,88 @@
         "production_changed": false,
         "note": "This run reverified Boa Praça and Adega; reused six unapproved shared pairs, added one footer draft, and recovered 25 exact-key Adega dictionary pairs. Existing PR129 was confirmed open draft/noindex; no duplicate, no QA deployment, no publication. Sitemap 175/1196 is presence only; GSC not checked."
       }
+    },
+    {
+      "type": "daily_run_checkpoint",
+      "date": "2026-12-01",
+      "checked_at_utc": "2026-12-02T01:11:09Z",
+      "control_branch": "work/translation-control-master",
+      "previous_control_head": "0b82386ef9f9358e25c30cf4d89c5ffe5757523a",
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "route": "/gastronomia/adega-da-velha/",
+      "pr": 129,
+      "staging": {
+        "directory": "fr-qa-adega-20261202",
+        "branch": "preview/fr-adega-da-velha-current-20261201",
+        "deploy_success": true,
+        "url": "https://www.ernestinhocarioca.com.br/fr-qa-adega-20261202/fr/gastronomia/adega-da-velha/"
+      },
+      "runtime_qa": {
+        "main_article": "French",
+        "html_lang": "es",
+        "nav": "Spanish",
+        "assistant": "Spanish",
+        "cta_heading_and_whatsapp": "Spanish",
+        "footer": "Spanish",
+        "canonical": "staging URL; not canonical /fr",
+        "robots": "noindex,follow",
+        "viewport_css_px": 340,
+        "document_width_css_px": 337,
+        "horizontal_overflow": false,
+        "image_refs": 16,
+        "initial_images_loaded": "2/16; lazy remainder unverified",
+        "map": "blank/about:blank",
+        "form_count": 1,
+        "form_tested": false,
+        "http_numeric": "not captured",
+        "viewport_1440": "not checked"
+      },
+      "pr_state": {
+        "state": "open draft",
+        "commit": "92af0624317391c3179af1f6fc1a0514c54f1d2a",
+        "base": "4126658edd859d5fc67d0b5023841316360bf8b3",
+        "robots": "noindex,follow"
+      },
+      "independent_route": {
+        "route": "/gastronomia/plage-cafe/",
+        "hostinger_chars": 30108,
+        "images": 11,
+        "forms": 1,
+        "iframes": 0,
+        "whatsapp": true,
+        "fr_file_manager": "HTTP 422 missing",
+        "fr_sitemap_urls": 175,
+        "route_in_sitemap": false,
+        "previously_saved_source_sha256": "56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09",
+        "recomputed_this_run": false,
+        "translation_pairs_added": 0
+      },
+      "blocked_by": [
+        "Nested staging path before /fr makes site JS set runtime language to ES and canonical to staging.",
+        "Map blank; lazy image loading, form interaction, 1440px and numeric HTTP status not captured."
+      ],
+      "outcome": {
+        "new_html": 0,
+        "new_translation_pairs": 0,
+        "new_public_urls": 0,
+        "new_indexable_urls": 0,
+        "production_changed": false,
+        "gsc": "not checked"
+      },
+      "next": "Check current source/assets and saved memory for /gastronomia/coisas-de-bamba/; PR129 remains blocked, no merge/publication."
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
   "rules": "Append actual URLs, commit, timestamp, HTTP and QA evidence, deployment outcome, counts and blockers. Never mark indexed without GSC evidence.",
   "updated": "2026-12-01",
   "last_run": {
-    "type": "daily_run_checkpoint",
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T23:32:00Z",
-    "control_branch": "work/translation-control-master",
-    "previous_control_head": "0df72f614556637911d0b99de6605fa00e22732c",
+    "checked_at_utc": "2026-12-02T01:11:09Z",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+    "control_head_before": "7640ee34c3c5834521fa5de2d840c25026147c63",
     "route": "/gastronomia/adega-da-velha/",
-    "source": {
-      "chars": 40516,
-      "sha256": "8075e43b59c07e5113c8414c5fd57e663f7d1a260b567df373a67dde57812c16",
-      "pr35_snapshot_chars": 22366,
-      "source_drift": true
-    },
-    "recovery": {
-      "pr35_dictionary_pairs": 25,
-      "exact_current_keys": "25/25",
-      "manual_draft_pairs_saved": 27,
-      "static_body_blocks_covered": "33/33 per PR129 static QA",
-      "editorial_approval": "not recorded"
-    },
-    "pr129": {
-      "state": "open draft",
-      "url": "https://github.com/lacasadelsushirg-pixel/ernestinho-v2/pull/129",
-      "branch": "preview/fr-adega-da-velha-current-20261201",
-      "commit": "92af0624317391c3179af1f6fc1a0514c54f1d2a",
-      "base": "4126658edd859d5fc67d0b5023841316360bf8b3",
-      "robots": "noindex,follow",
-      "sitemap_added": false
-    },
-    "live": {
-      "fr_file_api": "HTTP 422 missing",
-      "fr_sitemap_urls": 175,
-      "route_present": false,
-      "images": 16,
-      "forms": 1,
-      "iframes": 1,
-      "whatsapp": true,
-      "website_http_status": "not checked"
-    },
-    "staging": {
-      "hostinger_repo_directories": "all candidate previews are nested; no root-path target",
-      "language_runtime": "nested /fr preview detects ES",
-      "deploy_attempted": false
-    },
-    "outcome": {
-      "duplicate_pr": false,
-      "html_prepared_this_run": 0,
-      "public_urls": 0,
-      "indexable_urls": 0,
-      "production_changed": false,
-      "gsc": "not checked"
-    },
-    "blocked_by": [
-      "Canonical /fr runtime remains unavailable; nested staging detects ES.",
-      "Shared navigation/assistant, browser images, form behavior, map, HTTP and responsive checks remain pending."
-    ],
-    "next": "Use existing PR129; do not duplicate or merge until full canonical /fr QA passes.",
-    "counts": {
-      "route_denominator_verified": 1196,
-      "root_sitemap": {
-        "es": 1196,
-        "pt_BR": 1196,
-        "en": 1196
-      },
-      "fr_sitemap": 175,
-      "fr_sitemap_coverage_percent": 14.63,
-      "google_indexed": null,
-      "new_public_urls_this_run": 0,
-      "new_indexable_urls_this_run": 0,
-      "prepared_pages_this_run": 0,
-      "prepared_translation_pairs_this_run": 1,
-      "reused_draft_pairs_this_run": 6,
-      "recovered_dictionary_pairs_this_run": 25,
-      "source_routes_reconciled_this_run": 2,
-      "production_changed": false,
-      "note": "This run reverified Boa Praça and Adega; reused six unapproved shared pairs, added one footer draft, and recovered 25 exact-key Adega dictionary pairs. Existing PR129 was confirmed open draft/noindex; no duplicate, no QA deployment, no publication. Sitemap 175/1196 is presence only; GSC not checked."
-    }
+    "status": "preview-only QA blocked",
+    "production_changed": false
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -1910,6 +1909,13 @@
     "recovered_dictionary_pairs_this_run": 25,
     "source_routes_reconciled_this_run": 2,
     "production_changed": false,
-    "note": "This run reverified Boa Praça and Adega; reused six unapproved shared pairs, added one footer draft, and recovered 25 exact-key Adega dictionary pairs. Existing PR129 was confirmed open draft/noindex; no duplicate, no QA deployment, no publication. Sitemap 175/1196 is presence only; GSC not checked."
+    "note": "This run reverified Boa Praça and Adega; reused six unapproved shared pairs, added one footer draft, and recovered 25 exact-key Adega dictionary pairs. Existing PR129 was confirmed open draft/noindex; no duplicate, no QA deployment, no publication. Sitemap 175/1196 is presence only; GSC not checked.",
+    "fr_sitemap_urls": 175,
+    "fr_sitemap_denominator": 1196,
+    "fr_sitemap_presence_percent": 14.63,
+    "new_html_prepared_this_run": 0,
+    "new_translation_pairs_this_run": 0,
+    "staging_previews_deployed_this_run": 1,
+    "gsc": "not checked"
   }
 }
