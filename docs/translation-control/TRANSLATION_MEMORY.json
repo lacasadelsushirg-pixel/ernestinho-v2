@@ -4481,9 +4481,9 @@
   "execution_note": {
     "date": "2026-12-02",
     "checked_at_utc": "2026-12-02T16:45:22Z",
-    "result": "No new translation strings or routes published. Tariff source reconciliation completed before resuming translation work.",
-    "source_reuse": "Existing approved translations were not overwritten; candidate ES branch is divergent/stale against live HTML; FR candidate is based on exact live FR files.",
-    "next": "Use current Hostinger source snapshots for all language ports after the root Git deployment mapping is verified."
+    "staging_recovery": "nested staging path is not detected as FR, locale bootstrap and dynamic page scripts are removed; this explains Spanish shared UI and blank dynamic sections in prior stage QA",
+    "workspace_blocker": "workspace has no repository checkout or production dist, so branch generator cannot be safely patched and executed end-to-end here",
+    "tariffs": "No language strings were added or published; urgent tariff work remains blocked by missing root Git mapping and FR schema QA."
   },
   "last_delta": {
     "date": "2026-12-02",
@@ -4491,7 +4491,8 @@
     "new_routes_published": 0,
     "source_hash_checks": 8,
     "source_hash_matches": null,
-    "notes": "Live root ES/PT-BR/EN files are longer/different from stale Git snapshots; candidate FR branch has only two files on exact release base."
+    "notes": "Live root ES/PT-BR/EN files are longer/different from stale Git snapshots; candidate FR branch has only two files on exact release base.",
+    "staging_script_review": "nested staging path is not detected as FR, locale bootstrap and dynamic page scripts are removed; this explains Spanish shared UI and blank dynamic sections in prior stage QA"
   },
   "owner_pause_checkpoint": {
     "date": "2026-12-02",
