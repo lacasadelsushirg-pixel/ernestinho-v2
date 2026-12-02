@@ -4478,20 +4478,21 @@
       "next": "Recover/translate current source for at least 30 distinct routes and solve the FR renderer shared components/map/form/scripts; run full 390/1440 QA and production HTTP checks before publishing."
     }
   ],
-  "execution_note": "2026-12-02 07:20Z: no HEAD or open-PR changes. Prior 129 PR32 source hash audit not repeated. No translation pairs newly certified or published.",
+  "execution_note": "2026-12-02 08:22Z: no source, PR or HEAD changes since last check. No repeat hash work, no reused or certified translations, no page published.",
   "last_delta": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T07:20:21Z",
-    "control_head_before": "970ca2c335ef66114f41e593237596ea9aa9720e",
+    "checked_at_utc": "2026-12-02T08:22:28Z",
+    "control_head_before": "b898ae3d3ad720ea1676518170aac31c888c15cc",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "head_changed": false,
-    "open_pr_updates_since_last_check": 0,
     "fr_sitemap_routes": 175,
-    "previous_pr32_hash_audit": "129 checked; 0 match; not repeated",
-    "new_published_routes": 0,
-    "new_indexable_routes": 0,
+    "recent_open_pr_changes": 0,
+    "prior_source_audit": "129 PR32 sources checked; 0/129 hash matches; not repeated",
+    "source_hashes_rechecked": 0,
+    "new_pages_published": 0,
+    "new_indexable_pages": 0,
     "production_changed": false,
     "gsc": "not checked",
-    "next": "No eligible page batch until source translation and French runtime QA are resolved; wait for source/renderer changes."
+    "next": "Wait for current-source translation and a working French runtime QA path; then process a minimum 30-route batch."
   }
 }
