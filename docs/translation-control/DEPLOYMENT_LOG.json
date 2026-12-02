@@ -1956,7 +1956,7 @@
     "date": "2026-12-02",
     "checked_at_utc": "2026-12-02T01:55:00Z",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "control_head_before": "[queue commit]",
+    "control_head_before": "517f6e29568af7cba40bdfcc6a1323755685457c",
     "route": "/gastronomia/coisas-de-bamba/",
     "status": "PR130 closed unmerged after visual/runtime QA; no production deployment",
     "production_changed": false,
