@@ -1877,6 +1877,76 @@
         "gsc": "not checked"
       },
       "next": "Check current source/assets and saved memory for /gastronomia/coisas-de-bamba/; PR129 remains blocked, no merge/publication."
+    },
+    {
+      "type": "daily_run_checkpoint",
+      "date": "2026-12-01",
+      "checked_at_utc": "2026-12-02T01:39:18Z",
+      "control_branch": "work/translation-control-master",
+      "control_head_before": "f7165e58cd35ce126091951a7922f5f26d62f18a",
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "route": "/gastronomia/coisas-de-bamba/",
+      "pr": 130,
+      "source": {
+        "hostinger_path": "gastronomia/coisas-de-bamba/index.html",
+        "chars": 46546,
+        "sha256": "af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59",
+        "saved_hash_match": true
+      },
+      "recovered_translation_memory": {
+        "pr35_dictionary_entries": 60,
+        "source_key_matches": 59,
+        "manual_body_shared_pairs_reused": 38,
+        "metadata_alt_pairs_reused": 9,
+        "unmapped_visible_nodes": 0,
+        "new_pairs": 0
+      },
+      "candidate": {
+        "branch": "preview/fr-coisas-de-bamba-current-20261202",
+        "commit": "841d678d8d9b8ecb6ae444b3d4a653252c27d1a6",
+        "base": "4126658edd859d5fc67d0b5023841316360bf8b3",
+        "html_path": "fr/gastronomia/coisas-de-bamba/index.html",
+        "html_chars": 35843,
+        "robots": "noindex,follow",
+        "canonical_self": true,
+        "hreflang": 5,
+        "site_language": "fr",
+        "sitemap_added": false,
+        "PR_url": "https://github.com/lacasadelsushirg-pixel/ernestinho-v2/pull/130",
+        "PR_state": "open_draft"
+      },
+      "static_qa": {
+        "inline_js_syntax": "pass",
+        "image_refs_preserved": "11/11",
+        "form_count": 1,
+        "iframe_count": 1,
+        "sitejs_preserved": true,
+        "internal_navigation_localized": true,
+        "whatsapp_query_french": true
+      },
+      "runtime_qa": {
+        "visual": "not run; known nested-stage path defect",
+        "responsive_390": "not run",
+        "responsive_1440": "not run",
+        "http_numeric": "not checked",
+        "images_loaded": "not checked",
+        "map": "not checked",
+        "form": "not checked",
+        "canonical_production_path": "not verified"
+      },
+      "outcome": {
+        "html_prepared": 1,
+        "public_urls": 0,
+        "indexable_urls": 0,
+        "production_changed": false,
+        "fr_sitemap_urls": 175,
+        "gsc": "not checked"
+      },
+      "blocked_by": [
+        "Canonical /fr visual/runtime environment unavailable: nested staging resolves global locale to ES and canonical to preview path.",
+        "Dynamic shared UI/assistant, map, full image loading, form and 1440px QA pending."
+      ],
+      "next": "Check /gastronomia/iraja-redux/ via saved memory and current Hostinger source/hash; verify PR/branch and sitemap before any candidate prep. Do not merge PR129 or PR130 until runtime QA passes."
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
@@ -1884,11 +1954,11 @@
   "updated": "2026-12-01",
   "last_run": {
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-02T01:11:09Z",
+    "checked_at_utc": "2026-12-02T01:39:18Z",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "control_head_before": "7640ee34c3c5834521fa5de2d840c25026147c63",
-    "route": "/gastronomia/adega-da-velha/",
-    "status": "preview-only QA blocked",
+    "control_head_before": "3f387f7a0e257b67565400c5e67af90b4049d0f7",
+    "route": "/gastronomia/coisas-de-bamba/",
+    "status": "prepared PR130 draft; not published",
     "production_changed": false
   },
   "counts": {
@@ -1913,9 +1983,10 @@
     "fr_sitemap_urls": 175,
     "fr_sitemap_denominator": 1196,
     "fr_sitemap_presence_percent": 14.63,
-    "new_html_prepared_this_run": 0,
+    "new_html_prepared_this_run": 1,
     "new_translation_pairs_this_run": 0,
-    "staging_previews_deployed_this_run": 1,
-    "gsc": "not checked"
+    "staging_previews_deployed_this_run": 0,
+    "gsc": "not checked",
+    "reused_translation_pairs_this_run": 47
   }
 }
