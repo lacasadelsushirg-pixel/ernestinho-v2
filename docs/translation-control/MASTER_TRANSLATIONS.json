@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "languages": [
     "es",
     "pt-BR",
@@ -66,8 +66,8 @@
       "branch": "release/fr-public-initial-20261115",
       "directory": "fr"
     },
-    "date": "2026-12-01",
-    "checked_at_utc": "2026-12-02T01:39:18Z",
+    "date": "2026-12-02",
+    "checked_at_utc": "2026-12-02T01:54:00Z",
     "live_sitemaps": {
       "root": 3588,
       "unique_canonical_routes": 1196,
@@ -376,7 +376,9 @@
       "sitemap_present": false,
       "runtime_visual_qa": "blocked by established nested-staging locale/canonical behavior",
       "new_translation_pairs": 0
-    }
+    },
+    "fr_sitemap_urls": 175,
+    "control_branch": "work/translation-control-master"
   },
   "languages_content_qa": "Plage Café source 30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09; PR35 dictionary 27 entries/21 matches; 13 manual French draft pairs added for source text. Closure/restoration claims from Nov 2026 were not fact-checked; page remains unpublished. Total today: 47 manual draft pairs added, 103 dictionary pairs recovered, 37 shared draft strings reused; zero HTML pages prepared/deployed. Production unchanged; FR sitemap 175/1196 (14.63% presence only), GSC not checked. Canonical /fr visual and interaction QA unavailable. Same-day live reconciliation: Confeitaria Colombo already exists in Hostinger /fr, byte-identical to release branch blob dae912484923d99faf4047fd37c50bbde8de084b; French lang, index/follow, self-canonical, five hreflang, sitemap inclusion, all 15 images loaded, 340px viewport/document 337px without overflow. Assistant remains Spanish; some links fall back to ES; map rendering and 1440px remain unverified. This was recovery/verification, not a new publication; no GSC confirmation. Root ES Confeitaria Colombo source also checked: live Hostinger file 52,146 chars differs from branch revision/rendimiento-traducciones-81a904c snapshot blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); Hostinger Git repository listing shows no document-root Git mapping. Do not deploy ES/PT-BR/EN via this stale/uncertain ref. Cafe do Alto already live in FR sitemap; current Hostinger file exactly matches release branch blob a82518303798fb192ec12a68c120f00dd7062882; lang=fr,index/follow,self canonical,five hreflang,8 images,0 forms. Visual/dynamic/responsive QA not checked; no new page or deployment. Coisas de Bamba source reverified at 46,546 chars and exact saved SHA-256 af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59; PR35 dictionary 60 entries/59 literal matches; existing 38 draft/shared pairs cover saved 80 visible nodes. Added 9 current-source metadata/alt draft pairs (title, description, 6 image alts, map title). No page/preview/publication; canonical /fr runtime QA still unavailable.\\n\\n2026-12-01 (UTC 2026-12-02T01:11:09Z): PR129 Adega was deployed only to nested Hostinger staging and browser-reviewed. French article body is visible, but runtime lang/navigation/assistant/CTA/footer are Spanish and canonical points at the staging URL; map blank, lazy images unverified, form not submitted, 1440px and numeric HTTP unverified. Preview remains noindex/follow; route absent from FR sitemap. No production changes. Independent next source route Plage Café checked: Hostinger 30,108 chars, 11 img, one form, no iframe, WhatsApp; FR file API 422; sitemap 175 excludes route. No new translation/page this run.\\n\\n2026-12-01 2026-12-02T01:39:18Z: Coisas de Bamba current Hostinger source re-read and SHA-256 verified against saved memory: 46,546 chars, hash af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59. No matching FR file, PR or branch existed before preparation; live FR sitemap still 175 URLs and excludes the route. Prepared one static French HTML draft in PR130 on current production base: 60-key PR35 dictionary (59 current-key matches) + 38 saved draft/shared pairs + 9 metadata/alt pairs; no new translation strings. Static checks pass: 11/11 image src values preserved, one form and one iframe preserved, site.js retained, JS syntax passes, lang=fr, self canonical, five hreflang, robots noindex/follow. PR130 remains draft; runtime visual, dynamic UI, map/form interaction and 1440px remain unverified because nested staging changes language/canonical. No production change, no sitemap inclusion, GSC not checked.",
   "routes": [
@@ -18720,8 +18722,8 @@
     }
   ],
   "execution_reconciliation": {
-    "date": "2026-12-01",
-    "checked_at_utc": "2026-12-01T08:41:16Z",
+    "date": "2026-12-02",
+    "checked_at_utc": "2026-12-02T01:54:00Z",
     "control_branch_head_before": "fe50edf5d4553f78bb5abd86353d89aedf012971",
     "production_branch_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "production_branch_unchanged": true,
@@ -18832,35 +18834,25 @@
     },
     "new_public_urls": 0,
     "new_indexable_urls": 0,
-    "gsc_checked": false
+    "gsc_checked": false,
+    "current_turn": {
+      "new_published_routes": 0,
+      "open_prs_created": 0,
+      "pr130_closed_unmerged": true,
+      "qa_blocker": "nested staging runtime translates shared nav/CTA/footer/assistant as Spanish and map iframe is blank"
+    }
   },
   "last_run": {
-    "event": "coisas-de-bamba-pr130-static-draft-prepared-runtime_blocked",
-    "date": "2026-12-01",
-    "checked_at_utc": "2026-12-02T01:39:18Z",
-    "control_head_before": "f7165e58cd35ce126091951a7922f5f26d62f18a",
+    "date": "2026-12-02",
+    "checked_at_utc": "2026-12-02T01:54:00Z",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/coisas-de-bamba/",
-    "pr": 130,
-    "pr_state": "open_draft",
-    "pr_commit": "841d678d8d9b8ecb6ae444b3d4a653252c27d1a6",
-    "source_sha256": "af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59",
-    "source_hash_matches_saved": true,
-    "dictionary_entries": 60,
-    "dictionary_current_matches": 59,
-    "memory_pairs_reused": 47,
-    "visible_unmapped_nodes": 0,
-    "static_qa": "pass",
-    "runtime_visual_qa": "pending; canonical staging route unavailable",
-    "robots": "noindex,follow",
-    "sitemap_present": false,
-    "outcome": {
-      "prepared_html": 1,
-      "translations_added": 0,
-      "public_urls": 0,
-      "indexable_urls": 0,
-      "production_changed": false
-    }
+    "control_only": true,
+    "new_pages_published": 0,
+    "fr_sitemap_routes": 175,
+    "fr_sitemap_denominator": 1196,
+    "fr_sitemap_presence_percent": 14.63,
+    "gsc": "not checked",
+    "note": "No new route passed full QA. PR130 was closed unmerged. Existing FR sitemap count is presence only; not translation completeness or Google indexation. The hourly master automation was re-enabled with a minimum target of 30 completed routes per batch and no QA bypass."
   },
   "next": "Continue with /gastronomia/iraja-redux/ using its saved current-source memory (61 pairs; source hash verified). Check live source, branch/PR overlap and sitemap before preparing. PR130 remains draft/noindex and must not merge until canonical /fr runtime, shared UI, assets/map/form and 390/1440 QA pass."
 }
