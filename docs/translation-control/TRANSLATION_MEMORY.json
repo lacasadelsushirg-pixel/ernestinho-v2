@@ -4551,31 +4551,28 @@
   ],
   "execution_note": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 21:32:40 UTC",
-    "status": "Live-source reconciliation only; no translation/publication.",
+    "checked_at_utc": "2026-12-02 21:57:07 UTC",
+    "status": "Priority commercial work and staging-builder repair; no translations added or reused in this slice.",
     "translation_pairs_added": 0,
-    "translation_routes_published": 0,
     "recovered_translation_pairs": 0,
-    "source_reuse": "None; pricing reconciliation, not translation.",
-    "blocker": "Las 8 páginas publicadas aún tienen tarifas antiguas. Hostinger root usa build global/sync (prohibido); Git root ES no coincide con Hostinger (Full Day 20,711 vs 40,905 chars; Cristo City 10,580 vs 31,483), y los path PT/EN no existen en rama root consultada. Solo FR tiene Git mapeado a /fr y la candidata no supera QA editorial completa. Sin método Git incremental y fuentes actuales coherentes no es seguro publicar.",
-    "next": "Las 8 páginas vigentes de tarifas se leyeron en Hostinger: ninguna está actualizada. No desplegar hasta conseguir una publicación Git de Hostinger que afecte solo esos archivos, sin npm run build global/public_html. La raíz sí tiene auto-deploy desde revisión/rendimiento-traducciones-81a904c, pero el pipeline vuelve a generar/sincronizar 3.612 HTML y está prohibido. FR mantiene la discrepancia editorial conocida y no ha pasado QA completa. Siguiente: documentar/usar un mecanismo incremental per-file aprobado por Hostinger; actualizar las 8 fuentes contra contenido real, probar en staging noindex con QA funcional/diseño y recién entonces publicar; no abrir lotes generales antes de cerrar la prioridad tarifaria."
+    "reused_approved_pairs": 0,
+    "translation_routes_published": 0,
+    "tariff_candidate_pages": 2,
+    "source_hash_rechecks": 0,
+    "source_reuse": "No translation content was reused; the work corrected two FR tariff candidates and a preview-build path.",
+    "blocker": "Las 8 páginas de tarifas comprobadas en Hostinger siguen antiguas. El auto-deploy Git de raíz ejecuta npm run build y sincroniza public_html globalmente, por lo que no se usó. En Git root ES los HTML difieren del vivo y PT/EN no tienen archivo en esa ref. No se encontró ni ejecutó un despliegue incremental seguro de raíz. La candidata FR y su staging están actualizados pero no superan QA visual/HTTP final; no publicar.",
+    "next": "Primero: ejecutar el builder PR32 con la dist de origen exacta, --url-prefix /fr-qa-tarifas-preview-20261202, y correr scripts/test_fr_preview.mjs con anchos 1440/390 y ese prefijo; revisar que no cargue Carioc-IA y sí formularios/mapas/medios. Este parche aún no se ejecutó ni desplegó. En paralelo, identificar fuente Git actual y mecanismo Hostinger incremental por archivo para ES/PT/EN; nunca usar el build global. Después continuar publicando tarifas validadas antes de traducciones generales."
   },
   "last_delta": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 21:32:40 UTC",
+    "checked_at_utc": "2026-12-02 21:57:07 UTC",
     "new_translation_entries": 0,
     "new_routes_published": 0,
     "source_hash_checks": 0,
     "source_hash_matches": null,
-    "head_changed": false,
-    "source_reconciliation": {
-      "hostinger_files_read": 8,
-      "fr_files_byte_equal_to_release_git": true,
-      "es_root_files_byte_equal_to_root_git": false,
-      "pt_en_source_paths_missing_from_root_git": 4,
-      "prices_current_in_all_eight": false
-    },
-    "notes": "No translation-memory strings created or reused. Current production HTML sources were read from Hostinger and compared against available Git files; FR matches its current release branch but still contains old prices, ES source differs from root Git snapshot, PT/EN generated source files are absent from that branch. No writes to production."
+    "translation_memory_reused": 0,
+    "production_changed": false,
+    "notes": "Tariff changes are not counted as translated page batches. FR candidate and isolated stage remain unpublished/noindex; PR32 builder/test patch is committed but unexecuted. No translation-memory strings were added."
   },
   "owner_pause_checkpoint": {
     "date": "2026-12-02",
