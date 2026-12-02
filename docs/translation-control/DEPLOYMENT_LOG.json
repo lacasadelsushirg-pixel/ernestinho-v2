@@ -1955,7 +1955,7 @@
   "last_run": {
     "date": "2026-12-02",
     "checked_at_utc": "2026-12-02T02:22:47Z",
-    "production_head": "4126658edd859d5fc67d0b502b95c5df0",
+    "production_head": "4126658edd859d5fc67d0b502f585f8a6dcdbb30",
     "status": "No deployment; PR35 dictionary inventory recovered",
     "production_changed": false,
     "fr_restaurant_dictionaries_found": 50,
