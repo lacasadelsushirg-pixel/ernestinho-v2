@@ -18864,25 +18864,71 @@
   },
   "last_run": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T09:23:42Z",
-    "control_head_before": "ccb5e496290b178a089743bf721be609cdc2d01e",
-    "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "heads_changed": false,
-    "fr_sitemap_routes": 175,
-    "preview_script_inspected": "integration/fr-guia-20261113/scripts/build_fr_preview.py",
-    "script_observations": [
-      "preview renderer rewrites canonical to /fr and explicitly inserts robots noindex, follow",
-      "renderer drops non-JSON-LD scripts before output; this can omit live dynamic widgets/forms/maps and cannot substitute for production runtime QA"
+    "checked_at_utc": "2026-12-02 16:45:21 UTC",
+    "control_head_before": "d72594b1019e319aa7b3147ba7ffc3ad02188b47",
+    "production_root_ref": "revision/rendimiento-traducciones-81a904c",
+    "production_root_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
+    "production_fr_ref": "release/fr-public-initial-20261115",
+    "production_fr_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+    "hostinger_repository_count": 43,
+    "hostinger_root_git_mapping": "none verified; no deployment target has empty document-root directory",
+    "hostinger_fr_git_mapping": "release/fr-public-initial-20261115 -> /fr",
+    "root_git_mapping_blocker": "release/pt-en-reviewed-20261102 maps to nested ec-translation-stage-20261102; do not deploy root or another branch without a verified root-target mapping",
+    "verified_live_tariff_urls": [
+      "/experiencias/full-day-rio/",
+      "/pt/experiencias/full-day-rio/",
+      "/en/experiencias/full-day-rio/",
+      "/fr/experiencias/full-day-rio/",
+      "/experiencias/cristo-city-tour/",
+      "/pt/experiencias/cristo-city-tour/",
+      "/en/experiencias/cristo-city-tour/",
+      "/fr/experiencias/cristo-city-tour/"
     ],
-    "pr_updates_since_previous": 0,
-    "new_pages_published": 0,
-    "new_indexable_pages": 0,
+    "new_public_urls": 0,
+    "new_indexable_urls": 0,
     "production_changed": false,
     "gsc": "not checked",
-    "blocker": "no fresh source or production-ready FR runtime QA; 129 previously checked PR32 sources remain source-drifted",
-    "next": "Fix/replace private renderer and validate dynamic FR UI/map/form/scripts against real current-source pages before attempting a 30-route publication batch."
+    "tariff_branch_es": {
+      "ref": "fix/tarifas-tours-diciembre-20261202-es",
+      "head": "aae3ad838ab2b76ed19c43f1e6ec4167bd289093",
+      "status": "unsafe to merge/deploy as branch: diverged, ahead 249/behind 1 from root, 47+ files changed, tour pages do not match current Hostinger source"
+    },
+    "tariff_branch_fr": {
+      "ref": "fix/tarifas-tours-diciembre-20261202-fr",
+      "head": "2ee9e822bfc5bbfb87adede7098ba974a0e80f33",
+      "status": "two-file diff against exact live FR base; candidate pricing correct, but not yet deployed"
+    },
+    "tariff_qa": {
+      "full_day_fr": {
+        "old_live_amounts": "R$430",
+        "candidate": "R$440 through 2026-12-21 inclusive; R$470 from 2026-12-22; lunch included; form date switches at 2026-12-22",
+        "images_preserved": true,
+        "form_preserved": true,
+        "canonical_hreflang_robots_preserved": true
+      },
+      "cristo_city_fr": {
+        "old_live_amounts": "R$250 with lunch / R$230 without lunch",
+        "candidate": "R$255 through 2026-12-21 inclusive; R$300 from 2026-12-22; lunch included; old no-lunch amounts/options removed; CTA shows both periods",
+        "images_preserved": true,
+        "form_preserved": true,
+        "canonical_hreflang_robots_preserved": true,
+        "remaining_issue": "WebPage JSON-LD description does not yet include the two periods/prices and lunch; complete structured-data QA before release"
+      },
+      "live_http_visual": "current live FR Full Day still shows R$430; browser read lang=fr, robots=index,follow, viewport 340px/document 337px (no horizontal overflow)",
+      "remaining_qa": "candidate FR interactive script syntax and full responsive/dynamic QA not completed; no candidate deployed"
+    },
+    "carioc_ia_pause": {
+      "requested": "temporary reversible pause; preserve source and configuration",
+      "prepared_branch": "work/carioc-ia-pause-20261202",
+      "prepared_commit": "58be13d70e6ad9f566c5d2c8c33e5d53df7241b8",
+      "original_site_js_blob": "53f19888370724acb43ab1ac24029462b1d1a345",
+      "status": "not deployed; root mapping unavailable",
+      "safety": "do not deploy root; preserve reversible lazy-load change and UI removal patch on branch"
+    },
+    "blocker": "No verified Hostinger Git deployment target to root ES/PT/EN; ES tariff branch is stale/divergent and not source-matched. FR patch is narrowly scoped but Cristo JSON-LD needs price/lunch update and interactive/responsive QA. Therefore no safe consistent four-language tariff publication this execution.",
+    "next": "Resolve a verified Hostinger root Git target using current production ref; port tariff changes against exact current ES/PT/EN live sources; update Cristo WebPage JSON-LD on FR branch; run script/content/visual QA, then publish the 8 URLs in controlled language-aligned batches. Keep Carioc-IA pause code reversible and unpublished until an authorized root Git mapping exists."
   },
-  "next": "Fix/replace private renderer and validate dynamic FR UI/map/form/scripts against real current-source pages before attempting a 30-route publication batch.",
+  "next": "Resolve a verified Hostinger root Git target using current production ref; port tariff changes against exact current ES/PT/EN live sources; update Cristo WebPage JSON-LD on FR branch; run script/content/visual QA, then publish the 8 URLs in controlled language-aligned batches. Keep Carioc-IA pause code reversible and unpublished until an authorized root Git mapping exists.",
   "pr32_recovery": {
     "branch": "integration/fr-guia-20261113",
     "manifest_route_count": 162,
@@ -18898,8 +18944,7 @@
       "drift": 129,
       "absent_route_coverage": 124
     }
-  }
-,
+  },
   "owner_pause_checkpoint": {
     "date": "2026-12-02",
     "decision": "Owner authorized temporary Carioc-IA suspension across ES/PT-BR/EN/FR; exclude assistant QA from publication gate until reactivation. Preserve all other QA and code.",
@@ -18915,5 +18960,71 @@
     "fr_sitemap_last_recorded": 175,
     "blocker": "Hostinger website-content returned empty object for live JS and sitemap; public web retrieval also failed. Control-branch code is not established as identical to production; do not deploy its tree or overwrite live assets.",
     "next": "Obtain exact current live site.js and locale-routing.js through read-only Hostinger or verified public HTTP, compare hashes, port minimal flag to a production-matched branch, then test four languages and safe Git-only incremental deploy. In parallel repair staging locale detection and preserve all non-assistant scripts; use existing translation memory; no repeat source audit without changed hashes."
+  },
+  "urgent_tariff_checkpoint": {
+    "date": "2026-12-02",
+    "checked_at_utc": "2026-12-02 16:45:21 UTC",
+    "control_head_before": "d72594b1019e319aa7b3147ba7ffc3ad02188b47",
+    "production_root_ref": "revision/rendimiento-traducciones-81a904c",
+    "production_root_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
+    "production_fr_ref": "release/fr-public-initial-20261115",
+    "production_fr_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+    "hostinger_repository_count": 43,
+    "hostinger_root_git_mapping": "none verified; no deployment target has empty document-root directory",
+    "hostinger_fr_git_mapping": "release/fr-public-initial-20261115 -> /fr",
+    "root_git_mapping_blocker": "release/pt-en-reviewed-20261102 maps to nested ec-translation-stage-20261102; do not deploy root or another branch without a verified root-target mapping",
+    "verified_live_tariff_urls": [
+      "/experiencias/full-day-rio/",
+      "/pt/experiencias/full-day-rio/",
+      "/en/experiencias/full-day-rio/",
+      "/fr/experiencias/full-day-rio/",
+      "/experiencias/cristo-city-tour/",
+      "/pt/experiencias/cristo-city-tour/",
+      "/en/experiencias/cristo-city-tour/",
+      "/fr/experiencias/cristo-city-tour/"
+    ],
+    "new_public_urls": 0,
+    "new_indexable_urls": 0,
+    "production_changed": false,
+    "gsc": "not checked",
+    "tariff_branch_es": {
+      "ref": "fix/tarifas-tours-diciembre-20261202-es",
+      "head": "aae3ad838ab2b76ed19c43f1e6ec4167bd289093",
+      "status": "unsafe to merge/deploy as branch: diverged, ahead 249/behind 1 from root, 47+ files changed, tour pages do not match current Hostinger source"
+    },
+    "tariff_branch_fr": {
+      "ref": "fix/tarifas-tours-diciembre-20261202-fr",
+      "head": "2ee9e822bfc5bbfb87adede7098ba974a0e80f33",
+      "status": "two-file diff against exact live FR base; candidate pricing correct, but not yet deployed"
+    },
+    "tariff_qa": {
+      "full_day_fr": {
+        "old_live_amounts": "R$430",
+        "candidate": "R$440 through 2026-12-21 inclusive; R$470 from 2026-12-22; lunch included; form date switches at 2026-12-22",
+        "images_preserved": true,
+        "form_preserved": true,
+        "canonical_hreflang_robots_preserved": true
+      },
+      "cristo_city_fr": {
+        "old_live_amounts": "R$250 with lunch / R$230 without lunch",
+        "candidate": "R$255 through 2026-12-21 inclusive; R$300 from 2026-12-22; lunch included; old no-lunch amounts/options removed; CTA shows both periods",
+        "images_preserved": true,
+        "form_preserved": true,
+        "canonical_hreflang_robots_preserved": true,
+        "remaining_issue": "WebPage JSON-LD description does not yet include the two periods/prices and lunch; complete structured-data QA before release"
+      },
+      "live_http_visual": "current live FR Full Day still shows R$430; browser read lang=fr, robots=index,follow, viewport 340px/document 337px (no horizontal overflow)",
+      "remaining_qa": "candidate FR interactive script syntax and full responsive/dynamic QA not completed; no candidate deployed"
+    },
+    "carioc_ia_pause": {
+      "requested": "temporary reversible pause; preserve source and configuration",
+      "prepared_branch": "work/carioc-ia-pause-20261202",
+      "prepared_commit": "58be13d70e6ad9f566c5d2c8c33e5d53df7241b8",
+      "original_site_js_blob": "53f19888370724acb43ab1ac24029462b1d1a345",
+      "status": "not deployed; root mapping unavailable",
+      "safety": "do not deploy root; preserve reversible lazy-load change and UI removal patch on branch"
+    },
+    "blocker": "No verified Hostinger Git deployment target to root ES/PT/EN; ES tariff branch is stale/divergent and not source-matched. FR patch is narrowly scoped but Cristo JSON-LD needs price/lunch update and interactive/responsive QA. Therefore no safe consistent four-language tariff publication this execution.",
+    "next": "Resolve a verified Hostinger root Git target using current production ref; port tariff changes against exact current ES/PT/EN live sources; update Cristo WebPage JSON-LD on FR branch; run script/content/visual QA, then publish the 8 URLs in controlled language-aligned batches. Keep Carioc-IA pause code reversible and unpublished until an authorized root Git mapping exists."
   }
 }
