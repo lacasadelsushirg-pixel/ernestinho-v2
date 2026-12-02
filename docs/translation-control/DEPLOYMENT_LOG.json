@@ -1966,6 +1966,33 @@
       "batch_complete": false,
       "gsc": "not checked",
       "blocker": "Existing translations are staging dictionaries keyed to older source blobs. The 35 checked current Hostinger pages all have different Git blob hashes; PR32 change list contains dictionaries/scripts, no complete FR HTML. Shared runtime QA defect remains."
+    },
+    {
+      "date": "2026-12-02",
+      "checked_at_utc": "2026-12-02T03:39:51Z",
+      "control_branch_head_before": "deb907222fb5b5e6ca4de8f78cf22083fa9ff584",
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "status": "No deployment; completed PR32 source SHA reconciliation",
+      "production_changed": false,
+      "new_public_urls": 0,
+      "new_indexable_urls": 0,
+      "pr32_manifest_routes": 162,
+      "pr32_routes_already_in_sitemap": 38,
+      "pr32_routes_absent_from_sitemap": 124,
+      "pr32_changed_files": 215,
+      "pr32_json_files": 208,
+      "pr32_html_files": 0,
+      "source_hash_checks": 129,
+      "source_hash_matches": 0,
+      "source_hash_drift": 129,
+      "batch_target": 30,
+      "batch_target_met": false,
+      "gsc": "not checked",
+      "blocker": [
+        "129 source Git blob hashes differ from PR32 manifests; all 124 routes absent from the current FR sitemap are among these mismatches. Reconcile current content and reuse only strings individually confirmed.",
+        "PR32 contains dictionaries/scripts/docs, no HTML routes (208 JSON, 0 HTML among 215 files), and manifest statuses say staging/not integrated/not published.",
+        "Previous nested staging QA shows Spanish shared nav/CTA/footer/assistant and blank map; French runtime/visual QA remains blocked."
+      ]
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
@@ -1973,22 +2000,30 @@
   "updated": "2026-12-02",
   "last_run": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T03:32:12Z",
-    "control_branch_head_before": "26a1b142be569d97c0fd32330cdfdfa6a43eb0a2",
+    "checked_at_utc": "2026-12-02T03:39:51Z",
+    "control_branch_head_before": "deb907222fb5b5e6ca4de8f78cf22083fa9ff584",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "status": "No deployment; PR32 dictionaries audited against current Hostinger sources",
+    "status": "No deployment; completed PR32 source SHA reconciliation",
     "production_changed": false,
     "new_public_urls": 0,
     "new_indexable_urls": 0,
     "pr32_manifest_routes": 162,
     "pr32_routes_already_in_sitemap": 38,
     "pr32_routes_absent_from_sitemap": 124,
-    "source_hash_checks": 35,
+    "pr32_changed_files": 215,
+    "pr32_json_files": 208,
+    "pr32_html_files": 0,
+    "source_hash_checks": 129,
     "source_hash_matches": 0,
+    "source_hash_drift": 129,
     "batch_target": 30,
-    "batch_complete": false,
+    "batch_target_met": false,
     "gsc": "not checked",
-    "blocker": "Existing translations are staging dictionaries keyed to older source blobs. The 35 checked current Hostinger pages all have different Git blob hashes; PR32 change list contains dictionaries/scripts, no complete FR HTML. Shared runtime QA defect remains."
+    "blocker": [
+      "129 source Git blob hashes differ from PR32 manifests; all 124 routes absent from the current FR sitemap are among these mismatches. Reconcile current content and reuse only strings individually confirmed.",
+      "PR32 contains dictionaries/scripts/docs, no HTML routes (208 JSON, 0 HTML among 215 files), and manifest statuses say staging/not integrated/not published.",
+      "Previous nested staging QA shows Spanish shared nav/CTA/footer/assistant and blank map; French runtime/visual QA remains blocked."
+    ]
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -2006,7 +2041,7 @@
     "prepared_translation_pairs_this_run": 0,
     "reused_draft_pairs_this_run": 0,
     "recovered_dictionary_pairs_this_run": 0,
-    "source_routes_reconciled_this_run": 35,
+    "source_routes_reconciled_this_run": 129,
     "production_changed": false,
     "note": "55 PR35 dictionaries; 47 correspond to routes already in FR sitemap and 8 routes are absent. This does not establish translation completeness. No source/hash or runtime checks completed for the eight; no publication.",
     "fr_sitemap_urls": 175,
@@ -2025,7 +2060,8 @@
     "pr35_missing_routes": 8,
     "source_hash_matches_this_run": 0,
     "pr32_manifest_routes_recovered_this_run": 162,
-    "pr32_routes_absent_from_sitemap": 124
+    "pr32_routes_absent_from_sitemap": 124,
+    "pr32_manifest_routes": 162
   },
-  "next": "Reconcile current live source for at least 30 unique routes and compare with approved ES/PT-BR/EN; repair the private FR renderer and dynamic elements before visual/functional QA. Do not deploy candidates until all gates pass."
+  "next": "Recover/translate current source for at least 30 distinct routes and solve the FR renderer shared components/map/form/scripts; run full 390/1440 QA and production HTTP checks before publishing."
 }
