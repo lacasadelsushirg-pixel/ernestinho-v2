@@ -4480,27 +4480,28 @@
   ],
   "execution_note": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 19:36:22 UTC",
-    "status": "No new translation pairs; FR tariff candidate corrections were staged for QA only.",
+    "checked_at_utc": "2026-12-02 20:35:31 UTC",
+    "status": "FR two-page tariff correction staged, still blocked from publication.",
     "translation_pairs_added": 0,
     "translation_routes_published": 0,
-    "source_reuse": "No saved translation pairs needed for rate correction.",
-    "blocker": "La candidata FR está corregida, pero no se publica: Full Day desborda a 340 px (documento 519–520 px frente a viewport 340); no se pudo verificar a 390/1440 px. El destino Git de producción ES/PT-BR/EN sigue sin mapearse; la rama ES de tarifas está divergida/obsoleta. Solo se desplegó a staging aislado noindex.",
-    "next": "Corregir el desbordamiento de Full Day en fuente FR y repetir QA a 390 y 1440 px; confirmar páginas/JSON-LD y formulario. Obtener el mapeo Git real del document root y portar tarifas contra las ocho fuentes actuales ES/PT-BR/EN/FR antes de publicación. No traducir ni publicar otros lotes hasta cerrar la tarifa."
+    "source_reuse": "No translation pairs added; existing translations unaffected.",
+    "qa": "Full Day stage: lang=fr, noindex/follow, production-FR canonical, assistant absent, 9/9 images loaded, 340px document width337; editorial QA fails for Spanish labels/link. Cristo City Tour 340px no overflow; full lazy images and wider widths not rechecked.",
+    "blocker": "La corrección FR ya elimina el fragmento de código y pasa el ancho móvil de 340 px (documento 337 px); cargan 9/9 imágenes. Aún no es publicable: quedan textos/etiquetas en español y un enlace interno /atracciones/cristo-redentor/ sin equivalente encontrado en el sitemap FR; 390/1440 px y HTTP numérico no verificados; las versiones ES/PT-BR/EN no están listas en un destino Git de raíz seguro.",
+    "next": "Completar una traducción FR editorialmente íntegra y corregir el enlace interno usando solo un destino FR existente; repetir QA 340/390/1440, precios, JSON-LD y formulario sin enviar WhatsApp. En paralelo, portar las tarifas a las fuentes actuales ES/PT-BR cuando se identifique y verifique un mecanismo Git de raíz. Mantener producción intacta hasta tener las cuatro versiones QA-pasadas; no empezar lotes de traducción generales antes de resolver estas tarifas."
   },
   "last_delta": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 19:36:22 UTC",
+    "checked_at_utc": "2026-12-02 20:35:31 UTC",
     "new_translation_entries": 0,
     "new_routes_published": 0,
     "source_hash_checks": 0,
     "source_hash_matches": null,
     "head_changed": false,
     "tariff_candidate_commits": [
-      "3aa0701aa48c461c3894bea106ed48bff4abe1a4",
-      "e912983bafbc640d472b5d37e3b13e4d74e4ffa0"
+      "24760a77b6d13c4c346aae306b81816d927c76c9",
+      "97811790c05f8e9c6ec0c9caf6b12ef4b2861fcc"
     ],
-    "notes": "Two FR tour pages were corrected and deployed only to noindex Hostinger staging. Date-rate logic was synthetically tested at 2026-12-21, 2026-12-22 and blank date; no WhatsApp was sent. Responsive overflow on Full Day at 340 px blocks release; no new translation memory pairs."
+    "notes": "Targeted FR tariff correction only: removed stray code after closing HTML, fixed 340px horizontal overflow from 519–520 to 337px, and verified 9/9 images on Full Day. No new translation-memory pairs. Mixed Spanish visible text and an unlocalized internal link still fail editorial QA; no publication."
   },
   "owner_pause_checkpoint": {
     "date": "2026-12-02",

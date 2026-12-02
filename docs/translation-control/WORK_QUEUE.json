@@ -372,20 +372,20 @@
   "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push.",
   "updated": "2026-12-02",
   "last_run": {
-    "event": "tariff preview QA and blocker checkpoint",
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 19:36:22 UTC",
-    "delta_since_previous": "FR tariff candidate updated and staged; production heads unchanged; mobile overflow found.",
-    "root_deploy_mapping_verified": false,
+    "checked_at_utc": "2026-12-02 20:35:31 UTC",
+    "tariffs_complete": false,
     "tariff_urls_published": 0,
     "translation_routes_published": 0,
+    "staging_previews": 2,
+    "staging_commit": "97811790c05f8e9c6ec0c9caf6b12ef4b2861fcc",
     "batch30_met": false,
     "production_changed": false,
     "gsc": "not checked",
-    "blocker": "La candidata FR está corregida, pero no se publica: Full Day desborda a 340 px (documento 519–520 px frente a viewport 340); no se pudo verificar a 390/1440 px. El destino Git de producción ES/PT-BR/EN sigue sin mapearse; la rama ES de tarifas está divergida/obsoleta. Solo se desplegó a staging aislado noindex.",
-    "next": "Corregir el desbordamiento de Full Day en fuente FR y repetir QA a 390 y 1440 px; confirmar páginas/JSON-LD y formulario. Obtener el mapeo Git real del document root y portar tarifas contra las ocho fuentes actuales ES/PT-BR/EN/FR antes de publicación. No traducir ni publicar otros lotes hasta cerrar la tarifa."
+    "blocker": "La corrección FR ya elimina el fragmento de código y pasa el ancho móvil de 340 px (documento 337 px); cargan 9/9 imágenes. Aún no es publicable: quedan textos/etiquetas en español y un enlace interno /atracciones/cristo-redentor/ sin equivalente encontrado en el sitemap FR; 390/1440 px y HTTP numérico no verificados; las versiones ES/PT-BR/EN no están listas en un destino Git de raíz seguro.",
+    "next": "Completar una traducción FR editorialmente íntegra y corregir el enlace interno usando solo un destino FR existente; repetir QA 340/390/1440, precios, JSON-LD y formulario sin enviar WhatsApp. En paralelo, portar las tarifas a las fuentes actuales ES/PT-BR cuando se identifique y verifique un mecanismo Git de raíz. Mantener producción intacta hasta tener las cuatro versiones QA-pasadas; no empezar lotes de traducción generales antes de resolver estas tarifas."
   },
-  "next": "Corregir el desbordamiento de Full Day en fuente FR y repetir QA a 390 y 1440 px; confirmar páginas/JSON-LD y formulario. Obtener el mapeo Git real del document root y portar tarifas contra las ocho fuentes actuales ES/PT-BR/EN/FR antes de publicación. No traducir ni publicar otros lotes hasta cerrar la tarifa.",
+  "next": "Completar una traducción FR editorialmente íntegra y corregir el enlace interno usando solo un destino FR existente; repetir QA 340/390/1440, precios, JSON-LD y formulario sin enviar WhatsApp. En paralelo, portar las tarifas a las fuentes actuales ES/PT-BR cuando se identifique y verifique un mecanismo Git de raíz. Mantener producción intacta hasta tener las cuatro versiones QA-pasadas; no empezar lotes de traducción generales antes de resolver estas tarifas.",
   "root_deploy_blocker": "No verified root Git mapping; ES candidate branch remains divergent/stale; FR candidate has accurate text but Cristo JSON-LD and interactive QA incomplete. No safe consistent four-language deployment.",
   "pr32_recovery": {
     "branch": "integration/fr-guia-20261113",
@@ -422,7 +422,7 @@
   "urgent_tariffs": {
     "priority": "P0",
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 19:36:22 UTC",
+    "checked_at_utc": "2026-12-02 20:35:31 UTC",
     "control_head_before": "7572daff44a093c1b7bb949ebee57cca22133172",
     "production_root_ref": "revision/rendimiento-traducciones-81a904c",
     "production_root_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
@@ -453,12 +453,13 @@
     },
     "tariff_branch_fr": {
       "ref": "fix/tarifas-tours-diciembre-20261202-fr",
-      "head": "e912983bafbc640d472b5d37e3b13e4d74e4ffa0",
+      "head": "24760a77b6d13c4c346aae306b81816d927c76c9",
       "commits": [
         "3aa0701aa48c461c3894bea106ed48bff4abe1a4",
-        "e912983bafbc640d472b5d37e3b13e4d74e4ffa0"
+        "e912983bafbc640d472b5d37e3b13e4d74e4ffa0",
+        "24760a77b6d13c4c346aae306b81816d927c76c9"
       ],
-      "status": "isolated two-page FR patch; staged only"
+      "status": "corrected candidate staged only"
     },
     "tariff_qa": {
       "full_day_fr": {
@@ -467,7 +468,13 @@
         "images_preserved": true,
         "form_preserved": true,
         "canonical_hreflang_robots_preserved": true,
-        "remaining_issue": "Staging at viewport 340px has document width 519px/body 520px (horizontal overflow); 390 and 1440 not checked. No production deployment."
+        "remaining_issue": "mixed Spanish labels/internal ES link; 390/1440 and HTTP numeric unverified",
+        "responsive_340": {
+          "viewport": 340,
+          "document": 337,
+          "status": "pass"
+        },
+        "images_loaded": "9/9"
       },
       "cristo_city_fr": {
         "old_live_amounts": "R$250 with lunch / R$230 without lunch",
@@ -475,10 +482,15 @@
         "images_preserved": true,
         "form_preserved": true,
         "canonical_hreflang_robots_preserved": true,
-        "remaining_issue": "340px passed; 1440px and full lazy-image checks not complete. No production deployment."
+        "remaining_issue": "390/1440, all lazy images and interaction QA incomplete",
+        "responsive_340": {
+          "viewport": 340,
+          "document": 337,
+          "status": "pass"
+        }
       },
       "live_http_visual": "current live FR Full Day still shows R$430; browser lang=fr, robots=index,follow, viewport 340px/document 337px no horizontal overflow",
-      "remaining_qa": "candidate FR interactive script syntax and full responsive/dynamic QA not completed; no candidate deployed"
+      "remaining_qa": "Both FR routes require editorial language/link correction; all ES/PT-BR/EN routes need safe current-source patches and verified incremental Git-to-root deployment before any release."
     },
     "carioc_ia_pause": {
       "requested": "temporary reversible pause; preserve source and configuration",
@@ -518,14 +530,16 @@
     },
     "staging_preview": {
       "branch": "qa/fr-tarifas-preview-20261202",
-      "head": "dab74149c1e0fd769598153cc97f7b7181daf7d6",
+      "head": "97811790c05f8e9c6ec0c9caf6b12ef4b2861fcc",
       "directory": "fr-qa-tarifas-preview-20261202",
       "routes": [
         "/experiencias/full-day-rio/",
         "/experiencias/cristo-city-tour/"
       ],
       "count": 2,
-      "robots": "noindex,follow"
+      "robots": "noindex,follow",
+      "deployment_success": true,
+      "visual_qa": "Full Day 340px no overflow; 9/9 imgs loaded; visible mixed Spanish copy and ES internal link remain."
     }
   },
   "staging_blocker": {
@@ -544,6 +558,12 @@
     ],
     "router_live": "assets/js/locale-routing.js at Hostinger blob length 2338; routeParts only matches ^/(pt|en|fr)(/|$); hasLocaleRoutes requires data-ec-locale-routes=true",
     "result": "nested staging path is not detected as FR, locale bootstrap and dynamic page scripts are removed; this explains Spanish shared UI and blank dynamic sections in prior stage QA",
-    "workspace_blocker": "workspace has no repository checkout or production dist, so branch generator cannot be safely patched and executed end-to-end here"
+    "workspace_blocker": "workspace has no repository checkout or production dist, so branch generator cannot be safely patched and executed end-to-end here",
+    "checked_at_utc": "2026-12-02 20:35:31 UTC",
+    "branch_head": "91ef628c144c9bd3f7891e8e21bd4dae65750ad5",
+    "status": "known nested staging builder limitation unchanged; current tariff staging bypasses generic builder and uses direct FR candidate",
+    "tariff_preview_commit": "97811790c05f8e9c6ec0c9caf6b12ef4b2861fcc",
+    "root_git_mapping": "no verified root-target mapping among 43 Hostinger repos",
+    "next": "Completar una traducción FR editorialmente íntegra y corregir el enlace interno usando solo un destino FR existente; repetir QA 340/390/1440, precios, JSON-LD y formulario sin enviar WhatsApp. En paralelo, portar las tarifas a las fuentes actuales ES/PT-BR cuando se identifique y verifique un mecanismo Git de raíz. Mantener producción intacta hasta tener las cuatro versiones QA-pasadas; no empezar lotes de traducción generales antes de resolver estas tarifas."
   }
 }
