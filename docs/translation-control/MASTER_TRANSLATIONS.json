@@ -18865,8 +18865,8 @@
   "last_run": {
     "status": "FR tariff candidate corrected and staged; PR32 nested-prefix builder repaired in Git, not executed; zero production URLs published",
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 21:57:07 UTC",
-    "delta_since_previous": "Two FR tariff pages are now corrected in a candidate and isolated Hostinger staging. Generic preview builder/test received commits on the existing PR32 branch for nested /fr routing, script preservation, stage noindex, local URL prefixing and temporary assistant suppression. No production ref changed.",
+    "checked_at_utc": "2026-12-02 22:02:18 UTC",
+    "delta_since_previous": "Two FR tariff pages are now corrected in a candidate and isolated Hostinger staging. Generic preview builder/test received commits on the existing PR32 branch for nested /fr routing, script preservation, stage noindex, local URL prefixing and temporary assistant suppression. No production ref changed. Corrección documental: la candidata FR ya no conserva los textos editoriales en español señalados en el registro anterior; solo mantiene un enlace ES explícitamente marcado por falta de equivalente FR.",
     "current_heads": {
       "control_before": "206eeb3c9f1a472fa3099a6cd396353972020dda",
       "root": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
@@ -18883,8 +18883,8 @@
     "translation_routes_published": 0,
     "batch30_met": false,
     "gsc": "not checked",
-    "blocker": "Las 8 páginas de tarifas comprobadas en Hostinger siguen antiguas. El auto-deploy Git de raíz ejecuta npm run build y sincroniza public_html globalmente, por lo que no se usó. En Git root ES los HTML difieren del vivo y PT/EN no tienen archivo en esa ref. No se encontró ni ejecutó un despliegue incremental seguro de raíz. La candidata FR y su staging están actualizados pero no superan QA visual/HTTP final; no publicar.",
-    "next": "Primero: ejecutar el builder PR32 con la dist de origen exacta, --url-prefix /fr-qa-tarifas-preview-20261202, y correr scripts/test_fr_preview.mjs con anchos 1440/390 y ese prefijo; revisar que no cargue Carioc-IA y sí formularios/mapas/medios. Este parche aún no se ejecutó ni desplegó. En paralelo, identificar fuente Git actual y mecanismo Hostinger incremental por archivo para ES/PT/EN; nunca usar el build global. Después continuar publicando tarifas validadas antes de traducciones generales."
+    "blocker": "Las 8 páginas de producción aún muestran las tarifas anteriores. La candidata FR sí quedó corregida en contenido (el enlace de guía solo ES está etiquetado explícitamente lang=es/hreflang=es porque no existe ruta FR equivalente), pero sigue en noindex hasta QA responsive/HTTP/dinámica final. Para ES/PT/EN, la rama raíz no coincide con Hostinger y no contiene las cuatro páginas; su auto-deploy ejecuta build/sync global, por lo que no se puede publicar de forma segura aún.",
+    "next": "QA restante del candidato FR: anchos 390/1440, HTTP numérico, carga lazy de las 7 imágenes de Cristo City y comportamiento final del formulario/CTA sin enviar WhatsApp. Para el conjunto de 8, recuperar las fuentes ES/PT/EN exactas y habilitar un despliegue Git incremental probado. Después, resolver mecanismo raíz Git incremental antes de publicar tarifas ES/PT-BR/EN."
   },
   "next": "Primero: ejecutar el builder PR32 con la dist de origen exacta, --url-prefix /fr-qa-tarifas-preview-20261202, y correr scripts/test_fr_preview.mjs con anchos 1440/390 y ese prefijo; revisar que no cargue Carioc-IA y sí formularios/mapas/medios. Este parche aún no se ejecutó ni desplegó. En paralelo, identificar fuente Git actual y mecanismo Hostinger incremental por archivo para ES/PT/EN; nunca usar el build global. Después continuar publicando tarifas validadas antes de traducciones generales.",
   "pr32_recovery": {
@@ -18979,9 +18979,9 @@
         "http_numeric": "not captured",
         "images_loaded": "9/9",
         "visible_editorial_issues": [
-          "Spanish product label/attraction title remains in visible UI",
-          "internal guide link points to /atracciones/cristo-redentor/; no FR counterpart found in current FR sitemap"
-        ]
+          "El enlace a guía solo existe en español y está etiquetado lang=es/hreflang=es; no hay ruta FR equivalente en sitemap."
+        ],
+        "remaining_qa": "QA restante del candidato FR: anchos 390/1440, HTTP numérico, carga lazy de las 7 imágenes de Cristo City y comportamiento final del formulario/CTA sin enviar WhatsApp. Para el conjunto de 8, recuperar las fuentes ES/PT/EN exactas y habilitar un despliegue Git incremental probado."
       },
       "cristo_city_fr": {
         "old_live_amounts": "R$250 with lunch / R$230 without lunch",
@@ -18999,7 +18999,11 @@
         "responsive_390": "not checked",
         "responsive_1440": "not checked",
         "http_numeric": "not captured",
-        "images_loaded": "2/7 observed before final scroll check on Full Day only; not rechecked on Cristo page"
+        "images_loaded": "2/7 observed before final scroll check on Full Day only; not rechecked on Cristo page",
+        "visible_editorial_issues": [
+          "El enlace a guía solo existe en español y está etiquetado lang=es/hreflang=es; no hay ruta FR equivalente en sitemap."
+        ],
+        "remaining_qa": "QA restante del candidato FR: anchos 390/1440, HTTP numérico, carga lazy de las 7 imágenes de Cristo City y comportamiento final del formulario/CTA sin enviar WhatsApp. Para el conjunto de 8, recuperar las fuentes ES/PT/EN exactas y habilitar un despliegue Git incremental probado."
       },
       "stage": {
         "branch": "qa/fr-tarifas-preview-20261202",
@@ -19027,7 +19031,7 @@
       "status": "not deployed; root mapping unavailable",
       "safety": "do not deploy root; preserve reversible lazy-load change and UI removal patch on branch"
     },
-    "blocker": "Las 8 páginas publicadas aún tienen tarifas antiguas. Hostinger root usa build global/sync (prohibido); Git root ES no coincide con Hostinger (Full Day 20,711 vs 40,905 chars; Cristo City 10,580 vs 31,483), y los path PT/EN no existen en rama root consultada. Solo FR tiene Git mapeado a /fr y la candidata no supera QA editorial completa. Sin método Git incremental y fuentes actuales coherentes no es seguro publicar.",
+    "blocker": "Las 8 páginas de producción aún muestran las tarifas anteriores. La candidata FR sí quedó corregida en contenido (el enlace de guía solo ES está etiquetado explícitamente lang=es/hreflang=es porque no existe ruta FR equivalente), pero sigue en noindex hasta QA responsive/HTTP/dinámica final. Para ES/PT/EN, la rama raíz no coincide con Hostinger y no contiene las cuatro páginas; su auto-deploy ejecuta build/sync global, por lo que no se puede publicar de forma segura aún.",
     "next": "Las 8 páginas vigentes de tarifas se leyeron en Hostinger: ninguna está actualizada. No desplegar hasta conseguir una publicación Git de Hostinger que afecte solo esos archivos, sin npm run build global/public_html. La raíz sí tiene auto-deploy desde revisión/rendimiento-traducciones-81a904c, pero el pipeline vuelve a generar/sincronizar 3.612 HTML y está prohibido. FR mantiene la discrepancia editorial conocida y no ha pasado QA completa. Siguiente: documentar/usar un mecanismo incremental per-file aprobado por Hostinger; actualizar las 8 fuentes contra contenido real, probar en staging noindex con QA funcional/diseño y recién entonces publicar; no abrir lotes generales antes de cerrar la prioridad tarifaria.",
     "root_deploy_pipeline": {
       "build": "npm run build -> node scripts/build_multilingual.mjs",
@@ -19142,12 +19146,12 @@
       "fr_candidate_commit": "12e4d36d62b70f0596fd6df2c93b54c0f19a8dcc",
       "staging_commit": "1ffa8783a00d29822caaf9ae57d8372667acee4c",
       "candidate_prices": "Full Day 440 until 2026-12-21 inclusive, then 470; Cristo + City Tour 255 until 2026-12-21 inclusive, then 300; lunch included",
-      "qa": "Static/readback QA only. 9 Full Day images and 7 Cristo images, current forms/scripts retained; noindex/googlebot noindex and canonical checked in isolated Hostinger files. HTTP numeric and current responsive/browser final QA not verified.",
+      "qa": "Contenido de tarifas/almuerzo y textos visibles FR corregidos en candidate; el fallback enlaza a ES con lang=es/hreflang=es. Ambos HTML y JSON-LD estáticos muestran las tarifas nuevas, noindex y canonical FR. Falta QA responsive 390/1440, HTTP numérico y comprobar dinámicos/imagenes finales; en consecuencia no se publica.",
       "live_status": "All eight live routes still old per 2026-12-02 21:32:40 UTC reconciliation.",
       "production_changed": false,
       "tariff_urls_published": 0,
       "gsc": "not checked",
-      "blocker": "Las 8 páginas de tarifas comprobadas en Hostinger siguen antiguas. El auto-deploy Git de raíz ejecuta npm run build y sincroniza public_html globalmente, por lo que no se usó. En Git root ES los HTML difieren del vivo y PT/EN no tienen archivo en esa ref. No se encontró ni ejecutó un despliegue incremental seguro de raíz. La candidata FR y su staging están actualizados pero no superan QA visual/HTTP final; no publicar."
+      "blocker": "Las 8 páginas de producción aún muestran las tarifas anteriores. La candidata FR sí quedó corregida en contenido (el enlace de guía solo ES está etiquetado explícitamente lang=es/hreflang=es porque no existe ruta FR equivalente), pero sigue en noindex hasta QA responsive/HTTP/dinámica final. Para ES/PT/EN, la rama raíz no coincide con Hostinger y no contiene las cuatro páginas; su auto-deploy ejecuta build/sync global, por lo que no se puede publicar de forma segura aún."
     }
   },
   "staging_recovery_checkpoint": {
