@@ -18844,15 +18844,15 @@
   },
   "last_run": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T01:54:00Z",
+    "checked_at_utc": "2026-12-02T02:22:47Z",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "control_only": true,
     "new_pages_published": 0,
     "fr_sitemap_routes": 175,
     "fr_sitemap_denominator": 1196,
     "fr_sitemap_presence_percent": 14.63,
     "gsc": "not checked",
-    "note": "No new route passed full QA. PR130 was closed unmerged. Existing FR sitemap count is presence only; not translation completeness or Google indexation. The hourly master automation was re-enabled with a minimum target of 30 completed routes per batch and no QA bypass."
+    "batch_target": 30,
+    "note": "Reopened PR35 changed-file inventory: 50 FR restaurant dictionaries exist, but no 30-route current-source/hash and runtime QA batch has yet been proven. No production edit or candidate page counted."
   },
   "next": "Continue with /gastronomia/iraja-redux/ using its saved current-source memory (61 pairs; source hash verified). Check live source, branch/PR overlap and sitemap before preparing. PR130 remains draft/noindex and must not merge until canonical /fr runtime, shared UI, assets/map/form and 390/1440 QA pass."
 }
