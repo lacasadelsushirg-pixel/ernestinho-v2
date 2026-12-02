@@ -4480,18 +4480,18 @@
   ],
   "execution_note": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 20:35:31 UTC",
+    "checked_at_utc": "2026-12-02 20:39:48 UTC",
     "status": "FR two-page tariff correction staged, still blocked from publication.",
     "translation_pairs_added": 0,
     "translation_routes_published": 0,
     "source_reuse": "No translation pairs added; existing translations unaffected.",
     "qa": "Full Day stage: lang=fr, noindex/follow, production-FR canonical, assistant absent, 9/9 images loaded, 340px document width337; editorial QA fails for Spanish labels/link. Cristo City Tour 340px no overflow; full lazy images and wider widths not rechecked.",
-    "blocker": "La corrección FR ya elimina el fragmento de código y pasa el ancho móvil de 340 px (documento 337 px); cargan 9/9 imágenes. Aún no es publicable: quedan textos/etiquetas en español y un enlace interno /atracciones/cristo-redentor/ sin equivalente encontrado en el sitemap FR; 390/1440 px y HTTP numérico no verificados; las versiones ES/PT-BR/EN no están listas en un destino Git de raíz seguro.",
-    "next": "Completar una traducción FR editorialmente íntegra y corregir el enlace interno usando solo un destino FR existente; repetir QA 340/390/1440, precios, JSON-LD y formulario sin enviar WhatsApp. En paralelo, portar las tarifas a las fuentes actuales ES/PT-BR cuando se identifique y verifique un mecanismo Git de raíz. Mantener producción intacta hasta tener las cuatro versiones QA-pasadas; no empezar lotes de traducción generales antes de resolver estas tarifas."
+    "blocker": "Hostinger sí tiene auto-despliegue Git para revisión/rendimiento-traducciones-81a904c en la raíz (directorio vacío), pero el pipeline corre npm run build y sincroniza todo public_html con 3.612 HTML; aunque declara renderizar 0 rutas en este build, es un flujo global prohibido. No usarlo para esta publicación. El mapeo FR sí existe y solo cubre /fr. FR candidate still fails editorial language/link QA.",
+    "next": "Completar una versión francesa editorialmente íntegra y sustituir el enlace ES solo si existe un equivalente FR en sitemap (actualmente no hay página FR del guía Cristo); revisar 390/1440, JSON-LD y formulario. Para ES/PT/EN, determinar un flujo Git Hostinger que publique únicamente los archivos de tarifas sin ejecutar el build/sync global; mientras no exista, no desplegar. Después publicar las ocho URLs juntas solo tras QA de cuatro idiomas y verificar HTTP, canonical, hreflang, robots y sitemap."
   },
   "last_delta": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 20:35:31 UTC",
+    "checked_at_utc": "2026-12-02 20:39:48 UTC",
     "new_translation_entries": 0,
     "new_routes_published": 0,
     "source_hash_checks": 0,
@@ -4501,7 +4501,7 @@
       "24760a77b6d13c4c346aae306b81816d927c76c9",
       "97811790c05f8e9c6ec0c9caf6b12ef4b2861fcc"
     ],
-    "notes": "Targeted FR tariff correction only: removed stray code after closing HTML, fixed 340px horizontal overflow from 519–520 to 337px, and verified 9/9 images on Full Day. No new translation-memory pairs. Mixed Spanish visible text and an unlocalized internal link still fail editorial QA; no publication."
+    "notes": "No translation pairs/pages added. Candidate FR fix remains staged, not public. Hostinger read-only deployment inspection confirms root auto-deploy uses global npm build and syncs dist/public_html; this violates the no-global-build instruction. No root production deploy."
   },
   "owner_pause_checkpoint": {
     "date": "2026-12-02",
