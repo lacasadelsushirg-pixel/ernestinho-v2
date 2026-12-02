@@ -1954,15 +1954,17 @@
   "updated": "2026-12-02",
   "last_run": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T02:22:47Z",
+    "checked_at_utc": "2026-12-02T03:22:00Z",
     "production_head": "4126658edd859d5fc67d0b502f585f8a6dcdbb30",
-    "status": "No deployment; PR35 dictionary inventory recovered",
+    "status": "No deploy; PR35 inventory compared with live FR sitemap",
     "production_changed": false,
-    "fr_restaurant_dictionaries_found": 50,
-    "current_source_matches_checked": 0,
     "new_public_urls": 0,
+    "pr35_dictionary_files": 55,
+    "pr35_routes_already_listed": 47,
+    "pr35_missing_routes": 8,
+    "current_source_hash_matches_checked": 0,
     "batch_target": 30,
-    "note": "Dictionaries are source assets only. No page completed QA or was published. FR sitemap remains 175/1196 presence; Google indexation not checked."
+    "gsc": "not checked"
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -1982,7 +1984,7 @@
     "recovered_dictionary_pairs_this_run": 0,
     "source_routes_reconciled_this_run": 1,
     "production_changed": false,
-    "note": "Recovered evidence that PR35 contains 50 dictionaries. No current-source alignment or page QA was performed; no page counted. Next work is a grouped hash-match and 30-route QA batch.",
+    "note": "55 PR35 dictionaries; 47 correspond to routes already in FR sitemap and 8 routes are absent. This does not establish translation completeness. No source/hash or runtime checks completed for the eight; no publication.",
     "fr_sitemap_urls": 175,
     "fr_sitemap_denominator": 1196,
     "fr_sitemap_presence_percent": 14.63,
@@ -1993,7 +1995,10 @@
     "reused_translation_pairs_this_run": 47,
     "pr130": "closed_unmerged",
     "pr35_fr_dictionaries_recovered_this_run": 50,
-    "current_source_matches_checked_this_run": 0
+    "current_source_matches_checked_this_run": 0,
+    "pr35_dictionary_files": 55,
+    "pr35_routes_already_listed": 47,
+    "pr35_missing_routes": 8
   },
-  "next": "Hash-check PR35 dictionaries against current Hostinger pages and batch the fully matched candidates; do not open one-page drafts."
+  "next": "Verify current Hostinger source/assets for the eight missing PR35 restaurant routes; continue with PR32 previews and other independent saved dictionaries to fill batch 30. No one-page PR."
 }
