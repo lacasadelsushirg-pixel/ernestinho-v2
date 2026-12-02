@@ -2398,15 +2398,88 @@
       "production_changed": false,
       "gsc": "not checked",
       "blocker": "Las 8 páginas de tarifas comprobadas en Hostinger siguen antiguas. El auto-deploy Git de raíz ejecuta npm run build y sincroniza public_html globalmente, por lo que no se usó. En Git root ES los HTML difieren del vivo y PT/EN no tienen archivo en esa ref. No se encontró ni ejecutó un despliegue incremental seguro de raíz. La candidata FR y su staging están actualizados pero no superan QA visual/HTTP final; no publicar."
+    },
+    {
+      "event": "2026-12-02-tariff-live-recheck-fr-browser-and-smoke-tests",
+      "date": "2026-12-02",
+      "checked_at_utc": "2026-12-02 22:41:16 UTC",
+      "control_branch": "work/translation-control-master",
+      "tariff_live_files_rechecked": 8,
+      "live_old_prices": {
+        "full_day": "R$430",
+        "cristo_city": "R$230 without lunch / R$250 with lunch"
+      },
+      "fr_candidate_commit": "12e4d36d62b70f0596fd6df2c93b54c0f19a8dcc",
+      "staging_branch": "qa/fr-tarifas-preview-20261202",
+      "staging_commit": "1ffa8783a00d29822caaf9ae57d8372667acee4c",
+      "staging_urls": [
+        "https://www.ernestinhocarioca.com.br/fr-qa-tarifas-preview-20261202/experiencias/full-day-rio/",
+        "https://www.ernestinhocarioca.com.br/fr-qa-tarifas-preview-20261202/experiencias/cristo-city-tour/"
+      ],
+      "staging_qa": {
+        "full_day_fr": {
+          "rates": "440 through 2026-12-21 inclusive; 470 from 2026-12-22; lunch included",
+          "lang": "fr",
+          "robots": "noindex,follow",
+          "canonical": "production FR route",
+          "assistant_absent": true,
+          "viewport_width": 340,
+          "document_width": 337,
+          "horizontal_overflow": false,
+          "images": "9/9 including buffet image",
+          "date_script": "read-only source logic reviewed; no submission",
+          "numeric_http": "not captured",
+          "responsive_390": false,
+          "responsive_1440": false
+        },
+        "cristo_city_fr": {
+          "rates": "255 through 2026-12-21 inclusive; 300 from 2026-12-22; lunch included; no no-lunch choice",
+          "lang": "fr",
+          "robots": "noindex,follow",
+          "canonical": "production FR route",
+          "assistant_absent": true,
+          "viewport_width": 340,
+          "document_width": 337,
+          "horizontal_overflow": false,
+          "images": "2/7 loaded; five lazy images remain unverified",
+          "cta": "both periods visible; not clicked",
+          "numeric_http": "not captured",
+          "responsive_390": false,
+          "responsive_1440": false
+        }
+      },
+      "smoke_tests": {
+        "python": "pass: preview path rewriting, srcset rewriting, nested-stage router source patch, Carioc-IA removed in staging while other imports remain",
+        "node": "pass: nested /fr recognition, localized paths, canonical and OG URL stripping of staging prefix, lang=fr, asset paths retained",
+        "playwright": "blocked: Chromium wrapper at /usr/bin/chromium references missing /usr/lib/chromium/chromium",
+        "actual_builder_dist": "not run"
+      },
+      "hostinger_root_current": {
+        "git_auto_deploy": true,
+        "branch": "revision/rendimiento-traducciones-81a904c",
+        "directory": "document root",
+        "latest_build_commit": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
+        "build": "npm run build; scripts/build_multilingual.mjs",
+        "output": "3612 HTML, sitemap 3588 locs, sync to public_html",
+        "per_file_git_deployment_verified": false
+      },
+      "new_public_urls": 0,
+      "new_indexable_urls": 0,
+      "translation_routes_published": 0,
+      "batch30_met": false,
+      "production_changed": false,
+      "gsc": "not checked",
+      "blocker": "Tarifas obsoletas en las ocho URLs públicas. La raíz auto-despliega un build/sync global prohibido; fuentes ES no coinciden con Hostinger y rutas PT/EN faltan en la ref examinada. El staging FR sigue noindex y QA incompleta (HTTP numérico, 390/1440 y cinco imágenes lazy de Cristo City).",
+      "next": "P0: identificar una vía Git de Hostinger que actualice solo las ocho rutas sin npm run build ni sincronizar public_html entero; recuperar las fuentes exactas ES/PT-BR/EN y no usar la rama ES divergente. Completar QA FR de 390/1440, HTTP y galería lazy; luego preparar y verificar los ocho archivos. Mantener Carioc-IA pausado solo cuando una modificación reversible coincidente con producción pueda desplegarse con seguridad."
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
   "rules": "Append actual URLs, commit, timestamp, HTTP and QA evidence, deployment outcome, counts and blockers. Never mark indexed without GSC evidence.",
   "updated": "2026-12-02",
   "last_run": {
-    "status": "FR tariff candidate and isolated stage ready; no production publication; existing PR32 builder patch not run",
+    "status": "Two FR tariff staging pages visually reviewed; 0 live tariff changes",
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 21:57:07 UTC",
+    "checked_at_utc": "2026-12-02 22:41:16 UTC",
     "tariff_urls_checked": 8,
     "tariff_urls_published": 0,
     "candidate_pages": 2,
@@ -2417,18 +2490,14 @@
     "production_changed": false,
     "gsc": "not checked",
     "pr32_patch_commit": "48acdee3c1abcd51535e2746d36ffb3fe3db5094",
-    "builder_test": "not run",
-    "blocker": "Las 8 páginas de tarifas comprobadas en Hostinger siguen antiguas. El auto-deploy Git de raíz ejecuta npm run build y sincroniza public_html globalmente, por lo que no se usó. En Git root ES los HTML difieren del vivo y PT/EN no tienen archivo en esa ref. No se encontró ni ejecutó un despliegue incremental seguro de raíz. La candidata FR y su staging están actualizados pero no superan QA visual/HTTP final; no publicar.",
-    "next": "Primero: ejecutar el builder PR32 con la dist de origen exacta, --url-prefix /fr-qa-tarifas-preview-20261202, y correr scripts/test_fr_preview.mjs con anchos 1440/390 y ese prefijo; revisar que no cargue Carioc-IA y sí formularios/mapas/medios. Este parche aún no se ejecutó ni desplegó. En paralelo, identificar fuente Git actual y mecanismo Hostinger incremental por archivo para ES/PT/EN; nunca usar el build global. Después continuar publicando tarifas validadas antes de traducciones generales."
+    "targeted_smoke_tests": "Python and Node passed; full Playwright blocked by missing Chromium binary",
+    "blocker": "Tarifas obsoletas en las ocho URLs públicas. La raíz auto-despliega un build/sync global prohibido; fuentes ES no coinciden con Hostinger y rutas PT/EN faltan en la ref examinada. El staging FR sigue noindex y QA incompleta (HTTP numérico, 390/1440 y cinco imágenes lazy de Cristo City).",
+    "next": "P0: identificar una vía Git de Hostinger que actualice solo las ocho rutas sin npm run build ni sincronizar public_html entero; recuperar las fuentes exactas ES/PT-BR/EN y no usar la rama ES divergente. Completar QA FR de 390/1440, HTTP y galería lazy; luego preparar y verificar los ocho archivos. Mantener Carioc-IA pausado solo cuando una modificación reversible coincidente con producción pueda desplegarse con seguridad."
   },
   "counts": {
-    "route_denominator_verified": 1196,
-    "root_sitemap": {
-      "es": 1196,
-      "pt_BR": 1196,
-      "en": 1196
-    },
-    "fr_sitemap": 175,
+    "route_denominator_verified": false,
+    "root_sitemap": null,
+    "fr_sitemap": null,
     "fr_sitemap_coverage_percent": 14.63,
     "google_indexed": null,
     "new_public_urls_this_run": 0,
@@ -2439,13 +2508,13 @@
     "recovered_dictionary_pairs_this_run": 0,
     "source_routes_reconciled_this_run": 0,
     "production_changed": false,
-    "note": "Two FR tariff candidate pages are prepared/staged but are not published/indexable. All eight live pages still have old prices. Builder patch is committed to PR32 but no local/browser test or generic preview deploy occurred.",
+    "note": "Sitemap inventory was not refreshed in this run; historical 1196 denominator is unverified. Two existing FR tariff staging candidates are noindex and unpublished.",
     "fr_sitemap_urls": 175,
-    "fr_sitemap_denominator": 1196,
-    "fr_sitemap_presence_percent": 14.63,
+    "fr_sitemap_denominator": null,
+    "fr_sitemap_presence_percent": null,
     "new_html_prepared_this_run": 0,
     "new_translation_pairs_this_run": 0,
-    "staging_previews_deployed_this_run": 2,
+    "staging_previews_deployed_this_run": 0,
     "gsc": "not checked",
     "reused_translation_pairs_this_run": 0,
     "pr130": "closed_unmerged",
@@ -2465,7 +2534,7 @@
     "tariff_candidate_pages_this_run": 2,
     "batch30_met": false
   },
-  "next": "Primero: ejecutar el builder PR32 con la dist de origen exacta, --url-prefix /fr-qa-tarifas-preview-20261202, y correr scripts/test_fr_preview.mjs con anchos 1440/390 y ese prefijo; revisar que no cargue Carioc-IA y sí formularios/mapas/medios. Este parche aún no se ejecutó ni desplegó. En paralelo, identificar fuente Git actual y mecanismo Hostinger incremental por archivo para ES/PT/EN; nunca usar el build global. Después continuar publicando tarifas validadas antes de traducciones generales.",
+  "next": "P0: identificar una vía Git de Hostinger que actualice solo las ocho rutas sin npm run build ni sincronizar public_html entero; recuperar las fuentes exactas ES/PT-BR/EN y no usar la rama ES divergente. Completar QA FR de 390/1440, HTTP y galería lazy; luego preparar y verificar los ocho archivos. Mantener Carioc-IA pausado solo cuando una modificación reversible coincidente con producción pueda desplegarse con seguridad.",
   "owner_pause_checkpoint": {
     "date": "2026-12-02",
     "decision": "Owner authorized temporary Carioc-IA suspension across ES/PT-BR/EN/FR; exclude assistant QA from publication gate until reactivation. Preserve all other QA and code.",
