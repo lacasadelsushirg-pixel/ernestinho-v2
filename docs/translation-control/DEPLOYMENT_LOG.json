@@ -2098,48 +2098,38 @@
         "workspace_blocker": "workspace has no repository checkout or production dist, so branch generator cannot be safely patched and executed end-to-end here"
       },
       "next": "Obtain/prepare current production source checkout and a staging mapping that presents /fr as a recognized locale; modify the builder to preserve required page scripts while using the reversible Carioc-IA-disabled state; run one route end-to-end. In parallel, update Cristo metadata on the FR tariff branch and port rates against current sources only after root deployment is safe."
+    },
+    {
+      "type": "no_delta_reconciliation",
+      "date": "2026-12-02",
+      "checked_at_utc": "2026-12-02 18:27:26 UTC",
+      "delta_since_previous": "No production HEAD, tariff branch, PR #32, or Hostinger Git mapping change detected.",
+      "root_deploy_mapping_verified": false,
+      "tariff_urls_published": 0,
+      "translation_routes_published": 0,
+      "batch30_met": false,
+      "production_changed": false,
+      "gsc": "not checked",
+      "blocker": "No verified root Git target; the known FR staging builder still drops dynamic scripts and fails locale detection beneath a nested prefix.",
+      "next": "Resume implementation only when a current production checkout/build is available for end-to-end staging QA."
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
   "rules": "Append actual URLs, commit, timestamp, HTTP and QA evidence, deployment outcome, counts and blockers. Never mark indexed without GSC evidence.",
   "updated": "2026-12-02",
   "last_run": {
-    "status": "No publication; stage builder/root mapping blockers confirmed",
+    "status": "No deployment; unchanged blockers",
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 17:32:05 UTC",
-    "control_head_before": "7572daff44a093c1b7bb949ebee57cca22133172",
-    "production_root_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
-    "production_fr_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "hostinger_git_repositories": 43,
-    "hostinger_root_git_mapping": "none verified",
-    "hostinger_fr_mapping": "release/fr-public-initial-20261115 -> /fr",
-    "live_head_changes_since_previous": false,
-    "tariff_urls_checked": 8,
+    "checked_at_utc": "2026-12-02 18:27:26 UTC",
+    "delta_since_previous": "No production HEAD, tariff branch, PR #32, or Hostinger Git mapping change detected.",
+    "root_deploy_mapping_verified": false,
     "tariff_urls_published": 0,
     "translation_routes_published": 0,
     "batch30_met": false,
     "production_changed": false,
     "gsc": "not checked",
-    "tariff_blocker": "No verified root Git mapping; ES candidate branch remains divergent/stale; FR candidate has accurate text but Cristo JSON-LD and interactive QA incomplete. No safe consistent four-language deployment.",
-    "staging": {
-      "pr": 32,
-      "branch": "integration/fr-guia-20261113",
-      "draft": true,
-      "head": "91ef628c144c9bd3f7891e8e21bd4dae65750ad5",
-      "script": "scripts/build_fr_preview.py",
-      "script_blob": "38babb9e16120413f395521d061f01b76805bc77",
-      "confirmed_code": [
-        "french_page removes data-ec-locale-routes",
-        "french_page removes .ec-cariocia markup",
-        "french_page drops every script except application/ld+json",
-        "build copies only scripts/fr-preview-browser.js as /assets/js/fr-preview.js",
-        "preview output contains /fr routes under a nested staging directory"
-      ],
-      "router_live": "assets/js/locale-routing.js at Hostinger blob length 2338; routeParts only matches ^/(pt|en|fr)(/|$); hasLocaleRoutes requires data-ec-locale-routes=true",
-      "result": "nested staging path is not detected as FR, locale bootstrap and dynamic page scripts are removed; this explains Spanish shared UI and blank dynamic sections in prior stage QA",
-      "workspace_blocker": "workspace has no repository checkout or production dist, so branch generator cannot be safely patched and executed end-to-end here"
-    },
-    "next": "Obtain/prepare current production source checkout and a staging mapping that presents /fr as a recognized locale; modify the builder to preserve required page scripts while using the reversible Carioc-IA-disabled state; run one route end-to-end. In parallel, update Cristo metadata on the FR tariff branch and port rates against current sources only after root deployment is safe."
+    "blocker": "No verified root Git target; the known FR staging builder still drops dynamic scripts and fails locale detection beneath a nested prefix.",
+    "next": "Resume implementation only when a current production checkout/build is available for end-to-end staging QA."
   },
   "counts": {
     "route_denominator_verified": 1196,
