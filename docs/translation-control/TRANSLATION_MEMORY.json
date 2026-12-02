@@ -4478,5 +4478,23 @@
       "next": "Recover/translate current source for at least 30 distinct routes and solve the FR renderer shared components/map/form/scripts; run full 390/1440 QA and production HTTP checks before publishing."
     }
   ],
-  "execution_note": "2026-12-02 03:39Z: control HEAD deb907222fb5b5e6ca4de8f78cf22083fa9ff584; production release HEAD 4126658edd859d5fc67d0b5023841316360bf8b3. PR32 has 162 distinct route manifests; 38 routes are already in /fr sitemap, 124 are absent. Changed-file list: 215 total, including 208 JSON and 0 HTML. Rehashed current Hostinger HTML for 129 manifest routes (33 Compras, 25 Consejos, 70 Cultura, 1 Transporte); 0/129 match old manifest source SHA, including all 124 sitemap-absent routes. No content pair certified/reused, no HTML or preview generated, and no production page published. Prior preview defect (Spanish shared UI, blank map) still blocks visual QA."
+  "execution_note": "2026-12-02 04:21Z: no source change since prior reconciliation. Avoided re-running the same 129 SHA checks; no translation pairs reused or newly certified. No production page created.",
+  "last_delta": {
+    "date": "2026-12-02",
+    "checked_at_utc": "2026-12-02T04:21:09Z",
+    "control_head_before": "612868c26cf0856ab52dcfae7b25af9b1c344923",
+    "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+    "production_changed": false,
+    "fr_sitemap_routes": 175,
+    "fr_sitemap_denominator": 1196,
+    "fr_presence_percent": 14.63,
+    "changes_since_previous_run": 0,
+    "source_hashes_rechecked": 0,
+    "reason": "HEADs unchanged; last run completed PR32 route inventory and 129 source-hash checks (0/129 match). Avoid repeating source audit.",
+    "new_pages_published": 0,
+    "html_generated": 0,
+    "pr_created": 0,
+    "gsc": "not checked",
+    "next": "Proceed only when a current-source translation/runtime QA path becomes available; do not publish from stale PR32 dictionaries."
+  }
 }
