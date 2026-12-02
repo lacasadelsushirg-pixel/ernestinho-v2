@@ -18864,7 +18864,7 @@
   },
   "last_run": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T16:45:22Z",
+    "checked_at_utc": "2026-12-02 17:32:05 UTC",
     "control_head_before": "7572daff44a093c1b7bb949ebee57cca22133172",
     "production_root_ref": "revision/rendimiento-traducciones-81a904c",
     "production_root_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
@@ -18989,7 +18989,7 @@
   },
   "urgent_tariff_checkpoint": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 16:45:21 UTC",
+    "checked_at_utc": "2026-12-02 17:32:05 UTC",
     "control_head_before": "d72594b1019e319aa7b3147ba7ffc3ad02188b47",
     "production_root_ref": "revision/rendimiento-traducciones-81a904c",
     "production_root_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
@@ -19055,7 +19055,7 @@
   },
   "staging_recovery_checkpoint": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T16:45:22Z",
+    "checked_at_utc": "2026-12-02 17:32:05 UTC",
     "control_head_before": "7572daff44a093c1b7bb949ebee57cca22133172",
     "production_root_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
     "production_fr_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
