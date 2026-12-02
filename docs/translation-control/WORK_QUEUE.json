@@ -372,38 +372,25 @@
   "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push.",
   "updated": "2026-12-02",
   "last_run": {
-    "event": "PR32 complete missing-route source hash reconciliation",
+    "event": "no source or deployment delta; resume prior blockers",
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T03:39:51Z",
-    "control_branch_head_before": "deb907222fb5b5e6ca4de8f78cf22083fa9ff584",
+    "checked_at_utc": "2026-12-02T04:21:09Z",
+    "control_head_before": "612868c26cf0856ab52dcfae7b25af9b1c344923",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "pr32": {
-      "branch": "integration/fr-guia-20261113",
-      "manifest_route_count": 162,
-      "already_in_fr_sitemap": 38,
-      "missing_from_fr_sitemap": 124,
-      "changed_files": 215,
-      "json_files": 208,
-      "html_files": 0,
-      "other_files": 7
-    },
-    "source_hash_audit": {
-      "checked": 129,
-      "matches": 0,
-      "drift": 129,
-      "absent_route_coverage": 124
-    },
-    "new_pages_published": 0,
     "production_changed": false,
-    "batch_target": 30,
-    "batch_target_met": false,
-    "qa_blockers": [
-      "129 source Git blob hashes differ from PR32 manifests; all 124 routes absent from the current FR sitemap are among these mismatches. Reconcile current content and reuse only strings individually confirmed.",
-      "PR32 contains dictionaries/scripts/docs, no HTML routes (208 JSON, 0 HTML among 215 files), and manifest statuses say staging/not integrated/not published.",
-      "Previous nested staging QA shows Spanish shared nav/CTA/footer/assistant and blank map; French runtime/visual QA remains blocked."
-    ]
+    "fr_sitemap_routes": 175,
+    "fr_sitemap_denominator": 1196,
+    "fr_presence_percent": 14.63,
+    "changes_since_previous_run": 0,
+    "source_hashes_rechecked": 0,
+    "reason": "HEADs unchanged; last run completed PR32 route inventory and 129 source-hash checks (0/129 match). Avoid repeating source audit.",
+    "new_pages_published": 0,
+    "html_generated": 0,
+    "pr_created": 0,
+    "gsc": "not checked",
+    "next": "Proceed only when a current-source translation/runtime QA path becomes available; do not publish from stale PR32 dictionaries."
   },
-  "next": "Recover/translate current source for at least 30 distinct routes and solve the FR renderer shared components/map/form/scripts; run full 390/1440 QA and production HTTP checks before publishing.",
+  "next": "Proceed only when a current-source translation/runtime QA path becomes available; do not publish from stale PR32 dictionaries.",
   "root_deploy_blocker": {
     "hostinger_live_chars": 52146,
     "github_ref": "revision/rendimiento-traducciones-81a904c",
