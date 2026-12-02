@@ -9,7 +9,7 @@ import re
 import shutil
 import subprocess
 import tempfile
-from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 
 from lxml import html
 
@@ -105,6 +105,49 @@ SHOPPING_ROUTES = (
 )
 ROUTES += CULTURE_ROUTES + PHOTO_ROUTES + SHOPPING_ROUTES
 RUNTIME = '/assets/js/fr-preview.js'
+
+
+def preview_url(prefix, path):
+    prefix = prefix.rstrip('/')
+    return prefix + ('/' if path == '/' else path) if prefix else path
+
+
+def mark_noindex(document):
+    head = document.find('head')
+    if head is None:
+        raise ValueError('Preview page has no head element')
+    for name in ('robots', 'googlebot'):
+        nodes = document.xpath(f'//head/meta[translate(@name, "ABCDEFGHIJKLMNOPQRSTUVWXYZ", "abcdefghijklmnopqrstuvwxyz")="{name}"]')
+        if nodes:
+            nodes[0].set('content', 'noindex,follow')
+            for duplicate in nodes[1:]:
+                duplicate.drop_tree()
+        else:
+            head.append(html.Element('meta', name=name, content='noindex,follow'))
+
+
+def remove_preview_assistant(document):
+    for element in document.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," ec-cariocia ")]'):
+        element.drop_tree()
+
+
+def rewrite_preview_urls(document, source_route, url_prefix):
+    if not url_prefix:
+        return
+    prefix = url_prefix.rstrip('/')
+    for element in document.iter():
+        for attribute in ('href', 'src', 'poster', 'action', 'data-src', 'data-lazy-src', 'data-original'):
+            raw = element.get(attribute)
+            if not raw:
+                continue
+            parts = urlsplit(raw)
+            if parts.scheme or parts.netloc or not parts.path or parts.path.startswith('//'):
+                continue
+            if parts.path == prefix or parts.path.startswith(prefix + '/'):
+                continue
+            resolved = urlsplit(urljoin('https://preview.invalid' + source_route, raw))
+            path = preview_url(prefix, resolved.path)
+            element.set(attribute, urlunsplit(('', '', path, resolved.query, resolved.fragment)))
 TRANSLATABLE = (
     '//title/text()|//body//text()[not(ancestor::script or ancestor::style or ancestor::svg or ancestor::template)]'
     '|//body//@alt|//body//@aria-label|//body//@title|//body//@placeholder'
@@ -127,22 +170,24 @@ def save_page(path, document):
     path.write_bytes(html.tostring(document, encoding='utf-8', doctype='<!doctype html>'))
 
 
-def french_link(route):
-    link = html.Element('a', href='/fr' + route, lang='fr')
+def french_link(route, url_prefix=''):
+    link = html.Element('a', href=preview_url(url_prefix, '/fr' + route), lang='fr')
     link.set('data-fr-preview-choice', '')
     link.text = '🇫🇷 Français'
     return link
 
 
-def add_selector(document, route, french=False):
-    document.set('data-fr-preview-href', '/fr' + route)
+def add_selector(document, route, french=False, url_prefix=''):
+    document.set('data-ec-locale-routes', 'true')
+    document.set('data-fr-preview-prefix', url_prefix.rstrip('/'))
+    document.set('data-fr-preview-href', preview_url(url_prefix, '/fr' + route))
     groups = (
         ('//*[@data-ec-desktop-language-group]', 'ec-desktop-language-choice'),
         ('//*[contains(concat(" ",normalize-space(@class)," ")," ec-mobile-language-row ")]', 'ec-language-choice'),
     )
     for selector, css_class in groups:
         group = document.xpath(selector)[0]
-        link = french_link(route)
+        link = french_link(route, url_prefix)
         link.set('data-desktop-language', 'FR')
         link.set('class', css_class + (' is-active' if french else ''))
         link.set('style', 'text-decoration:none;white-space:nowrap')
@@ -185,7 +230,7 @@ def translate_nodes(document, lookup, skip_ids=()):
             element.text = replacement
 
 
-def update_urls(document, route, lookup, routes):
+def update_urls(document, route, lookup, routes, url_prefix=''):
     canonical = ORIGIN + '/fr' + route
     document.xpath('//link[@rel="canonical"]')[0].set('href', canonical)
     for link in document.xpath('//head/link[@rel="alternate"][@hreflang]'):
@@ -214,8 +259,9 @@ def update_urls(document, route, lookup, routes):
         url = urlsplit(raw)
         if not url.scheme and not url.netloc and url.path.startswith('/'):
             if url.path in routes:
-                link.set('href', urlunsplit(url._replace(path='/fr' + url.path)))
+                link.set('href', preview_url(url_prefix, '/fr' + url.path))
             elif url.path.endswith('/'):
+                link.set('href', preview_url(url_prefix, url.path))
                 link.set('title', 'Cette page est disponible en espagnol.')
         if url.netloc == 'wa.me' and dict(parse_qsl(url.query)).get('text'):
             link.set('href', urlunsplit(url._replace(query=urlencode({
@@ -466,17 +512,17 @@ def pin_script_locale(document, route, locale):
         raise ValueError(f'{route}: expected a locale initializer, found {replacements}')
 
 
-def french_page(source, route, copybook, routes=ROUTES):
+def french_page(source, route, copybook, routes=ROUTES, url_prefix=''):
     document = copy.deepcopy(source)
     document.set('lang', 'fr')
-    document.attrib.pop('data-ec-locale-routes', None)
+    document.set('data-ec-locale-routes', 'true')
+    document.set('data-fr-preview-prefix', url_prefix.rstrip('/'))
     document.set('data-fr-preview', '')
     # The existing assistant cannot respond in French yet. Keep an explicit
     # route to the Spanish service while retaining the French WhatsApp option.
     for element in document.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," ec-cariocia ")]'):
         element.drop_tree()
-    for script in document.xpath('//script[not(@type="application/ld+json")]'):
-        script.drop_tree()
+    remove_preview_assistant(document)
     for element in document.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," lang-switcher ")]'):
         element.drop_tree()
     missing = set()
@@ -518,18 +564,15 @@ def french_page(source, route, copybook, routes=ROUTES):
     if route == PORTUGUESE_ROUTE:
         document.xpath('//*[@data-portugues-app]')[0].set('data-data-url', '/assets/data/fr-portugues-preview.json')
         document.find('body').append(html.Element('script', type='module', src='/assets/js/fr-portugues-preview.js'))
-    update_urls(document, route, lookup, routes)
+    update_urls(document, route, lookup, routes, url_prefix)
     if missing:
         raise ValueError(f'{route}: missing French copy for {sorted(missing)!r}')
-    add_selector(document, route, french=True)
+    mark_noindex(document)
+    add_selector(document, route, french=True, url_prefix=url_prefix)
     if route in CULTURE_ROUTES:
         style = html.Element('style')
         style.text = '@media(max-width:760px){html[lang=fr] main h1,html[lang=fr] .culture-copy{overflow-wrap:anywhere}html[lang=fr] .culture-copy{min-width:0}}'
         document.find('head').append(style)
-    fallback = html.Element('a', href='/quiero/', title='Cette page est disponible en espagnol.')
-    fallback.text = 'Assistant Ernestinho en espagnol'
-    footer = document.xpath('//footer')
-    (footer[-1] if footer else document.find('body')).append(fallback)
     return document
 
 
@@ -552,7 +595,72 @@ def section_copybooks(routes, section):
     return books
 
 
-def build(source, destination, routes=ROUTES):
+def stage_site_runtime(output, url_prefix):
+    router_path = output / 'assets/js/locale-routing.js'
+    site_path = output / 'assets/js/site.js'
+    if not router_path.is_file() or not site_path.is_file():
+        raise ValueError('Staging source is missing site.js or locale-routing.js')
+    router = router_path.read_text()
+    old_route = """export function routeParts(pathname = location.pathname) {
+  const match = pathname.match(/^\\/(pt|en)(?=\\/|$)/i);
+  return { language: match ? match[1].toUpperCase() : 'ES', path: match ? pathname.slice(match[0].length) || '/' : pathname };
+}
+export function localizedPath(pathname, language) {
+  const {path} = routeParts(pathname);
+  return language === 'PT' ? '/pt' + path : language === 'EN' ? '/en' + path : path;
+}
+export function hasLocaleRoutes() {
+  return document.documentElement.dataset.ecLocaleRoutes === 'true';
+}
+export function localeHref(language) {
+  return localizedPath(location.pathname, language) + location.search + location.hash;
+}"""
+    new_route = """const PREVIEW_PREFIX = document.documentElement.dataset.frPreviewPrefix || '';
+function withoutPreviewPrefix(pathname) {
+  return PREVIEW_PREFIX && (pathname === PREVIEW_PREFIX || pathname.startsWith(PREVIEW_PREFIX + '/'))
+    ? pathname.slice(PREVIEW_PREFIX.length) || '/' : pathname;
+}
+export function routeParts(pathname = location.pathname) {
+  const normalized = withoutPreviewPrefix(pathname);
+  const match = normalized.match(/^\\/(pt|en|fr)(?=\\/|$)/i);
+  return { language: match ? match[1].toUpperCase() : 'ES', path: match ? normalized.slice(match[0].length) || '/' : normalized };
+}
+export function localizedPath(pathname, language) {
+  const {path} = routeParts(pathname);
+  const localized = language === 'PT' ? '/pt' + path : language === 'EN' ? '/en' + path : language === 'FR' ? '/fr' + path : path;
+  return PREVIEW_PREFIX + localized;
+}
+export function hasLocaleRoutes() {
+  return document.documentElement.dataset.ecLocaleRoutes === 'true';
+}
+export function localeHref(language) {
+  return localizedPath(location.pathname, language) + location.search + location.hash;
+}"""
+    if router.count(old_route) != 1:
+        raise ValueError('Unexpected locale-routing.js source; staging patch needs review')
+    router = router.replace(old_route, new_route)
+    old_current = '  const current = PUBLIC_ORIGIN + location.pathname;'
+    if router.count(old_current) != 1:
+        raise ValueError('Unexpected canonical sync in locale-routing.js')
+    router = router.replace(old_current, '  const current = PUBLIC_ORIGIN + withoutPreviewPrefix(location.pathname);')
+    router_path.write_text(router)
+
+    site = site_path.read_text()
+    assistant = re.compile(
+        r'(?m)^import \\{ mountCariocIA \\} from ["\\']\\./carioc-ia\\.js(?:\\?[^"\\']*)?["\\'];\\r?\\n'
+        r'if \\(document\\.readyState === ["\\']loading["\\']\\) document\\.addEventListener\\(["\\']DOMContentLoaded["\\'], mountCariocIA, \\{ once: true \\}\\);\\r?\\n'
+        r'else mountCariocIA\\(\\);\\r?\\n?'
+    )
+    site, count = assistant.subn('', site)
+    if count != 1:
+        raise ValueError('Expected one Carioc-IA loader in staging site.js; inspect before build')
+    site_path.write_text(site)
+
+
+def build(source, destination, routes=ROUTES, url_prefix=''):
+    if url_prefix and (not re.fullmatch(r'/[A-Za-z0-9][A-Za-z0-9._/-]*', url_prefix)
+                       or '//' in url_prefix or '..' in url_prefix or url_prefix.endswith('/')):
+        raise ValueError('Staging URL prefix must be one safe absolute path without a trailing slash')
     if destination.exists() or destination == ROOT or ROOT in destination.parents or source in destination.parents:
         raise ValueError('Use a new preview directory outside the three-language build.')
     manifest = json.loads((source / 'locale-manifest.json').read_text())
@@ -575,11 +683,18 @@ def build(source, destination, routes=ROUTES):
     if any(prefix + route not in validated for route in routes for prefix, _, _ in LANGS):
         raise ValueError('Every French preview must have three indexable source counterparts.')
     french = {route: french_page(read_page(route_file(source, route)), route,
-                                 copybook | books.get(route, {}), routes) for route in routes}
+                                 copybook | books.get(route, {}), routes, url_prefix) for route in routes}
     with tempfile.TemporaryDirectory(dir=destination.parent) as temp:
         output = Path(temp) / 'preview'
         shutil.copytree(source, output)
+        # Keep preview copies out of search results; the stage directory mirrors production routes.
+        for page_path in output.rglob('index.html'):
+            page = read_page(page_path)
+            mark_noindex(page)
+            save_page(page_path, page)
+        stage_site_runtime(output, url_prefix)
         for route, document in french.items():
+            rewrite_preview_urls(document, route, url_prefix)
             save_page(route_file(output, '/fr' + route), document)
             for prefix, _, _ in LANGS:
                 counterpart = route_file(output, prefix + route)
@@ -587,7 +702,10 @@ def build(source, destination, routes=ROUTES):
                 if prefix in ('/pt', '/en'):
                     prerender_dynamic_source_locale(translated, route, prefix[1:])
                     pin_script_locale(translated, route, prefix[1:])
-                add_selector(translated, route)
+                remove_preview_assistant(translated)
+                mark_noindex(translated)
+                add_selector(translated, route, url_prefix=url_prefix)
+                rewrite_preview_urls(translated, prefix + route, url_prefix)
                 save_page(counterpart, translated)
         shutil.copyfile(ROOT / 'scripts/fr-preview-browser.js', output / RUNTIME.lstrip('/'))
         if PORTUGUESE_ROUTE in routes:
@@ -607,6 +725,7 @@ if __name__ == '__main__':
     cli.add_argument('--dist', type=Path, required=True)
     cli.add_argument('--out', type=Path, required=True)
     cli.add_argument('--guide-only', action='store_true')
+    cli.add_argument('--url-prefix', default='', help='Public path prefix of the isolated staging directory, e.g. /fr-preview')
     args = cli.parse_args()
     routes = tuple(route for route in ROUTES if route.startswith('/guia/')) if args.guide_only else ROUTES
-    build(args.dist.resolve(), args.out.resolve(), routes)
+    build(args.dist.resolve(), args.out.resolve(), routes, args.url_prefix)
