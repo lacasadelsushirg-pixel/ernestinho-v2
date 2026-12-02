@@ -18899,4 +18899,21 @@
       "absent_route_coverage": 124
     }
   }
+,
+  "owner_pause_checkpoint": {
+    "date": "2026-12-02",
+    "decision": "Owner authorized temporary Carioc-IA suspension across ES/PT-BR/EN/FR; exclude assistant QA from publication gate until reactivation. Preserve all other QA and code.",
+    "candidate_branch": "work/carioc-ia-pause-20261202",
+    "candidate_commit": "58be13d70e6ad9f566c5d2c8c33e5d53df7241b8",
+    "candidate_path": "assets/js/site.js",
+    "original_blob": "53f19888370724acb43ab1ac24029462b1d1a345",
+    "change": "Reversible false feature flag, lazy import only when enabled, removal of prerendered assistant DOM and open class. Remaining site.js content unchanged.",
+    "status": "candidate_only_not_deployed",
+    "production_verified": false,
+    "new_public_urls": 0,
+    "new_indexable_urls": 0,
+    "fr_sitemap_last_recorded": 175,
+    "blocker": "Hostinger website-content returned empty object for live JS and sitemap; public web retrieval also failed. Control-branch code is not established as identical to production; do not deploy its tree or overwrite live assets.",
+    "next": "Obtain exact current live site.js and locale-routing.js through read-only Hostinger or verified public HTTP, compare hashes, port minimal flag to a production-matched branch, then test four languages and safe Git-only incremental deploy. In parallel repair staging locale detection and preserve all non-assistant scripts; use existing translation memory; no repeat source audit without changed hashes."
+  }
 }
