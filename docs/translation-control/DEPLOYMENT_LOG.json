@@ -2000,20 +2000,19 @@
   "updated": "2026-12-02",
   "last_run": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T06:27:03Z",
-    "control_head_before": "f1ca10974d3c28e5af02e77973e17bdcd706279c",
+    "checked_at_utc": "2026-12-02T07:20:21Z",
+    "control_head_before": "970ca2c335ef66114f41e593237596ea9aa9720e",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "heads_changed": false,
+    "head_changed": false,
+    "open_pr_updates_since_last_check": 0,
     "fr_sitemap_routes": 175,
-    "pr32_source_hashes_rechecked": 0,
-    "pr32_prior_audit": "129/129 source blobs drift; 124 absent routes not certified",
-    "open_prs_since_previous": 0,
-    "new_pages_published": 0,
-    "new_indexable_pages": 0,
+    "previous_pr32_hash_audit": "129 checked; 0 match; not repeated",
+    "new_published_routes": 0,
+    "new_indexable_routes": 0,
     "production_changed": false,
     "gsc": "not checked",
-    "next": "Resume only when source or renderer changes; reconcile a 30-page batch and complete dynamic/visual QA before publishing.",
-    "status": "No deploy; no new source, PR, or HEAD delta"
+    "next": "No eligible page batch until source translation and French runtime QA are resolved; wait for source/renderer changes.",
+    "status": "No deployment; no new HEAD/source/PR delta"
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -2054,5 +2053,5 @@
     "pr32_manifest_routes": 162,
     "source_hashes_rechecked_this_run": 0
   },
-  "next": "Resume only when source or renderer changes; reconcile a 30-page batch and complete dynamic/visual QA before publishing."
+  "next": "No eligible page batch until source translation and French runtime QA are resolved; wait for source/renderer changes."
 }
