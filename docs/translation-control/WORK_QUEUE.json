@@ -368,39 +368,22 @@
       "action": "siguiente después"
     }
   ],
-  "target_batch": "Minimum 30 complete pages per release batch, each fully reviewed in ES/PT-BR/EN/FR and passed route-level QA; never count drafts, staging, noindex or sitemap presence as publication. If fewer than 30 can pass, keep them unpublished, move past blocked routes to independent candidates and record the exact blocker; do not create another one-page draft PR.",
+  "target_batch": "Minimum 30 complete pages per release batch after current-source/hash match, four-language completeness, route QA and Hostinger verification. PR35 contains 50 FR restaurant dictionaries; recover and validate as a grouped batch. Do not count dictionaries, branches, staging, drafts, noindex or sitemap presence as publication. If fewer than 30 pass, do not publish an incomplete batch; document the exact blocker and continue another independent batch.",
   "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push.",
   "updated": "2026-12-02",
   "last_run": {
-    "event": "closed_coisas_de_bamba_preview_after_runtime_failure; resumed_30_page_batch_target",
+    "event": "recovered_pr35_dictionary_inventory_for_batch30",
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T01:55:00Z",
-    "control_head_before": "e6a6239ad59c93838fad2e8a8870c7b834b32040",
+    "checked_at_utc": "2026-12-02T02:22:47Z",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/coisas-de-bamba/",
-    "pr": 130,
-    "pr_state": "closed_unmerged",
-    "candidate_commit": "841d678d8d9b8ecb6ae444b3d4a653252c27d1a6",
-    "published": false,
-    "source_recovery": "current Hostinger source hash matched; 60 dictionary entries, 59 exact matches; 38 body pairs and 9 metadata/alt pairs reused; 0 new pairs",
-    "runtime_qa": {
-      "url": "https://www.ernestinhocarioca.com.br/fr-qa-adega-20261202/fr/gastronomia/adega-da-velha/",
-      "main_copy": "French",
-      "shared_navigation": "Spanish",
-      "language_controls": "ES/PT/EN; FR absent",
-      "assistant": "Spanish",
-      "cta_and_footer": "Spanish",
-      "map_iframe": "about:blank",
-      "publishable": false
-    },
-    "result": {
-      "new_pages_published": 0,
-      "production_changed": false,
-      "fr_sitemap_urls": 175
-    },
-    "next": "Assemble and verify a 30-route release batch from saved dictionaries/manual memory, prioritizing routes with exact current-source matches. Do not create another single-route draft. Resolve canonical /fr runtime and dynamic French UI/maps before publishing; use Hostinger only, no global build."
+    "pr35_changed_files": 64,
+    "fr_restaurant_dictionaries": 50,
+    "exact_current_source_matches_checked_this_run": 0,
+    "publishable_new_pages": 0,
+    "production_changed": false,
+    "next": "Match PR35's 50 dictionaries to live Hostinger restaurant pages and hash manifests. Assemble 30 complete pages from exact/current source alignments; resolve dynamic FR runtime before publication."
   },
-  "next": "Build a 30-route QA-ready batch from the existing approved translation memory. First make a valid canonical /fr runtime preview available or fix the page-local test harness without changing production; do not stage/publish isolated single pages.",
+  "next": "Batch recovery: hash-match the 50 PR35 French restaurant dictionaries against live Hostinger sources, verify body/metadata/image keys for at least 30 routes, and prepare one release batch only after canonical /fr runtime is fixed.",
   "root_deploy_blocker": {
     "hostinger_live_chars": 52146,
     "github_ref": "revision/rendimiento-traducciones-81a904c",
