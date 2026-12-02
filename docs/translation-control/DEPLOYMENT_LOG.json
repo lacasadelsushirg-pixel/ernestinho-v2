@@ -1947,6 +1947,25 @@
         "Dynamic shared UI/assistant, map, full image loading, form and 1440px QA pending."
       ],
       "next": "Check /gastronomia/iraja-redux/ via saved memory and current Hostinger source/hash; verify PR/branch and sitemap before any candidate prep. Do not merge PR129 or PR130 until runtime QA passes."
+    },
+    {
+      "date": "2026-12-02",
+      "checked_at_utc": "2026-12-02T03:32:12Z",
+      "control_branch_head_before": "26a1b142be569d97c0fd32330cdfdfa6a43eb0a2",
+      "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "status": "No deployment; PR32 dictionaries audited against current Hostinger sources",
+      "production_changed": false,
+      "new_public_urls": 0,
+      "new_indexable_urls": 0,
+      "pr32_manifest_routes": 162,
+      "pr32_routes_already_in_sitemap": 38,
+      "pr32_routes_absent_from_sitemap": 124,
+      "source_hash_checks": 35,
+      "source_hash_matches": 0,
+      "batch_target": 30,
+      "batch_complete": false,
+      "gsc": "not checked",
+      "blocker": "Existing translations are staging dictionaries keyed to older source blobs. The 35 checked current Hostinger pages all have different Git blob hashes; PR32 change list contains dictionaries/scripts, no complete FR HTML. Shared runtime QA defect remains."
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
@@ -1954,17 +1973,22 @@
   "updated": "2026-12-02",
   "last_run": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T03:22:00Z",
-    "production_head": "4126658edd859d5fc67d0b502f585f8a6dcdbb30",
-    "status": "No deploy; PR35 inventory compared with live FR sitemap",
+    "checked_at_utc": "2026-12-02T03:32:12Z",
+    "control_branch_head_before": "26a1b142be569d97c0fd32330cdfdfa6a43eb0a2",
+    "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+    "status": "No deployment; PR32 dictionaries audited against current Hostinger sources",
     "production_changed": false,
     "new_public_urls": 0,
-    "pr35_dictionary_files": 55,
-    "pr35_routes_already_listed": 47,
-    "pr35_missing_routes": 8,
-    "current_source_hash_matches_checked": 0,
+    "new_indexable_urls": 0,
+    "pr32_manifest_routes": 162,
+    "pr32_routes_already_in_sitemap": 38,
+    "pr32_routes_absent_from_sitemap": 124,
+    "source_hash_checks": 35,
+    "source_hash_matches": 0,
     "batch_target": 30,
-    "gsc": "not checked"
+    "batch_complete": false,
+    "gsc": "not checked",
+    "blocker": "Existing translations are staging dictionaries keyed to older source blobs. The 35 checked current Hostinger pages all have different Git blob hashes; PR32 change list contains dictionaries/scripts, no complete FR HTML. Shared runtime QA defect remains."
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -1982,7 +2006,7 @@
     "prepared_translation_pairs_this_run": 0,
     "reused_draft_pairs_this_run": 0,
     "recovered_dictionary_pairs_this_run": 0,
-    "source_routes_reconciled_this_run": 1,
+    "source_routes_reconciled_this_run": 35,
     "production_changed": false,
     "note": "55 PR35 dictionaries; 47 correspond to routes already in FR sitemap and 8 routes are absent. This does not establish translation completeness. No source/hash or runtime checks completed for the eight; no publication.",
     "fr_sitemap_urls": 175,
@@ -1998,7 +2022,10 @@
     "current_source_matches_checked_this_run": 0,
     "pr35_dictionary_files": 55,
     "pr35_routes_already_listed": 47,
-    "pr35_missing_routes": 8
+    "pr35_missing_routes": 8,
+    "source_hash_matches_this_run": 0,
+    "pr32_manifest_routes_recovered_this_run": 162,
+    "pr32_routes_absent_from_sitemap": 124
   },
-  "next": "Verify current Hostinger source/assets for the eight missing PR35 restaurant routes; continue with PR32 previews and other independent saved dictionaries to fill batch 30. No one-page PR."
+  "next": "Reconcile current live source for at least 30 unique routes and compare with approved ES/PT-BR/EN; repair the private FR renderer and dynamic elements before visual/functional QA. Do not deploy candidates until all gates pass."
 }
