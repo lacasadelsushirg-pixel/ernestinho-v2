@@ -148,6 +148,22 @@ def rewrite_preview_urls(document, source_route, url_prefix):
             resolved = urlsplit(urljoin('https://preview.invalid' + source_route, raw))
             path = preview_url(prefix, resolved.path)
             element.set(attribute, urlunsplit(('', '', path, resolved.query, resolved.fragment)))
+        srcset = element.get('srcset')
+        if srcset and not srcset.lstrip().lower().startswith('data:'):
+            candidates = []
+            for candidate in srcset.split(','):
+                pieces = candidate.strip().split()
+                if not pieces:
+                    continue
+                source = pieces[0]
+                source_parts = urlsplit(source)
+                if source_parts.scheme or source_parts.netloc or not source_parts.path:
+                    candidates.append(candidate.strip())
+                    continue
+                resolved = urlsplit(urljoin('https://preview.invalid' + source_route, source))
+                staged = urlunsplit(('', '', preview_url(prefix, resolved.path), resolved.query, resolved.fragment))
+                candidates.append(' '.join((staged, *pieces[1:])))
+            element.set('srcset', ', '.join(candidates))
 TRANSLATABLE = (
     '//title/text()|//body//text()[not(ancestor::script or ancestor::style or ancestor::svg or ancestor::template)]'
     '|//body//@alt|//body//@aria-label|//body//@title|//body//@placeholder'
@@ -261,7 +277,7 @@ def update_urls(document, route, lookup, routes, url_prefix=''):
             if url.path in routes:
                 link.set('href', preview_url(url_prefix, '/fr' + url.path))
             elif url.path.endswith('/'):
-                link.set('href', preview_url(url_prefix, url.path))
+                link.set('href', urlunsplit(url._replace(path=preview_url(url_prefix, url.path))))
                 link.set('title', 'Cette page est disponible en espagnol.')
         if url.netloc == 'wa.me' and dict(parse_qsl(url.query)).get('text'):
             link.set('href', urlunsplit(url._replace(query=urlencode({
