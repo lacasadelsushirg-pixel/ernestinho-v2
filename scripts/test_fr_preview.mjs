@@ -5,7 +5,9 @@ import { createServer } from 'node:http';
 import { createReadStream, existsSync, mkdirSync, readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
 
-const [directory, screenshots] = process.argv.slice(2);
+const [directory, screenshots, rawPrefix = ''] = process.argv.slice(2);
+const urlPrefix = rawPrefix.replace(/\/+$/, '');
+if (urlPrefix && (!/^\/[A-Za-z0-9][A-Za-z0-9._/-]*$/.test(urlPrefix) || urlPrefix.includes('..') || urlPrefix.includes('//'))) throw new Error('Unsafe staging URL prefix');
 if (!directory) throw new Error('Usage: node scripts/test_fr_preview.mjs PREVIEW_DIR [SCREENSHOTS_DIR]');
 const root = path.resolve(directory);
 const manifest = JSON.parse(readFileSync(path.join(root, 'fr-preview-manifest.json'), 'utf8'));
@@ -14,7 +16,8 @@ const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.
   '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png',
   '.webp': 'image/webp', '.jpg': 'image/jpeg', '.woff2': 'font/woff2' };
 const server = createServer((req, res) => {
-  const route = decodeURIComponent(new URL(req.url, 'http://127.0.0.1').pathname);
+  let route = decodeURIComponent(new URL(req.url, 'http://127.0.0.1').pathname);
+  if (urlPrefix && (route === urlPrefix || route.startsWith(urlPrefix + '/'))) route = route.slice(urlPrefix.length) || '/';
   const file = path.resolve(root, '.' + (route.endsWith('/') ? route + 'index.html' : route));
   if (!file.startsWith(root + path.sep) || !existsSync(file) || !statSync(file).isFile()) {
     res.writeHead(404).end();
@@ -26,6 +29,8 @@ const server = createServer((req, res) => {
 await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
 const origin = 'http://127.0.0.1:' + server.address().port;
 const browser = await chromium.launch(await buildBrowserOptions());
+const stagedSiteRuntime = readFileSync(path.join(root, 'assets/js/site.js'), 'utf8');
+assert.doesNotMatch(stagedSiteRuntime, /carioc-ia\.js|mountCariocIA/);
 if (screenshots) mkdirSync(screenshots, { recursive: true });
 try {
   for (const width of [1440, 390]) {
@@ -83,12 +88,18 @@ try {
     for (const route of routes) {
       const heading = headings.get(route);
       console.log(`Checking ${route} at ${width}px`);
-      const original = await page.goto(origin + '/pt' + route, { waitUntil: 'load' });
+      const original = await page.goto(origin + urlPrefix + '/pt' + route, { waitUntil: 'load' });
       assert.equal(original.status(), 200);
+      assert.match(await page.locator('meta[name="robots"]').getAttribute('content'), /noindex/i);
+      assert.equal(await page.locator('.ec-cariocia').count(), 0);
       const choice = page.locator('[data-fr-preview-choice]:visible');
       await choice.click({timeout: 7000});
-      await page.waitForURL(origin + '/fr' + route);
+      await page.waitForURL(origin + urlPrefix + '/fr' + route);
       assert.equal(await page.locator('html').getAttribute('lang'), 'fr');
+      assert.match(await page.locator('meta[name="robots"]').getAttribute('content'), /noindex/i);
+      assert.equal(await page.locator('.ec-cariocia').count(), 0);
+      assert.equal(new URL(await page.locator('link[rel="canonical"]').getAttribute('href')).pathname, '/fr' + route);
+      assert.equal(await page.locator('script[src*="site.js"]').count(), 1);
       const title = await page.locator('h1').first().textContent();
       if (heading) assert.match(title, heading);
       else assert.ok(title.trim());
@@ -156,16 +167,18 @@ try {
       }
       if (screenshots) await page.screenshot({ path: path.join(screenshots, (route.replaceAll('/', '-') || 'home') + width + '.png') });
       const desktop = width > 900 ? '[data-ec-desktop-language-group]' : '.ec-mobile-language-row';
-      await page.locator(`${desktop} a[href="/en${route}"]`).click();
-      await page.waitForURL(origin + '/en' + route);
+      await page.locator(`${desktop} a[href="${urlPrefix}/en${route}"]`).click();
+      await page.waitForURL(origin + urlPrefix + '/en' + route);
+      assert.match(await page.locator('meta[name="robots"]').getAttribute('content'), /noindex/i);
+      assert.equal(await page.locator('.ec-cariocia').count(), 0);
       assert.equal(await page.locator('html').getAttribute('lang'), 'en');
     }
     if (routes.has('/guia/cpf/')) {
-      await page.goto(origin + '/fr/guia/');
-      await page.locator('main a[href="/fr/guia/cpf/"]').first().click();
-      await page.waitForURL(origin + '/fr/guia/cpf/');
-      await page.locator('main a[href="/fr/guia/dinero/"]').first().click();
-      await page.waitForURL(origin + '/fr/guia/dinero/');
+      await page.goto(origin + urlPrefix + '/fr/guia/');
+      await page.locator(`main a[href="${urlPrefix}/fr/guia/cpf/"]`).first().click();
+      await page.waitForURL(origin + urlPrefix + '/fr/guia/cpf/');
+      await page.locator(`main a[href="${urlPrefix}/fr/guia/dinero/"]`).first().click();
+      await page.waitForURL(origin + urlPrefix + '/fr/guia/dinero/');
     }
     await context.close();
     console.log(`${routes.size} page switches PT-BR → FR → EN at ${width}px`);
