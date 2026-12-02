@@ -18864,14 +18864,14 @@
   },
   "last_run": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 16:45:21 UTC",
-    "control_head_before": "d72594b1019e319aa7b3147ba7ffc3ad02188b47",
+    "checked_at_utc": "2026-12-02T16:45:22Z",
+    "control_head_before": "7572daff44a093c1b7bb949ebee57cca22133172",
     "production_root_ref": "revision/rendimiento-traducciones-81a904c",
     "production_root_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
     "production_fr_ref": "release/fr-public-initial-20261115",
     "production_fr_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "hostinger_repository_count": 43,
-    "hostinger_root_git_mapping": "none verified; no deployment target has empty document-root directory",
+    "hostinger_root_git_mapping": "none verified",
     "hostinger_fr_git_mapping": "release/fr-public-initial-20261115 -> /fr",
     "root_git_mapping_blocker": "release/pt-en-reviewed-20261102 maps to nested ec-translation-stage-20261102; do not deploy root or another branch without a verified root-target mapping",
     "verified_live_tariff_urls": [
@@ -18926,9 +18926,35 @@
       "safety": "do not deploy root; preserve reversible lazy-load change and UI removal patch on branch"
     },
     "blocker": "No verified Hostinger Git deployment target to root ES/PT/EN; ES tariff branch is stale/divergent and not source-matched. FR patch is narrowly scoped but Cristo JSON-LD needs price/lunch update and interactive/responsive QA. Therefore no safe consistent four-language tariff publication this execution.",
-    "next": "Resolve a verified Hostinger root Git target using current production ref; port tariff changes against exact current ES/PT/EN live sources; update Cristo WebPage JSON-LD on FR branch; run script/content/visual QA, then publish the 8 URLs in controlled language-aligned batches. Keep Carioc-IA pause code reversible and unpublished until an authorized root Git mapping exists."
+    "next": "Obtain/prepare current production source checkout and a staging mapping that presents /fr as a recognized locale; modify the builder to preserve required page scripts while using the reversible Carioc-IA-disabled state; run one route end-to-end. In parallel, update Cristo metadata on the FR tariff branch and port rates against current sources only after root deployment is safe.",
+    "hostinger_git_repositories": 43,
+    "hostinger_fr_mapping": "release/fr-public-initial-20261115 -> /fr",
+    "live_head_changes_since_previous": false,
+    "tariff_urls_checked": 8,
+    "tariff_urls_published": 0,
+    "translation_routes_published": 0,
+    "batch30_met": false,
+    "tariff_blocker": "No verified root Git mapping; ES candidate branch remains divergent/stale; FR candidate has accurate text but Cristo JSON-LD and interactive QA incomplete. No safe consistent four-language deployment.",
+    "staging": {
+      "pr": 32,
+      "branch": "integration/fr-guia-20261113",
+      "draft": true,
+      "head": "91ef628c144c9bd3f7891e8e21bd4dae65750ad5",
+      "script": "scripts/build_fr_preview.py",
+      "script_blob": "38babb9e16120413f395521d061f01b76805bc77",
+      "confirmed_code": [
+        "french_page removes data-ec-locale-routes",
+        "french_page removes .ec-cariocia markup",
+        "french_page drops every script except application/ld+json",
+        "build copies only scripts/fr-preview-browser.js as /assets/js/fr-preview.js",
+        "preview output contains /fr routes under a nested staging directory"
+      ],
+      "router_live": "assets/js/locale-routing.js at Hostinger blob length 2338; routeParts only matches ^/(pt|en|fr)(/|$); hasLocaleRoutes requires data-ec-locale-routes=true",
+      "result": "nested staging path is not detected as FR, locale bootstrap and dynamic page scripts are removed; this explains Spanish shared UI and blank dynamic sections in prior stage QA",
+      "workspace_blocker": "workspace has no repository checkout or production dist, so branch generator cannot be safely patched and executed end-to-end here"
+    }
   },
-  "next": "Resolve a verified Hostinger root Git target using current production ref; port tariff changes against exact current ES/PT/EN live sources; update Cristo WebPage JSON-LD on FR branch; run script/content/visual QA, then publish the 8 URLs in controlled language-aligned batches. Keep Carioc-IA pause code reversible and unpublished until an authorized root Git mapping exists.",
+  "next": "Obtain/prepare current production source checkout and a staging mapping that presents /fr as a recognized locale; modify the builder to preserve required page scripts while using the reversible Carioc-IA-disabled state; run one route end-to-end. In parallel, update Cristo metadata on the FR tariff branch and port rates against current sources only after root deployment is safe.",
   "pr32_recovery": {
     "branch": "integration/fr-guia-20261113",
     "manifest_route_count": 162,
@@ -19026,5 +19052,42 @@
     },
     "blocker": "No verified Hostinger Git deployment target to root ES/PT/EN; ES tariff branch is stale/divergent and not source-matched. FR patch is narrowly scoped but Cristo JSON-LD needs price/lunch update and interactive/responsive QA. Therefore no safe consistent four-language tariff publication this execution.",
     "next": "Resolve a verified Hostinger root Git target using current production ref; port tariff changes against exact current ES/PT/EN live sources; update Cristo WebPage JSON-LD on FR branch; run script/content/visual QA, then publish the 8 URLs in controlled language-aligned batches. Keep Carioc-IA pause code reversible and unpublished until an authorized root Git mapping exists."
+  },
+  "staging_recovery_checkpoint": {
+    "date": "2026-12-02",
+    "checked_at_utc": "2026-12-02T16:45:22Z",
+    "control_head_before": "7572daff44a093c1b7bb949ebee57cca22133172",
+    "production_root_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
+    "production_fr_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+    "hostinger_git_repositories": 43,
+    "hostinger_root_git_mapping": "none verified",
+    "hostinger_fr_mapping": "release/fr-public-initial-20261115 -> /fr",
+    "live_head_changes_since_previous": false,
+    "tariff_urls_checked": 8,
+    "tariff_urls_published": 0,
+    "translation_routes_published": 0,
+    "batch30_met": false,
+    "production_changed": false,
+    "gsc": "not checked",
+    "tariff_blocker": "No verified root Git mapping; ES candidate branch remains divergent/stale; FR candidate has accurate text but Cristo JSON-LD and interactive QA incomplete. No safe consistent four-language deployment.",
+    "staging": {
+      "pr": 32,
+      "branch": "integration/fr-guia-20261113",
+      "draft": true,
+      "head": "91ef628c144c9bd3f7891e8e21bd4dae65750ad5",
+      "script": "scripts/build_fr_preview.py",
+      "script_blob": "38babb9e16120413f395521d061f01b76805bc77",
+      "confirmed_code": [
+        "french_page removes data-ec-locale-routes",
+        "french_page removes .ec-cariocia markup",
+        "french_page drops every script except application/ld+json",
+        "build copies only scripts/fr-preview-browser.js as /assets/js/fr-preview.js",
+        "preview output contains /fr routes under a nested staging directory"
+      ],
+      "router_live": "assets/js/locale-routing.js at Hostinger blob length 2338; routeParts only matches ^/(pt|en|fr)(/|$); hasLocaleRoutes requires data-ec-locale-routes=true",
+      "result": "nested staging path is not detected as FR, locale bootstrap and dynamic page scripts are removed; this explains Spanish shared UI and blank dynamic sections in prior stage QA",
+      "workspace_blocker": "workspace has no repository checkout or production dist, so branch generator cannot be safely patched and executed end-to-end here"
+    },
+    "next": "Obtain/prepare current production source checkout and a staging mapping that presents /fr as a recognized locale; modify the builder to preserve required page scripts while using the reversible Carioc-IA-disabled state; run one route end-to-end. In parallel, update Cristo metadata on the FR tariff branch and port rates against current sources only after root deployment is safe."
   }
 }
