@@ -4551,28 +4551,45 @@
   ],
   "execution_note": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 21:57:07 UTC",
-    "status": "Priority commercial work and staging-builder repair; no translations added or reused in this slice.",
+    "checked_at_utc": "2026-12-02 22:41:16 UTC",
+    "status": "Tariff priority continued; no translation strings added or reused.",
     "translation_pairs_added": 0,
     "recovered_translation_pairs": 0,
     "reused_approved_pairs": 0,
     "translation_routes_published": 0,
-    "tariff_candidate_pages": 2,
-    "source_hash_rechecks": 0,
-    "source_reuse": "No translation content was reused; the work corrected two FR tariff candidates and a preview-build path.",
-    "blocker": "Las 8 páginas de tarifas comprobadas en Hostinger siguen antiguas. El auto-deploy Git de raíz ejecuta npm run build y sincroniza public_html globalmente, por lo que no se usó. En Git root ES los HTML difieren del vivo y PT/EN no tienen archivo en esa ref. No se encontró ni ejecutó un despliegue incremental seguro de raíz. La candidata FR y su staging están actualizados pero no superan QA visual/HTTP final; no publicar.",
-    "next": "Primero: ejecutar el builder PR32 con la dist de origen exacta, --url-prefix /fr-qa-tarifas-preview-20261202, y correr scripts/test_fr_preview.mjs con anchos 1440/390 y ese prefijo; revisar que no cargue Carioc-IA y sí formularios/mapas/medios. Este parche aún no se ejecutó ni desplegó. En paralelo, identificar fuente Git actual y mecanismo Hostinger incremental por archivo para ES/PT/EN; nunca usar el build global. Después continuar publicando tarifas validadas antes de traducciones generales."
+    "owner_source": {
+      "provenance": "Owner instruction dated 2026-12-02",
+      "facts": {
+        "full_day_until_inclusive_2026_12_21": "R$440, lunch included",
+        "full_day_from_2026_12_22": "R$470, lunch included",
+        "cristo_city_until_inclusive_2026_12_21": "R$255, lunch included",
+        "cristo_city_from_2026_12_22": "R$300, lunch included",
+        "remove_no_lunch_option": true
+      },
+      "translation_status": {
+        "fr_candidate": "visible in noindex staging; partial QA",
+        "es": "not prepared",
+        "pt_BR": "not prepared",
+        "en": "not prepared"
+      }
+    },
+    "blocker": "The authoritative owner facts are recorded but only the FR candidate contains the new copy; no production tariff pages are updated. Exact ES/PT-BR/EN sources and safe per-file Hostinger Git deployment remain unresolved.",
+    "next": "Reuse this owner-provided fact set verbatim in meaning; reconcile source HTML per locale/hash before translating, and do not count candidates/staging as published."
   },
   "last_delta": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 21:57:07 UTC",
+    "checked_at_utc": "2026-12-02 22:41:16 UTC",
     "new_translation_entries": 0,
     "new_routes_published": 0,
     "source_hash_checks": 0,
     "source_hash_matches": null,
     "translation_memory_reused": 0,
     "production_changed": false,
-    "notes": "Tariff changes are not counted as translated page batches. FR candidate and isolated stage remain unpublished/noindex; PR32 builder/test patch is committed but unexecuted. No translation-memory strings were added."
+    "tariff_fact_recorded": true,
+    "tariff_urls_rechecked": 8,
+    "tariff_urls_published": 0,
+    "fr_stage_candidates_reviewed": 2,
+    "notes": "Owner-authoritative prices recorded with provenance. No translation memory pairs added. Two FR tariff pages were reviewed only in noindex staging; no publication."
   },
   "owner_pause_checkpoint": {
     "date": "2026-12-02",
