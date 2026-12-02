@@ -713,6 +713,7 @@ def build(source, destination, routes=ROUTES, url_prefix=''):
         # Keep preview copies out of search results; the stage directory mirrors production routes.
         for page_path in output.rglob('index.html'):
             page = read_page(page_path)
+            remove_preview_assistant(page)
             mark_noindex(page)
             save_page(page_path, page)
         stage_site_runtime(output, url_prefix)
