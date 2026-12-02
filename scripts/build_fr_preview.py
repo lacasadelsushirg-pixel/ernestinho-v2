@@ -518,8 +518,7 @@ def french_page(source, route, copybook, routes=ROUTES, url_prefix=''):
     document.set('data-ec-locale-routes', 'true')
     document.set('data-fr-preview-prefix', url_prefix.rstrip('/'))
     document.set('data-fr-preview', '')
-    # The existing assistant cannot respond in French yet. Keep an explicit
-    # route to the Spanish service while retaining the French WhatsApp option.
+    # The preview suspends Carioc-IA without changing source or non-assistant scripts.
     for element in document.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," ec-cariocia ")]'):
         element.drop_tree()
     remove_preview_assistant(document)
@@ -646,14 +645,22 @@ export function localeHref(language) {
     router_path.write_text(router)
 
     site = site_path.read_text()
-    assistant = re.compile(
-        r'(?m)^import \\{ mountCariocIA \\} from ["\\']\\./carioc-ia\\.js(?:\\?[^"\\']*)?["\\'];\\r?\\n'
-        r'if \\(document\\.readyState === ["\\']loading["\\']\\) document\\.addEventListener\\(["\\']DOMContentLoaded["\\'], mountCariocIA, \\{ once: true \\}\\);\\r?\\n'
-        r'else mountCariocIA\\(\\);\\r?\\n?'
-    )
-    site, count = assistant.subn('', site)
-    if count != 1:
-        raise ValueError('Expected one Carioc-IA loader in staging site.js; inspect before build')
+    site_lines = site.splitlines(keepends=True)
+    kept_lines = []
+    removed_imports = 0
+    removed_calls = 0
+    for line in site_lines:
+        stripped = line.strip()
+        if stripped.startswith('import { mountCariocIA } from ') and 'carioc-ia.js' in stripped:
+            removed_imports += 1
+            continue
+        if 'mountCariocIA' in stripped and ('DOMContentLoaded' in stripped or stripped.startswith('else mountCariocIA')):
+            removed_calls += 1
+            continue
+        kept_lines.append(line)
+    if removed_imports != 1 or removed_calls != 2:
+        raise ValueError('Expected one Carioc-IA import and its two mount calls in staging site.js')
+    site = ''.join(kept_lines)
     site_path.write_text(site)
 
 
