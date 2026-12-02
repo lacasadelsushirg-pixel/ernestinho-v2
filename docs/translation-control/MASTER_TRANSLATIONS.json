@@ -18840,25 +18840,365 @@
       "open_prs_created": 0,
       "pr130_closed_unmerged": true,
       "qa_blocker": "nested staging runtime translates shared nav/CTA/footer/assistant as Spanish and map iframe is blank"
+    },
+    "current_run": {
+      "date": "2026-12-02",
+      "checked_at_utc": "2026-12-02T03:32:12Z",
+      "control_branch_head_before": "26a1b142be569d97c0fd32330cdfdfa6a43eb0a2",
+      "production_branch_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+      "production_modified": false,
+      "live_fr_sitemap_routes": 175,
+      "fr_route_denominator": 1196,
+      "fr_sitemap_presence_percent": 14.63,
+      "pr32_manifests": {
+        "branch": "integration/fr-guia-20261113",
+        "unique_routes": 162,
+        "routes_already_in_fr_sitemap": 38,
+        "routes_absent_from_fr_sitemap": 124,
+        "changed_files": 215,
+        "json_files": 208,
+        "html_routes_in_change_list": 0
+      },
+      "source_hash_audit": {
+        "checked": 35,
+        "exact_matches": 0,
+        "drift": 35,
+        "sections": {
+          "consejos": 25,
+          "cultura": 10
+        },
+        "routes": [
+          {
+            "route": "/consejos/revisar-alojamiento/",
+            "pr32_manifest_source_sha": "61a669eb88ad456743ae7cb69522e5c1a11469a7",
+            "current_hostinger_git_blob_sha": "f16020aecf9b9bf5f8c96b2b9efd02816bbd8e3b",
+            "chars": 22987,
+            "bytes": 23104,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/electricidad-adaptadores/",
+            "pr32_manifest_source_sha": "77bfbef77779c33f31ec0bd41e2bd477d7521ba1",
+            "current_hostinger_git_blob_sha": "b6886f0f2b41e73a9813a3b42b923cb74af03365",
+            "chars": 26208,
+            "bytes": 26361,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/maletas-rio/",
+            "pr32_manifest_source_sha": "b6d4b9d87b4ca1b4571b449ab137fcd3e1e88a4b",
+            "current_hostinger_git_blob_sha": "682618cb4d5bad3e5e5c3d5ca3dbfbbe15668f7f",
+            "chars": 28054,
+            "bytes": 28238,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/rodizio/",
+            "pr32_manifest_source_sha": "b3ae12f8e944f8e93a7f0d26156791b8d223be83",
+            "current_hostinger_git_blob_sha": "11d9421857657093f711e71adff1a05c51a88dfa",
+            "chars": 24230,
+            "bytes": 24384,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/souvenirs/",
+            "pr32_manifest_source_sha": "3f713f69a0c57a6eb54f77d34bae0c576bb3d800",
+            "current_hostinger_git_blob_sha": "07b25ebd89407f30f7ac0ab6e07fee1ba55dfc57",
+            "chars": 24105,
+            "bytes": 24278,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/seguro-viaje/",
+            "pr32_manifest_source_sha": "3dd9266f4740ea2d7bed768791a624296c80c2d3",
+            "current_hostinger_git_blob_sha": "30484a5e167ecbab46dccd80b2951ce77c762340",
+            "chars": 24055,
+            "bytes": 24177,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/sol-calor/",
+            "pr32_manifest_source_sha": "34e68c0930deebdf716466f5bac39449c241db9e",
+            "current_hostinger_git_blob_sha": "b56390e7a8d76d444a21fdab5c0a2432c5a2af89",
+            "chars": 26135,
+            "bytes": 26285,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/lluvia/",
+            "pr32_manifest_source_sha": "3d8ddf73c273d5fa4e3bd8ff0f7e7686f3c2f74d",
+            "current_hostinger_git_blob_sha": "f7ce4c2f7798b67fa67c149c7b9b17e57322685d",
+            "chars": 29624,
+            "bytes": 29866,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/estado-del-mar-playas/",
+            "pr32_manifest_source_sha": "20cb802009b0fc42b7ef1f79e1d330a230ab8565",
+            "current_hostinger_git_blob_sha": "beee8083a1c4034148692cbab243d5907c754632",
+            "chars": 27715,
+            "bytes": 27914,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/errores-rio/",
+            "pr32_manifest_source_sha": "9289fffef2ffe39dbd746711c0d698ead9616ebf",
+            "current_hostinger_git_blob_sha": "c3c80ab98e02dafb9e5268be856511504e20ef16",
+            "chars": 24339,
+            "bytes": 24488,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/nadie-explica/",
+            "pr32_manifest_source_sha": "9d420286a430cbaaa47e85cc3cba6b1e355c611a",
+            "current_hostinger_git_blob_sha": "03bfd62028e3f078fb3e55e32edd3ea84ab86b48",
+            "chars": 25184,
+            "bytes": 25352,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/que-hacer-cada-dia/",
+            "pr32_manifest_source_sha": "6a68004673ef004ffd14f6d87d866edbdcd29852",
+            "current_hostinger_git_blob_sha": "69bf2cf81b8bb326dd99a36e3dc7d39b84fe7152",
+            "chars": 23915,
+            "bytes": 24089,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/rio-1-a-7-dias/",
+            "pr32_manifest_source_sha": "8875e722c9f5d0bd0f46a634a1e4515d96dcbc6a",
+            "current_hostinger_git_blob_sha": "58b08bdbd301b0f09783a5caa14c87acff8685f4",
+            "chars": 23875,
+            "bytes": 24034,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/atardeceres-inolvidables/",
+            "pr32_manifest_source_sha": "ef7c1c2b634e338d80fadd745f6d35abc70dec79",
+            "current_hostinger_git_blob_sha": "a699f32142a4538e7a0590405a659bea3c0f57f3",
+            "chars": 28338,
+            "bytes": 28476,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/recorrido-zona-portuaria/",
+            "pr32_manifest_source_sha": "ee6c849bdb9cda12bb2d77fe69a77bc79dd92fe0",
+            "current_hostinger_git_blob_sha": "fccc92e151cf13c8f49080f825eaf899f3205321",
+            "chars": 27470,
+            "bytes": 27633,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/perfiles-viajero/",
+            "pr32_manifest_source_sha": "33700a3349486820ad300945b2770e828e15a17a",
+            "current_hostinger_git_blob_sha": "ffdf8797353b05e936ba33629ff058783e679ba6",
+            "chars": 29496,
+            "bytes": 29692,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/playa-barracas-quiosques/",
+            "pr32_manifest_source_sha": "cb62ae8b11160991662568bf58157752e658fd8d",
+            "current_hostinger_git_blob_sha": "6401d0200c6b653db69ffb7fadd97c8fa1baacac",
+            "chars": 26919,
+            "bytes": 27076,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/mascotas-rio/",
+            "pr32_manifest_source_sha": "c244a4557f708042efb28c2cfa982a0e953019b9",
+            "current_hostinger_git_blob_sha": "ef6c890829610795df46a21fac8b22601c32caf1",
+            "chars": 28127,
+            "bytes": 28304,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/servicios-practicos/",
+            "pr32_manifest_source_sha": "d0317a98ac6746fa84c2615d57e36978878f75f6",
+            "current_hostinger_git_blob_sha": "b7346ee61d2b70f107e846cdd4e1170f8894df9e",
+            "chars": 28853,
+            "bytes": 29039,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/",
+            "pr32_manifest_source_sha": "df0503512bbfb63e51e8d7612e65045631514d35",
+            "current_hostinger_git_blob_sha": "48c5cd39b87bfa57a1393fb0d58f6d03bc3c02cd",
+            "chars": 31932,
+            "bytes": 32163,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/20-consejos/",
+            "pr32_manifest_source_sha": "a7843c9438b16bf361c9d0590599a34d4ae3d018",
+            "current_hostinger_git_blob_sha": "4f81d1c1dae1ce804081cd6e25376d237ce71ff2",
+            "chars": 33716,
+            "bytes": 33988,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/50-preguntas/",
+            "pr32_manifest_source_sha": "5cb3f6e49525fefb642625896c718cf9797266f1",
+            "current_hostinger_git_blob_sha": "d1de721e231cb8dcfa4b2431c61a31834d50f831",
+            "chars": 32784,
+            "bytes": 33106,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/portugues/",
+            "pr32_manifest_source_sha": "9a6e6d84b2b768c1fed18e7a107d6a9335d65007",
+            "current_hostinger_git_blob_sha": "4ec2fdfd5671781356116aa9184571cf180c1ae3",
+            "chars": 59804,
+            "bytes": 60494,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/supermercados/",
+            "pr32_manifest_source_sha": "821715e18df2adb0608d0771a820cf5422ee0ff4",
+            "current_hostinger_git_blob_sha": "18e06f259907495122f24878f064c54068f2e522",
+            "chars": 61641,
+            "bytes": 62339,
+            "status": "source_drift"
+          },
+          {
+            "route": "/consejos/trampas-turista/",
+            "pr32_manifest_source_sha": "2152f1e7c6a5ba5c035ab8f010a089a279c8b8f5",
+            "current_hostinger_git_blob_sha": "90a7328fb864b071b515b499f0c8205c9d4a67b8",
+            "chars": 29236,
+            "bytes": 29495,
+            "status": "source_drift"
+          },
+          {
+            "route": "/cultura/biblioteca-ccbb/",
+            "pr32_manifest_source_sha": "4ebb6bedc49db8c1c747238d65efca4ef5a2c86b",
+            "current_hostinger_git_blob_sha": "452e4bfa72f3a5a7e65c221a0ddb3d142501cb4b",
+            "chars": 22599,
+            "bytes": 22706,
+            "status": "source_drift"
+          },
+          {
+            "route": "/cultura/biblioteca-ccjf/",
+            "pr32_manifest_source_sha": "0990178a0c23cd1d587f809a0fd7013ec0715a65",
+            "current_hostinger_git_blob_sha": "942c2bba2ec4f64b7ebb75ef1416cb41b00b89b2",
+            "chars": 23268,
+            "bytes": 23399,
+            "status": "source_drift"
+          },
+          {
+            "route": "/cultura/biblioteca-ims/",
+            "pr32_manifest_source_sha": "f2fb1c0bdb95c1a2110f8d06fa474429047412d1",
+            "current_hostinger_git_blob_sha": "87eba1682d3858d584dc7fe5888de405743ff3b3",
+            "chars": 23285,
+            "bytes": 23422,
+            "status": "source_drift"
+          },
+          {
+            "route": "/cultura/biblioteca-mam/",
+            "pr32_manifest_source_sha": "d642c930f0278db63370d578508390d188d75a26",
+            "current_hostinger_git_blob_sha": "d1e339cb0e1e067fa61ce3b7a2e67b775714c300",
+            "chars": 22985,
+            "bytes": 23097,
+            "status": "source_drift"
+          },
+          {
+            "route": "/cultura/biblioteca-manguinhos/",
+            "pr32_manifest_source_sha": "d9b81e3a35245333ac157380d63d061e3dba1d31",
+            "current_hostinger_git_blob_sha": "b395ab1e4b1699d1763168668598f1bf4ce3007a",
+            "chars": 22908,
+            "bytes": 23023,
+            "status": "source_drift"
+          },
+          {
+            "route": "/cultura/biblioteca-nacional/",
+            "pr32_manifest_source_sha": "2588bbae7954c8beb047cb5f1618518013c9dd13",
+            "current_hostinger_git_blob_sha": "7b97c3dfa458cdfd80d1582a7414ded5f9188548",
+            "chars": 23242,
+            "bytes": 23360,
+            "status": "source_drift"
+          },
+          {
+            "route": "/cultura/biblioteca-parque-estadual/",
+            "pr32_manifest_source_sha": "9f3c707742432430c89a44df189724f998c94df4",
+            "current_hostinger_git_blob_sha": "4c154ef0c2518cfaf70f68e10feb228263f0afb3",
+            "chars": 23266,
+            "bytes": 23385,
+            "status": "source_drift"
+          },
+          {
+            "route": "/cultura/biblioteca-rocinha/",
+            "pr32_manifest_source_sha": "8b3c48a2cf4c9b27c055a4339083365abbb6e8c4",
+            "current_hostinger_git_blob_sha": "07de1a4fc4ae8e43ba9d2784a7b3dc7f55787bb5",
+            "chars": 22866,
+            "bytes": 22978,
+            "status": "source_drift"
+          },
+          {
+            "route": "/cultura/bibliomaison/",
+            "pr32_manifest_source_sha": "1806b594ec146d483f4d37ad3301054281ee23ac",
+            "current_hostinger_git_blob_sha": "28109f9c069ebf6dd84cd6ce5d225bcb477c5c57",
+            "chars": 22754,
+            "bytes": 22878,
+            "status": "source_drift"
+          },
+          {
+            "route": "/cultura/casa-da-leitura/",
+            "pr32_manifest_source_sha": "7d4137f2b293a5901d329b53232131ee37842b36",
+            "current_hostinger_git_blob_sha": "b4cf73f4ea715823bbb76d5c17ecbbc70610478d",
+            "chars": 22928,
+            "bytes": 23030,
+            "status": "source_drift"
+          }
+        ]
+      },
+      "browser_preview_qa": "blocked: previously reproduced private nested preview shows Spanish shared navigation/CTA/footer/assistant and blank map; cannot approve new routes on that preview",
+      "published_new_routes": 0,
+      "added_to_fr_sitemap": 0,
+      "gsc": "not checked",
+      "production_files_changed": 0,
+      "pr_created": 0,
+      "blocker": "Existing translations are staging dictionaries keyed to older source blobs. The 35 checked current Hostinger pages all have different Git blob hashes; PR32 change list contains dictionaries/scripts, no complete FR HTML. Shared runtime QA defect remains.",
+      "next": "Reconcile current live source for at least 30 unique routes and compare with approved ES/PT-BR/EN; repair the private FR renderer and dynamic elements before visual/functional QA. Do not deploy candidates until all gates pass."
     }
   },
   "last_run": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T03:22:00Z",
-    "production_head": "4126658edd859d5fc67d0b502f585f8a6dcdbb30",
+    "checked_at_utc": "2026-12-02T03:32:12Z",
+    "control_branch_head_before": "26a1b142be569d97c0fd32330cdfdfa6a43eb0a2",
+    "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "new_pages_published": 0,
     "fr_sitemap_routes": 175,
     "fr_sitemap_denominator": 1196,
     "fr_sitemap_presence_percent": 14.63,
     "gsc": "not checked",
     "batch_target": 30,
-    "pr35": {
-      "dictionary_files": 55,
-      "routes_already_in_fr_sitemap": 47,
-      "routes_missing_from_fr_sitemap": 8,
-      "current_source_hashes_checked_this_run": 0
+    "pr32": {
+      "branch": "integration/fr-guia-20261113",
+      "unique_routes": 162,
+      "routes_already_in_fr_sitemap": 38,
+      "routes_absent_from_fr_sitemap": 124,
+      "changed_files": 215,
+      "json_files": 208,
+      "html_routes_in_change_list": 0
     },
-    "note": "PR35 has 55 FR restaurant dictionary files, not 50. 47 map to routes already present in the FR sitemap; 8 missing routes need source/hash match and runtime QA. No new routes published."
+    "source_hash_audit": {
+      "checked": 35,
+      "matches": 0,
+      "drift": 35,
+      "sections": {
+        "consejos": 25,
+        "cultura": 10
+      }
+    },
+    "note": "No pages, previews, translation pairs or production files were created or changed."
   },
-  "next": "PR35 has only 8 dictionary-backed restaurant routes missing from FR sitemap. Reconcile these against current Hostinger source, then expand from PR32 and other recovered sections to a 30-route batch; do not count already-listed pages."
+  "next": "Reconcile current live source for at least 30 unique routes and compare with approved ES/PT-BR/EN; repair the private FR renderer and dynamic elements before visual/functional QA. Do not deploy candidates until all gates pass.",
+  "pr32_recovery": {
+    "branch": "integration/fr-guia-20261113",
+    "unique_routes": 162,
+    "routes_already_in_fr_sitemap": 38,
+    "routes_absent_from_fr_sitemap": 124,
+    "changed_files": 215,
+    "json_files": 208,
+    "html_routes_in_change_list": 0
+  }
 }
