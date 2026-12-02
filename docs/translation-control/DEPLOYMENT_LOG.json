@@ -1951,15 +1951,21 @@
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
   "rules": "Append actual URLs, commit, timestamp, HTTP and QA evidence, deployment outcome, counts and blockers. Never mark indexed without GSC evidence.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "last_run": {
-    "date": "2026-12-01",
-    "checked_at_utc": "2026-12-02T01:39:18Z",
+    "date": "2026-12-02",
+    "checked_at_utc": "2026-12-02T01:55:00Z",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "control_head_before": "3f387f7a0e257b67565400c5e67af90b4049d0f7",
+    "control_head_before": "[queue commit]",
     "route": "/gastronomia/coisas-de-bamba/",
-    "status": "prepared PR130 draft; not published",
-    "production_changed": false
+    "status": "PR130 closed unmerged after visual/runtime QA; no production deployment",
+    "production_changed": false,
+    "qa": {
+      "main_copy": "French",
+      "shared_ui": "Spanish",
+      "map": "blank/about:blank",
+      "responsive": "staging showed prior 340px/337px result; no canonical /fr runtime"
+    }
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -1974,12 +1980,12 @@
     "new_public_urls_this_run": 0,
     "new_indexable_urls_this_run": 0,
     "prepared_pages_this_run": 0,
-    "prepared_translation_pairs_this_run": 1,
-    "reused_draft_pairs_this_run": 6,
-    "recovered_dictionary_pairs_this_run": 25,
-    "source_routes_reconciled_this_run": 2,
+    "prepared_translation_pairs_this_run": 0,
+    "reused_draft_pairs_this_run": 0,
+    "recovered_dictionary_pairs_this_run": 0,
+    "source_routes_reconciled_this_run": 1,
     "production_changed": false,
-    "note": "This run reverified Boa Praça and Adega; reused six unapproved shared pairs, added one footer draft, and recovered 25 exact-key Adega dictionary pairs. Existing PR129 was confirmed open draft/noindex; no duplicate, no QA deployment, no publication. Sitemap 175/1196 is presence only; GSC not checked.",
+    "note": "No new pages counted. Coisas de Bamba branch preserved but PR130 closed unmerged after remote visual/runtime QA found shared UI Spanish and blank map. Existing 175 FR sitemap URLs are only presence, not content completeness nor Google indexation. Current requested target: minimum 30 completed pages per batch. Hourly master automation re-enabled; no QA guardrails relaxed.",
     "fr_sitemap_urls": 175,
     "fr_sitemap_denominator": 1196,
     "fr_sitemap_presence_percent": 14.63,
@@ -1987,6 +1993,8 @@
     "new_translation_pairs_this_run": 0,
     "staging_previews_deployed_this_run": 0,
     "gsc": "not checked",
-    "reused_translation_pairs_this_run": 47
-  }
+    "reused_translation_pairs_this_run": 47,
+    "pr130": "closed_unmerged"
+  },
+  "next": "Assemble a minimum-30-route batch from saved current-source translation pairs; publish only routes in the batch that pass all checks, without calling any draft or staging page a result."
 }
