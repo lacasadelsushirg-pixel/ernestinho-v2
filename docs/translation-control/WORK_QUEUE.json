@@ -374,7 +374,7 @@
   "last_run": {
     "event": "staging locale/script blocker confirmed",
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T16:45:22Z",
+    "checked_at_utc": "2026-12-02 17:32:05 UTC",
     "control_head_before": "7572daff44a093c1b7bb949ebee57cca22133172",
     "production_root_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
     "production_fr_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
@@ -446,7 +446,7 @@
   "urgent_tariffs": {
     "priority": "P0",
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T16:45:22Z",
+    "checked_at_utc": "2026-12-02 17:32:05 UTC",
     "control_head_before": "7572daff44a093c1b7bb949ebee57cca22133172",
     "production_root_ref": "revision/rendimiento-traducciones-81a904c",
     "production_root_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
