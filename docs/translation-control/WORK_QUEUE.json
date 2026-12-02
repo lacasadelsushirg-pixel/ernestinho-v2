@@ -368,51 +368,39 @@
       "action": "siguiente después"
     }
   ],
-  "target_batch": "Aim for 10–30 recovered candidate routes when source match and QA permit. Do not force a quota. Reconcile Hostinger first; if source, dynamic components or assets block a route, record it and move to the next independent candidate.",
+  "target_batch": "Minimum 30 complete pages per release batch, each fully reviewed in ES/PT-BR/EN/FR and passed route-level QA; never count drafts, staging, noindex or sitemap presence as publication. If fewer than 30 can pass, keep them unpublished, move past blocked routes to independent candidates and record the exact blocker; do not create another one-page draft PR.",
   "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "last_run": {
-    "event": "coisas-de-bamba-pr130-static-draft-runtime_qa_pending",
-    "date": "2026-12-01",
-    "checked_at_utc": "2026-12-02T01:39:18Z",
-    "control_head_before": "bca4aba99550399c499eefe190146aadc7dfd60f",
+    "event": "closed_coisas_de_bamba_preview_after_runtime_failure; resumed_30_page_batch_target",
+    "date": "2026-12-02",
+    "checked_at_utc": "2026-12-02T01:55:00Z",
+    "control_head_before": "e6a6239ad59c93838fad2e8a8870c7b834b32040",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "route": "/gastronomia/coisas-de-bamba/",
     "pr": 130,
-    "pr_state": "open_draft",
-    "commit": "841d678d8d9b8ecb6ae444b3d4a653252c27d1a6",
-    "base": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "source": {
-      "hostinger_chars": 46546,
-      "sha256": "af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59",
-      "saved_hash_match": true
+    "pr_state": "closed_unmerged",
+    "candidate_commit": "841d678d8d9b8ecb6ae444b3d4a653252c27d1a6",
+    "published": false,
+    "source_recovery": "current Hostinger source hash matched; 60 dictionary entries, 59 exact matches; 38 body pairs and 9 metadata/alt pairs reused; 0 new pairs",
+    "runtime_qa": {
+      "url": "https://www.ernestinhocarioca.com.br/fr-qa-adega-20261202/fr/gastronomia/adega-da-velha/",
+      "main_copy": "French",
+      "shared_navigation": "Spanish",
+      "language_controls": "ES/PT/EN; FR absent",
+      "assistant": "Spanish",
+      "cta_and_footer": "Spanish",
+      "map_iframe": "about:blank",
+      "publishable": false
     },
-    "recovery": {
-      "pr35_dictionary_pairs": 60,
-      "current_matches": 59,
-      "manual_pairs_reused": 38,
-      "metadata_alt_pairs_reused": 9,
-      "new_pairs": 0,
-      "visible_unmapped": 0
+    "result": {
+      "new_pages_published": 0,
+      "production_changed": false,
+      "fr_sitemap_urls": 175
     },
-    "static_qa": {
-      "images": "11/11 preserved",
-      "forms": 1,
-      "iframes": 1,
-      "sitejs": true,
-      "inline_js": "pass",
-      "lang": "fr",
-      "canonical_self": true,
-      "hreflang_count": 5,
-      "robots": "noindex,follow"
-    },
-    "runtime_qa": "pending; nested preview path causes Spanish shared UI and wrong canonical",
-    "sitemap_present": false,
-    "production_changed": false,
-    "new_public_urls": 0,
-    "new_indexable_urls": 0
+    "next": "Assemble and verify a 30-route release batch from saved dictionaries/manual memory, prioritizing routes with exact current-source matches. Do not create another single-route draft. Resolve canonical /fr runtime and dynamic French UI/maps before publishing; use Hostinger only, no global build."
   },
-  "next": "Continue with /gastronomia/iraja-redux/ from saved memory (source previously 39,271 chars, SHA-256 8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1, 61 manual pairs, 0 unmapped nodes). Reconcile current Hostinger source/hash, PR/branch overlap and sitemap before preparing. Keep PR129 and PR130 draft/noindex until canonical /fr runtime and dynamic/assets/responsive QA pass.",
+  "next": "Build a 30-route QA-ready batch from the existing approved translation memory. First make a valid canonical /fr runtime preview available or fix the page-local test harness without changing production; do not stage/publish isolated single pages.",
   "root_deploy_blocker": {
     "hostinger_live_chars": 52146,
     "github_ref": "revision/rendimiento-traducciones-81a904c",
