@@ -3246,5 +3246,5 @@
       "production_changed": false
     }
   ],
-  "execution_note": "2026-12-02 02:22Z: PR35 was inspected for recovery; it contains 50 French restaurant dictionaries. These are saved translation resources, not 50 verified current-source translations or publishable pages. No pairs were added and no route was published this run. Next run should hash-match the 50 dictionaries to current Hostinger ES sources, select at least 30 complete candidates, then solve canonical /fr runtime QA before any release."
+  "execution_note": "2026-12-02 03:22Z: Rechecked PR35 inventory against live FR sitemap. It contains 55 gastronomy dictionaries; 47 correspond to routes already present in the 175-URL FR sitemap, and eight routes are missing. This is dictionary/file inventory, not proof of current-source match or full translation. No new pairs/pages created. Next: hash-check the eight missing routes, then recover candidates from PR32/other branches to reach a genuine 30-page batch."
 }
