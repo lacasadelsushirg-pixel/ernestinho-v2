@@ -1954,18 +1954,15 @@
   "updated": "2026-12-02",
   "last_run": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T01:55:00Z",
-    "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "control_head_before": "517f6e29568af7cba40bdfcc6a1323755685457c",
-    "route": "/gastronomia/coisas-de-bamba/",
-    "status": "PR130 closed unmerged after visual/runtime QA; no production deployment",
+    "checked_at_utc": "2026-12-02T02:22:47Z",
+    "production_head": "4126658edd859d5fc67d0b502b95c5df0",
+    "status": "No deployment; PR35 dictionary inventory recovered",
     "production_changed": false,
-    "qa": {
-      "main_copy": "French",
-      "shared_ui": "Spanish",
-      "map": "blank/about:blank",
-      "responsive": "staging showed prior 340px/337px result; no canonical /fr runtime"
-    }
+    "fr_restaurant_dictionaries_found": 50,
+    "current_source_matches_checked": 0,
+    "new_public_urls": 0,
+    "batch_target": 30,
+    "note": "Dictionaries are source assets only. No page completed QA or was published. FR sitemap remains 175/1196 presence; Google indexation not checked."
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -1985,7 +1982,7 @@
     "recovered_dictionary_pairs_this_run": 0,
     "source_routes_reconciled_this_run": 1,
     "production_changed": false,
-    "note": "No new pages counted. Coisas de Bamba branch preserved but PR130 closed unmerged after remote visual/runtime QA found shared UI Spanish and blank map. Existing 175 FR sitemap URLs are only presence, not content completeness nor Google indexation. Current requested target: minimum 30 completed pages per batch. Hourly master automation re-enabled; no QA guardrails relaxed.",
+    "note": "Recovered evidence that PR35 contains 50 dictionaries. No current-source alignment or page QA was performed; no page counted. Next work is a grouped hash-match and 30-route QA batch.",
     "fr_sitemap_urls": 175,
     "fr_sitemap_denominator": 1196,
     "fr_sitemap_presence_percent": 14.63,
@@ -1994,7 +1991,9 @@
     "staging_previews_deployed_this_run": 0,
     "gsc": "not checked",
     "reused_translation_pairs_this_run": 47,
-    "pr130": "closed_unmerged"
+    "pr130": "closed_unmerged",
+    "pr35_fr_dictionaries_recovered_this_run": 50,
+    "current_source_matches_checked_this_run": 0
   },
-  "next": "Assemble a minimum-30-route batch from saved current-source translation pairs; publish only routes in the batch that pass all checks, without calling any draft or staging page a result."
+  "next": "Hash-check PR35 dictionaries against current Hostinger pages and batch the fully matched candidates; do not open one-page drafts."
 }
