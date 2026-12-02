@@ -4551,45 +4551,30 @@
   ],
   "execution_note": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 22:41:16 UTC",
-    "status": "Tariff priority continued; no translation strings added or reused.",
+    "checked_at_utc": "2026-12-02 23:30:13 UTC",
+    "status": "No translation strings were added or reused. Work stayed on the tariff publication blocker.",
     "translation_pairs_added": 0,
     "recovered_translation_pairs": 0,
     "reused_approved_pairs": 0,
     "translation_routes_published": 0,
-    "owner_source": {
-      "provenance": "Owner instruction dated 2026-12-02",
-      "facts": {
-        "full_day_until_inclusive_2026_12_21": "R$440, lunch included",
-        "full_day_from_2026_12_22": "R$470, lunch included",
-        "cristo_city_until_inclusive_2026_12_21": "R$255, lunch included",
-        "cristo_city_from_2026_12_22": "R$300, lunch included",
-        "remove_no_lunch_option": true
-      },
-      "translation_status": {
-        "fr_candidate": "visible in noindex staging; partial QA",
-        "es": "not prepared",
-        "pt_BR": "not prepared",
-        "en": "not prepared"
-      }
-    },
-    "blocker": "The authoritative owner facts are recorded but only the FR candidate contains the new copy; no production tariff pages are updated. Exact ES/PT-BR/EN sources and safe per-file Hostinger Git deployment remain unresolved.",
-    "next": "Reuse this owner-provided fact set verbatim in meaning; reconcile source HTML per locale/hash before translating, and do not count candidates/staging as published."
+    "tariff_pages_published": 0,
+    "source_hashes_checked": 0,
+    "source_memory_added": 0,
+    "blocker": "Este ciclo no encontró un destino Git de Hostinger que actualice solo las rutas tarifarias: la lista actual devuelve 44 repositorios, todos en carpetas de QA/previews; ninguno en public_html raíz ni en experiencias/. El auto-deploy de raíz sigue apuntando a revision/rendimiento-traducciones-81a904c y ejecuta npm run build + sincronización global. El staging FR muestra el contenido correcto pero no ofrece HTTP numérico ni 390/1440 con las interfaces disponibles.",
+    "next": "Mantener tarifas en P0. Resolver un despliegue Git per-file/per-route sin build global, o reconstruir un mecanismo Hostinger documentado y no destructivo; no sobreescribir public_html. Completar QA FR con HTTP y anchos 390/1440 desde un runner/browser con soporte de viewport; para Cristo City cargar/verificar las cinco imágenes lazy restantes. No afirmar publicación/indexación ni empezar otra tanda traducida antes de publicar/validar las tarifas."
   },
   "last_delta": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 22:41:16 UTC",
+    "checked_at_utc": "2026-12-02 23:30:13 UTC",
     "new_translation_entries": 0,
     "new_routes_published": 0,
     "source_hash_checks": 0,
-    "source_hash_matches": null,
     "translation_memory_reused": 0,
     "production_changed": false,
-    "tariff_fact_recorded": true,
-    "tariff_urls_rechecked": 8,
-    "tariff_urls_published": 0,
-    "fr_stage_candidates_reviewed": 2,
-    "notes": "Owner-authoritative prices recorded with provenance. No translation memory pairs added. Two FR tariff pages were reviewed only in noindex staging; no publication."
+    "staging_rendered_pages": 1,
+    "http_verified": false,
+    "batch30_met": false,
+    "notes": "No new page content. Hostinger's 44 listed Git deployments are isolated preview folders; root auto deployment is global. Existing tariff staging remains noindex and not published."
   },
   "owner_pause_checkpoint": {
     "date": "2026-12-02",
