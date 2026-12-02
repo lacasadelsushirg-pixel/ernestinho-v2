@@ -4478,28 +4478,21 @@
       "next": "Recover/translate current source for at least 30 distinct routes and solve the FR renderer shared components/map/form/scripts; run full 390/1440 QA and production HTTP checks before publishing."
     }
   ],
-  "execution_note": "2026-12-02 09:23Z: checked current HEADs/sitemap. Read PR32 private preview builder: it deliberately outputs noindex and removes non-JSON-LD scripts, so it omits dynamic runtime and is not a valid production QA substitute. No page published.",
+  "execution_note": {
+    "date": "2026-12-02",
+    "checked_at_utc": "2026-12-02T16:45:22Z",
+    "result": "No new translation strings or routes published. Tariff source reconciliation completed before resuming translation work.",
+    "source_reuse": "Existing approved translations were not overwritten; candidate ES branch is divergent/stale against live HTML; FR candidate is based on exact live FR files.",
+    "next": "Use current Hostinger source snapshots for all language ports after the root Git deployment mapping is verified."
+  },
   "last_delta": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T09:23:42Z",
-    "control_head_before": "ccb5e496290b178a089743bf721be609cdc2d01e",
-    "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "heads_changed": false,
-    "fr_sitemap_routes": 175,
-    "preview_script_inspected": "integration/fr-guia-20261113/scripts/build_fr_preview.py",
-    "script_observations": [
-      "preview renderer rewrites canonical to /fr and explicitly inserts robots noindex, follow",
-      "renderer drops non-JSON-LD scripts before output; this can omit live dynamic widgets/forms/maps and cannot substitute for production runtime QA"
-    ],
-    "pr_updates_since_previous": 0,
-    "new_pages_published": 0,
-    "new_indexable_pages": 0,
-    "production_changed": false,
-    "gsc": "not checked",
-    "blocker": "no fresh source or production-ready FR runtime QA; 129 previously checked PR32 sources remain source-drifted",
-    "next": "Fix/replace private renderer and validate dynamic FR UI/map/form/scripts against real current-source pages before attempting a 30-route publication batch."
-  }
-,
+    "new_translation_entries": 0,
+    "new_routes_published": 0,
+    "source_hash_checks": 8,
+    "source_hash_matches": null,
+    "notes": "Live root ES/PT-BR/EN files are longer/different from stale Git snapshots; candidate FR branch has only two files on exact release base."
+  },
   "owner_pause_checkpoint": {
     "date": "2026-12-02",
     "decision": "Owner authorized temporary Carioc-IA suspension across ES/PT-BR/EN/FR; exclude assistant QA from publication gate until reactivation. Preserve all other QA and code.",
