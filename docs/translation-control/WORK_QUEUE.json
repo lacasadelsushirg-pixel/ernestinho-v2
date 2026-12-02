@@ -373,19 +373,18 @@
   "updated": "2026-12-02",
   "last_run": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 20:35:31 UTC",
+    "checked_at_utc": "2026-12-02 21:32:40 UTC",
     "tariffs_complete": false,
+    "tariff_urls_checked": 8,
     "tariff_urls_published": 0,
     "translation_routes_published": 0,
-    "staging_previews": 2,
-    "staging_commit": "97811790c05f8e9c6ec0c9caf6b12ef4b2861fcc",
     "batch30_met": false,
     "production_changed": false,
     "gsc": "not checked",
-    "blocker": "La corrección FR ya elimina el fragmento de código y pasa el ancho móvil de 340 px (documento 337 px); cargan 9/9 imágenes. Aún no es publicable: quedan textos/etiquetas en español y un enlace interno /atracciones/cristo-redentor/ sin equivalente encontrado en el sitemap FR; 390/1440 px y HTTP numérico no verificados; las versiones ES/PT-BR/EN no están listas en un destino Git de raíz seguro.",
-    "next": "Completar una traducción FR editorialmente íntegra y corregir el enlace interno usando solo un destino FR existente; repetir QA 340/390/1440, precios, JSON-LD y formulario sin enviar WhatsApp. En paralelo, portar las tarifas a las fuentes actuales ES/PT-BR cuando se identifique y verifique un mecanismo Git de raíz. Mantener producción intacta hasta tener las cuatro versiones QA-pasadas; no empezar lotes de traducción generales antes de resolver estas tarifas."
+    "blocker": "Las 8 páginas publicadas aún tienen tarifas antiguas. Hostinger root usa build global/sync (prohibido); Git root ES no coincide con Hostinger (Full Day 20,711 vs 40,905 chars; Cristo City 10,580 vs 31,483), y los path PT/EN no existen en rama root consultada. Solo FR tiene Git mapeado a /fr y la candidata no supera QA editorial completa. Sin método Git incremental y fuentes actuales coherentes no es seguro publicar.",
+    "next": "Las 8 páginas vigentes de tarifas se leyeron en Hostinger: ninguna está actualizada. No desplegar hasta conseguir una publicación Git de Hostinger que afecte solo esos archivos, sin npm run build global/public_html. La raíz sí tiene auto-deploy desde revisión/rendimiento-traducciones-81a904c, pero el pipeline vuelve a generar/sincronizar 3.612 HTML y está prohibido. FR mantiene la discrepancia editorial conocida y no ha pasado QA completa. Siguiente: documentar/usar un mecanismo incremental per-file aprobado por Hostinger; actualizar las 8 fuentes contra contenido real, probar en staging noindex con QA funcional/diseño y recién entonces publicar; no abrir lotes generales antes de cerrar la prioridad tarifaria."
   },
-  "next": "Completar una versión francesa editorialmente íntegra y sustituir el enlace ES solo si existe un equivalente FR en sitemap (actualmente no hay página FR del guía Cristo); revisar 390/1440, JSON-LD y formulario. Para ES/PT/EN, determinar un flujo Git Hostinger que publique únicamente los archivos de tarifas sin ejecutar el build/sync global; mientras no exista, no desplegar. Después publicar las ocho URLs juntas solo tras QA de cuatro idiomas y verificar HTTP, canonical, hreflang, robots y sitemap.",
+  "next": "Las 8 páginas vigentes de tarifas se leyeron en Hostinger: ninguna está actualizada. No desplegar hasta conseguir una publicación Git de Hostinger que afecte solo esos archivos, sin npm run build global/public_html. La raíz sí tiene auto-deploy desde revisión/rendimiento-traducciones-81a904c, pero el pipeline vuelve a generar/sincronizar 3.612 HTML y está prohibido. FR mantiene la discrepancia editorial conocida y no ha pasado QA completa. Siguiente: documentar/usar un mecanismo incremental per-file aprobado por Hostinger; actualizar las 8 fuentes contra contenido real, probar en staging noindex con QA funcional/diseño y recién entonces publicar; no abrir lotes generales antes de cerrar la prioridad tarifaria.",
   "root_deploy_blocker": {
     "0": "N",
     "1": "o",
@@ -587,7 +586,7 @@
     "197": "n",
     "198": "t",
     "199": ".",
-    "checked_at_utc": "2026-12-02 20:39:48 UTC",
+    "checked_at_utc": "2026-12-02 21:32:40 UTC",
     "verified": true,
     "hostinger_auto_deploy": {
       "branch": "revision/rendimiento-traducciones-81a904c",
@@ -600,7 +599,17 @@
       "safe_for_requested_tariff_publication": false,
       "reason": "Owner prohibits full/global production build; do not trigger this deploy."
     },
-    "next": "Completar una versión francesa editorialmente íntegra y sustituir el enlace ES solo si existe un equivalente FR en sitemap (actualmente no hay página FR del guía Cristo); revisar 390/1440, JSON-LD y formulario. Para ES/PT/EN, determinar un flujo Git Hostinger que publique únicamente los archivos de tarifas sin ejecutar el build/sync global; mientras no exista, no desplegar. Después publicar las ocho URLs juntas solo tras QA de cuatro idiomas y verificar HTTP, canonical, hreflang, robots y sitemap."
+    "next": "Las 8 páginas vigentes de tarifas se leyeron en Hostinger: ninguna está actualizada. No desplegar hasta conseguir una publicación Git de Hostinger que afecte solo esos archivos, sin npm run build global/public_html. La raíz sí tiene auto-deploy desde revisión/rendimiento-traducciones-81a904c, pero el pipeline vuelve a generar/sincronizar 3.612 HTML y está prohibido. FR mantiene la discrepancia editorial conocida y no ha pasado QA completa. Siguiente: documentar/usar un mecanismo incremental per-file aprobado por Hostinger; actualizar las 8 fuentes contra contenido real, probar en staging noindex con QA funcional/diseño y recién entonces publicar; no abrir lotes generales antes de cerrar la prioridad tarifaria.",
+    "repository_count": 44,
+    "hostinger_root_git_mapping": {
+      "branch": "revision/rendimiento-traducciones-81a904c",
+      "directory": "",
+      "auto_deployment_enabled": true,
+      "build": "npm run build",
+      "sync": "dist to public_html",
+      "global_build_prohibited": true
+    },
+    "safe_for_route_only_publish": false
   },
   "pr32_recovery": {
     "branch": "integration/fr-guia-20261113",
@@ -637,13 +646,13 @@
   "urgent_tariffs": {
     "priority": "P0",
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 20:39:48 UTC",
+    "checked_at_utc": "2026-12-02 21:32:40 UTC",
     "control_head_before": "7572daff44a093c1b7bb949ebee57cca22133172",
     "production_root_ref": "revision/rendimiento-traducciones-81a904c",
     "production_root_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
     "production_fr_ref": "release/fr-public-initial-20261115",
     "production_fr_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "hostinger_repository_count": 43,
+    "hostinger_repository_count": 44,
     "hostinger_root_git_mapping": "configured to document root, but deploy executes global build/sync and is unsafe",
     "hostinger_fr_git_mapping": "release/fr-public-initial-20261115 -> /fr",
     "root_git_mapping_blocker": "Hostinger sí tiene auto-despliegue Git para revisión/rendimiento-traducciones-81a904c en la raíz (directorio vacío), pero el pipeline corre npm run build y sincroniza todo public_html con 3.612 HTML; aunque declara renderizar 0 rutas en este build, es un flujo global prohibido. No usarlo para esta publicación. El mapeo FR sí existe y solo cubre /fr.",
@@ -715,8 +724,8 @@
       "status": "not deployed; root mapping unavailable",
       "safety": "do not deploy root; preserve reversible lazy-load change and UI removal patch on branch"
     },
-    "blocker": "Hostinger sí tiene auto-despliegue Git para revisión/rendimiento-traducciones-81a904c en la raíz (directorio vacío), pero el pipeline corre npm run build y sincroniza todo public_html con 3.612 HTML; aunque declara renderizar 0 rutas en este build, es un flujo global prohibido. No usarlo para esta publicación. El mapeo FR sí existe y solo cubre /fr.",
-    "next": "Corregir el desbordamiento de Full Day en fuente FR y repetir QA a 390 y 1440 px; confirmar páginas/JSON-LD y formulario. Obtener el mapeo Git real del document root y portar tarifas contra las ocho fuentes actuales ES/PT-BR/EN/FR antes de publicación. No traducir ni publicar otros lotes hasta cerrar la tarifa.",
+    "blocker": "Las 8 páginas publicadas aún tienen tarifas antiguas. Hostinger root usa build global/sync (prohibido); Git root ES no coincide con Hostinger (Full Day 20,711 vs 40,905 chars; Cristo City 10,580 vs 31,483), y los path PT/EN no existen en rama root consultada. Solo FR tiene Git mapeado a /fr y la candidata no supera QA editorial completa. Sin método Git incremental y fuentes actuales coherentes no es seguro publicar.",
+    "next": "Las 8 páginas vigentes de tarifas se leyeron en Hostinger: ninguna está actualizada. No desplegar hasta conseguir una publicación Git de Hostinger que afecte solo esos archivos, sin npm run build global/public_html. La raíz sí tiene auto-deploy desde revisión/rendimiento-traducciones-81a904c, pero el pipeline vuelve a generar/sincronizar 3.612 HTML y está prohibido. FR mantiene la discrepancia editorial conocida y no ha pasado QA completa. Siguiente: documentar/usar un mecanismo incremental per-file aprobado por Hostinger; actualizar las 8 fuentes contra contenido real, probar en staging noindex con QA funcional/diseño y recién entonces publicar; no abrir lotes generales antes de cerrar la prioridad tarifaria.",
     "hostinger_git_repositories": 43,
     "hostinger_fr_mapping": "release/fr-public-initial-20261115 -> /fr",
     "live_head_changes_since_previous": false,
@@ -756,7 +765,100 @@
       "deployment_success": true,
       "visual_qa": "Full Day 340px no overflow; 9/9 imgs loaded; visible mixed Spanish copy and ES internal link remain."
     },
-    "root_build_global_prohibited": true
+    "root_build_global_prohibited": true,
+    "live_tariff_source_reconciliation": {
+      "checked_at_utc": "2026-12-02 21:32:40 UTC",
+      "files_read": 8,
+      "routes": [
+        {
+          "locale": "es",
+          "route": "/experiencias/full-day-rio/",
+          "hostinger_path": "experiencias/full-day-rio/index.html",
+          "hostinger_chars": 40905,
+          "live_prices": "R$430",
+          "git_ref": "revision/rendimiento-traducciones-81a904c",
+          "git_path": "experiencias/full-day-rio/index.html",
+          "git_blob": "90673988f90695da49e8507909bd4ea5d9108bf2",
+          "git_chars": 20711,
+          "exact_match": false
+        },
+        {
+          "locale": "pt-BR",
+          "route": "/pt/experiencias/full-day-rio/",
+          "hostinger_path": "pt/experiencias/full-day-rio/index.html",
+          "hostinger_chars": 40851,
+          "live_prices": "R$430",
+          "git_ref": "revision/rendimiento-traducciones-81a904c",
+          "git_path": "pt/experiencias/full-day-rio/index.html",
+          "git_status": 404
+        },
+        {
+          "locale": "en",
+          "route": "/en/experiencias/full-day-rio/",
+          "hostinger_path": "en/experiencias/full-day-rio/index.html",
+          "hostinger_chars": 40453,
+          "live_prices": "R$430",
+          "git_ref": "revision/rendimiento-traducciones-81a904c",
+          "git_path": "en/experiencias/full-day-rio/index.html",
+          "git_status": 404
+        },
+        {
+          "locale": "fr",
+          "route": "/fr/experiencias/full-day-rio/",
+          "hostinger_path": "fr/experiencias/full-day-rio/index.html",
+          "hostinger_chars": 21850,
+          "live_prices": "R$430",
+          "git_ref": "release/fr-public-initial-20261115",
+          "git_path": "experiencias/full-day-rio/index.html",
+          "git_blob": "f6a1c87a4c1c924529507ef642c4683370678c2f",
+          "exact_match": true
+        },
+        {
+          "locale": "es",
+          "route": "/experiencias/cristo-city-tour/",
+          "hostinger_path": "experiencias/cristo-city-tour/index.html",
+          "hostinger_chars": 31483,
+          "live_prices": "R$230 without lunch / R$250 with lunch",
+          "git_ref": "revision/rendimiento-traducciones-81a904c",
+          "git_path": "experiencias/cristo-city-tour/index.html",
+          "git_blob": "1308bd95729238c1a1412b0636925a8589b5aa85",
+          "git_chars": 10580,
+          "exact_match": false
+        },
+        {
+          "locale": "pt-BR",
+          "route": "/pt/experiencias/cristo-city-tour/",
+          "hostinger_path": "pt/experiencias/cristo-city-tour/index.html",
+          "hostinger_chars": 31487,
+          "live_prices": "R$230 without lunch / R$250 with lunch",
+          "git_ref": "revision/rendimiento-traducciones-81a904c",
+          "git_path": "pt/experiencias/cristo-city-tour/index.html",
+          "git_status": 404
+        },
+        {
+          "locale": "en",
+          "route": "/en/experiencias/cristo-city-tour/",
+          "hostinger_path": "en/experiencias/cristo-city-tour/index.html",
+          "hostinger_chars": 31315,
+          "live_prices": "R$230 without lunch / R$250 with lunch",
+          "git_ref": "revision/rendimiento-traducciones-81a904c",
+          "git_path": "en/experiencias/cristo-city-tour/index.html",
+          "git_status": 404
+        },
+        {
+          "locale": "fr",
+          "route": "/fr/experiencias/cristo-city-tour/",
+          "hostinger_path": "fr/experiencias/cristo-city-tour/index.html",
+          "hostinger_chars": 11266,
+          "live_prices": "R$230 without lunch / R$250 with lunch",
+          "git_ref": "release/fr-public-initial-20261115",
+          "git_path": "experiencias/cristo-city-tour/index.html",
+          "git_blob": "2747f30e46b34a1948b979b71fa4a91ade2d5603",
+          "exact_match": true
+        }
+      ],
+      "root_build_safe": false
+    }
   },
   "staging_blocker": {
     "pr": 32,
