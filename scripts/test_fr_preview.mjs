@@ -8,7 +8,7 @@ import path from 'node:path';
 const [directory, screenshots, rawPrefix = ''] = process.argv.slice(2);
 const urlPrefix = rawPrefix.replace(/\/+$/, '');
 if (urlPrefix && (!/^\/[A-Za-z0-9][A-Za-z0-9._/-]*$/.test(urlPrefix) || urlPrefix.includes('..') || urlPrefix.includes('//'))) throw new Error('Unsafe staging URL prefix');
-if (!directory) throw new Error('Usage: node scripts/test_fr_preview.mjs PREVIEW_DIR [SCREENSHOTS_DIR]');
+if (!directory) throw new Error('Usage: node scripts/test_fr_preview.mjs PREVIEW_DIR [SCREENSHOTS_DIR] [URL_PREFIX]');
 const root = path.resolve(directory);
 const manifest = JSON.parse(readFileSync(path.join(root, 'fr-preview-manifest.json'), 'utf8'));
 const routes = new Set(manifest.routes.map(entry => entry.source));
