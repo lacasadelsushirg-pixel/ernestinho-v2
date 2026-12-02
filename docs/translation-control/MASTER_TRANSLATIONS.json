@@ -18863,19 +18863,23 @@
     }
   },
   "last_run": {
+    "status": "Dos páginas FR verificadas solo en staging; ninguna URL de producción publicada",
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 18:27:26 UTC",
-    "delta_since_previous": "No production HEAD, tariff branch, PR #32, or Hostinger Git mapping change detected.",
+    "checked_at_utc": "2026-12-02 19:36:22 UTC",
+    "delta_since_previous": "HEAD de producción ES y FR sin cambios; se corrigieron dos archivos de tarifa FR y se desplegaron a una carpeta Hostinger aislada. La revisión visual detectó overflow móvil en Full Day.",
     "root_deploy_mapping_verified": false,
     "tariff_urls_published": 0,
     "translation_routes_published": 0,
     "batch30_met": false,
     "production_changed": false,
     "gsc": "not checked",
-    "blocker": "No verified root Git target; the known FR staging builder still drops dynamic scripts and fails locale detection beneath a nested prefix.",
-    "next": "Resume implementation only when a current production checkout/build is available for end-to-end staging QA."
+    "staging_pages_deployed": 2,
+    "staging_branch": "qa/fr-tarifas-preview-20261202",
+    "staging_commit": "dab74149c1e0fd769598153cc97f7b7181daf7d6",
+    "blocker": "La candidata FR está corregida, pero no se publica: Full Day desborda a 340 px (documento 519–520 px frente a viewport 340); no se pudo verificar a 390/1440 px. El destino Git de producción ES/PT-BR/EN sigue sin mapearse; la rama ES de tarifas está divergida/obsoleta. Solo se desplegó a staging aislado noindex.",
+    "next": "Corregir el desbordamiento de Full Day en fuente FR y repetir QA a 390 y 1440 px; confirmar páginas/JSON-LD y formulario. Obtener el mapeo Git real del document root y portar tarifas contra las ocho fuentes actuales ES/PT-BR/EN/FR antes de publicación. No traducir ni publicar otros lotes hasta cerrar la tarifa."
   },
-  "next": "Obtain/prepare current production source checkout and a staging mapping that presents /fr as a recognized locale; modify the builder to preserve required page scripts while using the reversible Carioc-IA-disabled state; run one route end-to-end. In parallel, update Cristo metadata on the FR tariff branch and port rates against current sources only after root deployment is safe.",
+  "next": "Corregir el desbordamiento de Full Day en fuente FR y repetir QA a 390 y 1440 px; confirmar páginas/JSON-LD y formulario. Obtener el mapeo Git real del document root y portar tarifas contra las ocho fuentes actuales ES/PT-BR/EN/FR antes de publicación. No traducir ni publicar otros lotes hasta cerrar la tarifa.",
   "pr32_recovery": {
     "branch": "integration/fr-guia-20261113",
     "manifest_route_count": 162,
@@ -18910,8 +18914,8 @@
   },
   "urgent_tariff_checkpoint": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 17:32:05 UTC",
-    "control_head_before": "d72594b1019e319aa7b3147ba7ffc3ad02188b47",
+    "checked_at_utc": "2026-12-02 19:36:22 UTC",
+    "control_head_before": "576ef51ad01755ab9bc5bb0dc65a5f55fcc41320",
     "production_root_ref": "revision/rendimiento-traducciones-81a904c",
     "production_root_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
     "production_fr_ref": "release/fr-public-initial-20261115",
@@ -18941,27 +18945,60 @@
     },
     "tariff_branch_fr": {
       "ref": "fix/tarifas-tours-diciembre-20261202-fr",
-      "head": "2ee9e822bfc5bbfb87adede7098ba974a0e80f33",
-      "status": "two-file diff against exact live FR base; candidate pricing correct, but not yet deployed"
+      "head": "e912983bafbc640d472b5d37e3b13e4d74e4ffa0",
+      "commits": [
+        "3aa0701aa48c461c3894bea106ed48bff4abe1a4",
+        "e912983bafbc640d472b5d37e3b13e4d74e4ffa0"
+      ],
+      "status": "two exact-scope FR tariff pages based on current FR production; staged only, not deployed to /fr"
     },
     "tariff_qa": {
       "full_day_fr": {
         "old_live_amounts": "R$430",
-        "candidate": "R$440 through 2026-12-21 inclusive; R$470 from 2026-12-22; lunch included; form date switches at 2026-12-22",
-        "images_preserved": true,
-        "form_preserved": true,
-        "canonical_hreflang_robots_preserved": true
-      },
-      "cristo_city_fr": {
-        "old_live_amounts": "R$250 with lunch / R$230 without lunch",
-        "candidate": "R$255 through 2026-12-21 inclusive; R$300 from 2026-12-22; lunch included; old no-lunch amounts/options removed; CTA shows both periods",
+        "candidate": "R$440 through 2026-12-21 inclusive; R$470 from 2026-12-22; lunch included; date is optional and WhatsApp rate logic was simulated for 12/21, 12/22, and blank date (both periods)",
         "images_preserved": true,
         "form_preserved": true,
         "canonical_hreflang_robots_preserved": true,
-        "remaining_issue": "WebPage JSON-LD description does not yet include the two periods/prices and lunch; complete structured-data QA before release"
+        "staging_url": "https://www.ernestinhocarioca.com.br/fr-qa-tarifas-preview-20261202/experiencias/full-day-rio/",
+        "browser_visual": "French copy and both prices visible; no Carioc-IA; staging meta robots noindex,follow; canonical remains production /fr path; WhatsApp submit not sent",
+        "responsive_340": {
+          "viewport": 340,
+          "document": 519,
+          "body": 520,
+          "status": "FAIL horizontal overflow"
+        },
+        "responsive_390": "not checked",
+        "responsive_1440": "not checked",
+        "http_numeric": "not captured",
+        "images_loaded": "some images visible; full lazy-image set not checked"
       },
-      "live_http_visual": "current live FR Full Day still shows R$430; browser read lang=fr, robots=index,follow, viewport 340px/document 337px (no horizontal overflow)",
-      "remaining_qa": "candidate FR interactive script syntax and full responsive/dynamic QA not completed; no candidate deployed"
+      "cristo_city_fr": {
+        "old_live_amounts": "R$250 with lunch / R$230 without lunch",
+        "candidate": "R$255 through 2026-12-21 inclusive; R$300 from 2026-12-22; lunch included; no-lunch option and old amounts removed; pricing added to metadata and WebPage JSON-LD descriptions",
+        "images_preserved": true,
+        "form_preserved": true,
+        "canonical_hreflang_robots_preserved": true,
+        "staging_url": "https://www.ernestinhocarioca.com.br/fr-qa-tarifas-preview-20261202/experiencias/cristo-city-tour/",
+        "browser_visual": "French copy and both prices/lunch visible; no Carioc-IA; meta robots noindex,follow; canonical remains production /fr path; page fits 340px (document width 337); 1440px not checked",
+        "responsive_340": {
+          "viewport": 340,
+          "document": 337,
+          "status": "pass no horizontal overflow"
+        },
+        "responsive_390": "not checked",
+        "responsive_1440": "not checked",
+        "http_numeric": "not captured",
+        "images_loaded": "2 of 7 initially; lazy remainder not checked"
+      },
+      "stage": {
+        "branch": "qa/fr-tarifas-preview-20261202",
+        "commit": "dab74149c1e0fd769598153cc97f7b7181daf7d6",
+        "directory": "fr-qa-tarifas-preview-20261202",
+        "preview_count": 2,
+        "robots": "noindex,follow",
+        "deployment": "Hostinger Git successful",
+        "publications": 0
+      }
     },
     "carioc_ia_pause": {
       "requested": "temporary reversible pause; preserve source and configuration",
@@ -18971,44 +19008,52 @@
       "status": "not deployed; root mapping unavailable",
       "safety": "do not deploy root; preserve reversible lazy-load change and UI removal patch on branch"
     },
-    "blocker": "No verified Hostinger Git deployment target to root ES/PT/EN; ES tariff branch is stale/divergent and not source-matched. FR patch is narrowly scoped but Cristo JSON-LD needs price/lunch update and interactive/responsive QA. Therefore no safe consistent four-language tariff publication this execution.",
-    "next": "Resolve a verified Hostinger root Git target using current production ref; port tariff changes against exact current ES/PT/EN live sources; update Cristo WebPage JSON-LD on FR branch; run script/content/visual QA, then publish the 8 URLs in controlled language-aligned batches. Keep Carioc-IA pause code reversible and unpublished until an authorized root Git mapping exists."
+    "blocker": "La candidata FR está corregida, pero no se publica: Full Day desborda a 340 px (documento 519–520 px frente a viewport 340); no se pudo verificar a 390/1440 px. El destino Git de producción ES/PT-BR/EN sigue sin mapearse; la rama ES de tarifas está divergida/obsoleta. Solo se desplegó a staging aislado noindex.",
+    "next": "Corregir el desbordamiento de Full Day en fuente FR y repetir QA a 390 y 1440 px; confirmar páginas/JSON-LD y formulario. Obtener el mapeo Git real del document root y portar tarifas contra las ocho fuentes actuales ES/PT-BR/EN/FR antes de publicación. No traducir ni publicar otros lotes hasta cerrar la tarifa."
   },
   "staging_recovery_checkpoint": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 17:32:05 UTC",
-    "control_head_before": "7572daff44a093c1b7bb949ebee57cca22133172",
+    "checked_at_utc": "2026-12-02 19:36:22 UTC",
+    "control_head_before": "576ef51ad01755ab9bc5bb0dc65a5f55fcc41320",
     "production_root_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
     "production_fr_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
     "hostinger_git_repositories": 43,
     "hostinger_root_git_mapping": "none verified",
     "hostinger_fr_mapping": "release/fr-public-initial-20261115 -> /fr",
     "live_head_changes_since_previous": false,
-    "tariff_urls_checked": 8,
+    "tariff_urls_checked": 2,
     "tariff_urls_published": 0,
     "translation_routes_published": 0,
     "batch30_met": false,
     "production_changed": false,
     "gsc": "not checked",
-    "tariff_blocker": "No verified root Git mapping; ES candidate branch remains divergent/stale; FR candidate has accurate text but Cristo JSON-LD and interactive QA incomplete. No safe consistent four-language deployment.",
+    "tariff_blocker": "La candidata FR está corregida, pero no se publica: Full Day desborda a 340 px (documento 519–520 px frente a viewport 340); no se pudo verificar a 390/1440 px. El destino Git de producción ES/PT-BR/EN sigue sin mapearse; la rama ES de tarifas está divergida/obsoleta. Solo se desplegó a staging aislado noindex.",
     "staging": {
-      "pr": 32,
-      "branch": "integration/fr-guia-20261113",
-      "draft": true,
-      "head": "91ef628c144c9bd3f7891e8e21bd4dae65750ad5",
-      "script": "scripts/build_fr_preview.py",
-      "script_blob": "38babb9e16120413f395521d061f01b76805bc77",
-      "confirmed_code": [
-        "french_page removes data-ec-locale-routes",
-        "french_page removes .ec-cariocia markup",
-        "french_page drops every script except application/ld+json",
-        "build copies only scripts/fr-preview-browser.js as /assets/js/fr-preview.js",
-        "preview output contains /fr routes under a nested staging directory"
+      "branch": "qa/fr-tarifas-preview-20261202",
+      "commit": "dab74149c1e0fd769598153cc97f7b7181daf7d6",
+      "directory": "fr-qa-tarifas-preview-20261202",
+      "urls": [
+        "https://www.ernestinhocarioca.com.br/fr-qa-tarifas-preview-20261202/experiencias/full-day-rio/",
+        "https://www.ernestinhocarioca.com.br/fr-qa-tarifas-preview-20261202/experiencias/cristo-city-tour/"
       ],
-      "router_live": "assets/js/locale-routing.js at Hostinger blob length 2338; routeParts only matches ^/(pt|en|fr)(/|$); hasLocaleRoutes requires data-ec-locale-routes=true",
-      "result": "nested staging path is not detected as FR, locale bootstrap and dynamic page scripts are removed; this explains Spanish shared UI and blank dynamic sections in prior stage QA",
-      "workspace_blocker": "workspace has no repository checkout or production dist, so branch generator cannot be safely patched and executed end-to-end here"
+      "routes": [
+        "/experiencias/full-day-rio/",
+        "/experiencias/cristo-city-tour/"
+      ],
+      "preview_count": 2,
+      "robots": "noindex,follow",
+      "deployment_success": true,
+      "visual_qa": {
+        "full_day_340_overflow": true,
+        "cristo_340_overflow": false,
+        "language": "French",
+        "carioc_ia": "not shown",
+        "canonical": "production /fr routes",
+        "responsive_390": "not checked",
+        "responsive_1440": "not checked"
+      },
+      "purpose": "isolated tariff preview only; not production; not indexable"
     },
-    "next": "Obtain/prepare current production source checkout and a staging mapping that presents /fr as a recognized locale; modify the builder to preserve required page scripts while using the reversible Carioc-IA-disabled state; run one route end-to-end. In parallel, update Cristo metadata on the FR tariff branch and port rates against current sources only after root deployment is safe."
+    "next": "Corregir el desbordamiento de Full Day en fuente FR y repetir QA a 390 y 1440 px; confirmar páginas/JSON-LD y formulario. Obtener el mapeo Git real del document root y portar tarifas contra las ocho fuentes actuales ES/PT-BR/EN/FR antes de publicación. No traducir ni publicar otros lotes hasta cerrar la tarifa."
   }
 }

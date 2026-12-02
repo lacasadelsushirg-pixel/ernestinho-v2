@@ -4480,28 +4480,27 @@
   ],
   "execution_note": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 18:27:26 UTC",
-    "delta_since_previous": "No production HEAD, tariff branch, PR #32, or Hostinger Git mapping change detected.",
-    "root_deploy_mapping_verified": false,
-    "tariff_urls_published": 0,
+    "checked_at_utc": "2026-12-02 19:36:22 UTC",
+    "status": "No new translation pairs; FR tariff candidate corrections were staged for QA only.",
+    "translation_pairs_added": 0,
     "translation_routes_published": 0,
-    "batch30_met": false,
-    "production_changed": false,
-    "gsc": "not checked",
-    "blocker": "No verified root Git target; the known FR staging builder still drops dynamic scripts and fails locale detection beneath a nested prefix.",
-    "next": "Resume implementation only when a current production checkout/build is available for end-to-end staging QA.",
-    "reused_translation_entries": 0
+    "source_reuse": "No saved translation pairs needed for rate correction.",
+    "blocker": "La candidata FR está corregida, pero no se publica: Full Day desborda a 340 px (documento 519–520 px frente a viewport 340); no se pudo verificar a 390/1440 px. El destino Git de producción ES/PT-BR/EN sigue sin mapearse; la rama ES de tarifas está divergida/obsoleta. Solo se desplegó a staging aislado noindex.",
+    "next": "Corregir el desbordamiento de Full Day en fuente FR y repetir QA a 390 y 1440 px; confirmar páginas/JSON-LD y formulario. Obtener el mapeo Git real del document root y portar tarifas contra las ocho fuentes actuales ES/PT-BR/EN/FR antes de publicación. No traducir ni publicar otros lotes hasta cerrar la tarifa."
   },
   "last_delta": {
     "date": "2026-12-02",
+    "checked_at_utc": "2026-12-02 19:36:22 UTC",
     "new_translation_entries": 0,
     "new_routes_published": 0,
-    "source_hash_checks": 8,
+    "source_hash_checks": 0,
     "source_hash_matches": null,
-    "notes": "Live root ES/PT-BR/EN files are longer/different from stale Git snapshots; candidate FR branch has only two files on exact release base.",
-    "staging_script_review": "nested staging path is not detected as FR, locale bootstrap and dynamic page scripts are removed; this explains Spanish shared UI and blank dynamic sections in prior stage QA",
-    "checked_at_utc": "2026-12-02 18:27:26 UTC",
-    "head_changed": false
+    "head_changed": false,
+    "tariff_candidate_commits": [
+      "3aa0701aa48c461c3894bea106ed48bff4abe1a4",
+      "e912983bafbc640d472b5d37e3b13e4d74e4ffa0"
+    ],
+    "notes": "Two FR tour pages were corrected and deployed only to noindex Hostinger staging. Date-rate logic was synthetically tested at 2026-12-21, 2026-12-22 and blank date; no WhatsApp was sent. Responsive overflow on Full Day at 340 px blocks release; no new translation memory pairs."
   },
   "owner_pause_checkpoint": {
     "date": "2026-12-02",
