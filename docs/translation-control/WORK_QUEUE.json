@@ -368,22 +368,31 @@
       "action": "siguiente después"
     }
   ],
-  "target_batch": "Minimum 30 complete pages per release batch after current-source/hash match, four-language completeness, route QA and Hostinger verification. PR35 contains 50 FR restaurant dictionaries; recover and validate as a grouped batch. Do not count dictionaries, branches, staging, drafts, noindex or sitemap presence as publication. If fewer than 30 pass, do not publish an incomplete batch; document the exact blocker and continue another independent batch.",
+  "target_batch": "Minimum 30 complete and QA-passed new pages per release batch; existing FR sitemap routes, dictionaries, branches, staging, drafts and noindex pages do not count. PR35 provides 55 dictionaries but 47 map to already-listed FR routes; only eight missing routes are candidates, pending current-source/hash and runtime QA.",
   "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push.",
   "updated": "2026-12-02",
   "last_run": {
-    "event": "recovered_pr35_dictionary_inventory_for_batch30",
+    "event": "pr35_live_sitemap_route_reconciliation",
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T02:22:47Z",
-    "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "pr35_changed_files": 64,
-    "fr_restaurant_dictionaries": 50,
-    "exact_current_source_matches_checked_this_run": 0,
-    "publishable_new_pages": 0,
-    "production_changed": false,
-    "next": "Match PR35's 50 dictionaries to live Hostinger restaurant pages and hash manifests. Assemble 30 complete pages from exact/current source alignments; resolve dynamic FR runtime before publication."
+    "checked_at_utc": "2026-12-02T03:22:00Z",
+    "production_head": "4126658edd859d5fc67d0b502f585f8a6dcdbb30",
+    "pr35_dictionary_files": 55,
+    "already_in_fr_sitemap": 47,
+    "missing_fr_routes": 8,
+    "missing_routes": [
+      "/gastronomia/adega-da-velha/",
+      "/gastronomia/coisas-de-bamba/",
+      "/gastronomia/iraja-redux/",
+      "/gastronomia/kurt-leblon/",
+      "/gastronomia/oteque/",
+      "/gastronomia/plage-cafe/",
+      "/gastronomia/rotisseria-sirio-libaneza/",
+      "/gastronomia/talho-capixaba-ipanema/"
+    ],
+    "new_published_pages": 0,
+    "production_changed": false
   },
-  "next": "Batch recovery: hash-match the 50 PR35 French restaurant dictionaries against live Hostinger sources, verify body/metadata/image keys for at least 30 routes, and prepare one release batch only after canonical /fr runtime is fixed.",
+  "next": "Hash-check the eight missing PR35 routes against current Hostinger HTML and assets; then continue recovery from PR32 (200 previews), PR26 (Consejos), PR31/29/25/27 and other independent saved sources until there are at least 30 new, complete candidates. Do not create a PR until one 30-page batch passes runtime QA. Resolve canonical /fr runtime and dynamic UI/map blockers first.",
   "root_deploy_blocker": {
     "hostinger_live_chars": 52146,
     "github_ref": "revision/rendimiento-traducciones-81a904c",
