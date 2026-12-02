@@ -2377,26 +2377,49 @@
       "gsc": "not checked",
       "blocker": "Las 8 páginas publicadas aún tienen tarifas antiguas. Hostinger root usa build global/sync (prohibido); Git root ES no coincide con Hostinger (Full Day 20,711 vs 40,905 chars; Cristo City 10,580 vs 31,483), y los path PT/EN no existen en rama root consultada. Solo FR tiene Git mapeado a /fr y la candidata no supera QA editorial completa. Sin método Git incremental y fuentes actuales coherentes no es seguro publicar.",
       "next": "Las 8 páginas vigentes de tarifas se leyeron en Hostinger: ninguna está actualizada. No desplegar hasta conseguir una publicación Git de Hostinger que afecte solo esos archivos, sin npm run build global/public_html. La raíz sí tiene auto-deploy desde revisión/rendimiento-traducciones-81a904c, pero el pipeline vuelve a generar/sincronizar 3.612 HTML y está prohibido. FR mantiene la discrepancia editorial conocida y no ha pasado QA completa. Siguiente: documentar/usar un mecanismo incremental per-file aprobado por Hostinger; actualizar las 8 fuentes contra contenido real, probar en staging noindex con QA funcional/diseño y recién entonces publicar; no abrir lotes generales antes de cerrar la prioridad tarifaria."
+    },
+    {
+      "event": "2026-12-02-fr-tariff-stage-and-pr32-builder-repair",
+      "date": "2026-12-02",
+      "checked_at_utc": "2026-12-02 21:57:07 UTC",
+      "tariff_candidate_commit": "12e4d36d62b70f0596fd6df2c93b54c0f19a8dcc",
+      "tariff_stage_commit": "1ffa8783a00d29822caaf9ae57d8372667acee4c",
+      "tariff_stage_hostinger_deployment": true,
+      "tariff_stage_urls": [
+        "https://www.ernestinhocarioca.com.br/fr-qa-tarifas-preview-20261202/experiencias/full-day-rio/",
+        "https://www.ernestinhocarioca.com.br/fr-qa-tarifas-preview-20261202/experiencias/cristo-city-tour/"
+      ],
+      "tariff_candidate_status": "noindex, follow; not production; static/readback checks only; external HTTP/visual final not checked",
+      "pr32_head": "48acdee3c1abcd51535e2746d36ffb3fe3db5094",
+      "pr32_patch": "fixed nested preview prefix and locale routing, retained non-assistant scripts, disabled assistant loader/widget in preview, noindexed all stage HTML; updated regression test",
+      "pr32_tests": "not executed locally; GitHub workflow runs returned 0",
+      "new_public_urls": 0,
+      "new_indexable_urls": 0,
+      "production_changed": false,
+      "gsc": "not checked",
+      "blocker": "Las 8 páginas de tarifas comprobadas en Hostinger siguen antiguas. El auto-deploy Git de raíz ejecuta npm run build y sincroniza public_html globalmente, por lo que no se usó. En Git root ES los HTML difieren del vivo y PT/EN no tienen archivo en esa ref. No se encontró ni ejecutó un despliegue incremental seguro de raíz. La candidata FR y su staging están actualizados pero no superan QA visual/HTTP final; no publicar."
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
   "rules": "Append actual URLs, commit, timestamp, HTTP and QA evidence, deployment outcome, counts and blockers. Never mark indexed without GSC evidence.",
   "updated": "2026-12-02",
   "last_run": {
-    "status": "No tariff URL published; eight current production files reconciled against Git sources",
+    "status": "FR tariff candidate and isolated stage ready; no production publication; existing PR32 builder patch not run",
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 21:32:40 UTC",
-    "delta_since_previous": "Hostinger root/FR/candidate/staging refs unchanged. Read eight live tariff pages; all still show prior amounts. FR source matches current FR Git exactly; ES source differs from root branch; PT/EN source paths are missing from that branch. Root deployment remains a global build/sync and was not used.",
+    "checked_at_utc": "2026-12-02 21:57:07 UTC",
     "tariff_urls_checked": 8,
     "tariff_urls_published": 0,
-    "translation_routes_published": 0,
+    "candidate_pages": 2,
     "staging_previews": 2,
-    "staging_commit": "97811790c05f8e9c6ec0c9caf6b12ef4b2861fcc",
+    "staging_commit": "1ffa8783a00d29822caaf9ae57d8372667acee4c",
+    "translation_routes_published": 0,
     "batch30_met": false,
     "production_changed": false,
     "gsc": "not checked",
-    "blocker": "Las 8 páginas publicadas aún tienen tarifas antiguas. Hostinger root usa build global/sync (prohibido); Git root ES no coincide con Hostinger (Full Day 20,711 vs 40,905 chars; Cristo City 10,580 vs 31,483), y los path PT/EN no existen en rama root consultada. Solo FR tiene Git mapeado a /fr y la candidata no supera QA editorial completa. Sin método Git incremental y fuentes actuales coherentes no es seguro publicar.",
-    "next": "Las 8 páginas vigentes de tarifas se leyeron en Hostinger: ninguna está actualizada. No desplegar hasta conseguir una publicación Git de Hostinger que afecte solo esos archivos, sin npm run build global/public_html. La raíz sí tiene auto-deploy desde revisión/rendimiento-traducciones-81a904c, pero el pipeline vuelve a generar/sincronizar 3.612 HTML y está prohibido. FR mantiene la discrepancia editorial conocida y no ha pasado QA completa. Siguiente: documentar/usar un mecanismo incremental per-file aprobado por Hostinger; actualizar las 8 fuentes contra contenido real, probar en staging noindex con QA funcional/diseño y recién entonces publicar; no abrir lotes generales antes de cerrar la prioridad tarifaria."
+    "pr32_patch_commit": "48acdee3c1abcd51535e2746d36ffb3fe3db5094",
+    "builder_test": "not run",
+    "blocker": "Las 8 páginas de tarifas comprobadas en Hostinger siguen antiguas. El auto-deploy Git de raíz ejecuta npm run build y sincroniza public_html globalmente, por lo que no se usó. En Git root ES los HTML difieren del vivo y PT/EN no tienen archivo en esa ref. No se encontró ni ejecutó un despliegue incremental seguro de raíz. La candidata FR y su staging están actualizados pero no superan QA visual/HTTP final; no publicar.",
+    "next": "Primero: ejecutar el builder PR32 con la dist de origen exacta, --url-prefix /fr-qa-tarifas-preview-20261202, y correr scripts/test_fr_preview.mjs con anchos 1440/390 y ese prefijo; revisar que no cargue Carioc-IA y sí formularios/mapas/medios. Este parche aún no se ejecutó ni desplegó. En paralelo, identificar fuente Git actual y mecanismo Hostinger incremental por archivo para ES/PT/EN; nunca usar el build global. Después continuar publicando tarifas validadas antes de traducciones generales."
   },
   "counts": {
     "route_denominator_verified": 1196,
@@ -2416,7 +2439,7 @@
     "recovered_dictionary_pairs_this_run": 0,
     "source_routes_reconciled_this_run": 0,
     "production_changed": false,
-    "note": "All eight current production tariff files read. Old rates persist. No safe per-file Git deploy exists in inspected Hostinger mappings; root auto-deploy is global; FR candidate not editorially QA-passed.",
+    "note": "Two FR tariff candidate pages are prepared/staged but are not published/indexable. All eight live pages still have old prices. Builder patch is committed to PR32 but no local/browser test or generic preview deploy occurred.",
     "fr_sitemap_urls": 175,
     "fr_sitemap_denominator": 1196,
     "fr_sitemap_presence_percent": 14.63,
@@ -2438,9 +2461,11 @@
     "source_hashes_rechecked_this_run": 0,
     "translation_routes_published": 0,
     "tariff_urls_published": 0,
-    "tariff_urls_checked_this_run": 8
+    "tariff_urls_checked_this_run": 8,
+    "tariff_candidate_pages_this_run": 2,
+    "batch30_met": false
   },
-  "next": "Las 8 páginas vigentes de tarifas se leyeron en Hostinger: ninguna está actualizada. No desplegar hasta conseguir una publicación Git de Hostinger que afecte solo esos archivos, sin npm run build global/public_html. La raíz sí tiene auto-deploy desde revisión/rendimiento-traducciones-81a904c, pero el pipeline vuelve a generar/sincronizar 3.612 HTML y está prohibido. FR mantiene la discrepancia editorial conocida y no ha pasado QA completa. Siguiente: documentar/usar un mecanismo incremental per-file aprobado por Hostinger; actualizar las 8 fuentes contra contenido real, probar en staging noindex con QA funcional/diseño y recién entonces publicar; no abrir lotes generales antes de cerrar la prioridad tarifaria.",
+  "next": "Primero: ejecutar el builder PR32 con la dist de origen exacta, --url-prefix /fr-qa-tarifas-preview-20261202, y correr scripts/test_fr_preview.mjs con anchos 1440/390 y ese prefijo; revisar que no cargue Carioc-IA y sí formularios/mapas/medios. Este parche aún no se ejecutó ni desplegó. En paralelo, identificar fuente Git actual y mecanismo Hostinger incremental por archivo para ES/PT/EN; nunca usar el build global. Después continuar publicando tarifas validadas antes de traducciones generales.",
   "owner_pause_checkpoint": {
     "date": "2026-12-02",
     "decision": "Owner authorized temporary Carioc-IA suspension across ES/PT-BR/EN/FR; exclude assistant QA from publication gate until reactivation. Preserve all other QA and code.",
