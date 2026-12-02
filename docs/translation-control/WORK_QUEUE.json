@@ -67,7 +67,7 @@
         36,
         40
       ],
-      "status": "PR129 Adega remains open draft/noindex after nested Hostinger staging QA failure (French body, Spanish global UI/lang/canonical, blank map; lazy photos/form/1440/HTTP pending). No production change. Advanced independently to Plage Café: current source 30,108 chars; 11 images, one form, WhatsApp; FR file API 422 and route absent from 175-URL FR sitemap. Existing memory only; no new translation or HTML.",
+      "status": "PR129 Adega: nested Hostinger preview runtime QA failed (Spanish shared UI/lang/canonical, blank map); remains draft/noindex. PR130 Coisas de Bamba: one current-source FR HTML prepared and static checks pass; remains draft/noindex, no production deployment. FR sitemap 175 URLs; both candidates absent.",
       "translation_candidate_routes_not_in_fr_sitemap": [
         "/gastronomia/coisas-de-bamba/",
         "/gastronomia/iraja-redux/",
@@ -77,7 +77,7 @@
         "/gastronomia/talho-capixaba-ipanema/",
         "/gastronomia/adega-da-velha/"
       ],
-      "action": "Do not merge PR129 while runtime canonical /fr QA fails. Next review Coisas de Bamba from saved source-aligned memory; resume any route only when runtime, shared UI, map/form/assets and responsive checks can be completed on a valid /fr preview.",
+      "action": "Do not merge/publish PR129 or PR130 until canonical /fr runtime QA passes. Next route: /gastronomia/iraja-redux/ using saved 61-pair source-aligned memory; recheck Hostinger source/hash, open PR/branch and sitemap first.",
       "source_reconciliation": {
         "checked": "2026-12-01",
         "pr": 35,
@@ -372,58 +372,47 @@
   "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push.",
   "updated": "2026-12-01",
   "last_run": {
-    "event": "adega-pr129-staging-qa-blocked-advance-plage-source",
+    "event": "coisas-de-bamba-pr130-static-draft-runtime_qa_pending",
     "date": "2026-12-01",
-    "checked_at_utc": "2026-12-02T01:11:09Z",
-    "control_head_before": "622ef873b89ca65abf663cea50a5cb804775e380",
+    "checked_at_utc": "2026-12-02T01:39:18Z",
+    "control_head_before": "bca4aba99550399c499eefe190146aadc7dfd60f",
     "production_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
-    "route": "/gastronomia/adega-da-velha/",
-    "pr": 129,
+    "route": "/gastronomia/coisas-de-bamba/",
+    "pr": 130,
     "pr_state": "open_draft",
-    "pr_commit": "92af0624317391c3179af1f6fc1a0514c54f1d2a",
-    "hostinger_staging": {
-      "directory": "fr-qa-adega-20261202",
-      "branch": "preview/fr-adega-da-velha-current-20261201",
-      "deployed": true
+    "commit": "841d678d8d9b8ecb6ae444b3d4a653252c27d1a6",
+    "base": "4126658edd859d5fc67d0b5023841316360bf8b3",
+    "source": {
+      "hostinger_chars": 46546,
+      "sha256": "af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59",
+      "saved_hash_match": true
     },
-    "qa": {
-      "1440": "not checked",
-      "main_copy": "fr",
-      "runtime_lang": "es",
-      "nav_assistant_cta_footer": "es",
-      "canonical": "staging, not production /fr",
-      "robots": "noindex,follow",
-      "viewport": 340,
-      "document_width": 337,
-      "overflow": false,
-      "image_refs": 16,
-      "initial_images_loaded": "2/16",
-      "lazy_images": "unverified",
-      "form": "present not submitted",
-      "map": "blank",
-      "http_numeric": "not captured"
+    "recovery": {
+      "pr35_dictionary_pairs": 60,
+      "current_matches": 59,
+      "manual_pairs_reused": 38,
+      "metadata_alt_pairs_reused": 9,
+      "new_pairs": 0,
+      "visible_unmapped": 0
     },
-    "independent_route_checked": "/gastronomia/plage-cafe/",
-    "independent_route_result": {
-      "hostinger_chars": 30108,
-      "source_hash_current_run": "not recalculated; prior checkpoint hash 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09",
-      "images": 11,
+    "static_qa": {
+      "images": "11/11 preserved",
       "forms": 1,
-      "iframes": 0,
-      "whatsapp": true,
-      "fr_file_api": "422 missing",
-      "sitemap_route_present": false
+      "iframes": 1,
+      "sitejs": true,
+      "inline_js": "pass",
+      "lang": "fr",
+      "canonical_self": true,
+      "hreflang_count": 5,
+      "robots": "noindex,follow"
     },
-    "outcome": {
-      "new_translation_pairs": 0,
-      "new_html": 0,
-      "production_changed": false,
-      "new_public_urls": 0,
-      "new_indexable_urls": 0
-    },
-    "blocker": "No nested-stage route can validate canonical /fr: site JS detects ES and renders Spanish shared UI. Continue independent source recovery without publishing."
+    "runtime_qa": "pending; nested preview path causes Spanish shared UI and wrong canonical",
+    "sitemap_present": false,
+    "production_changed": false,
+    "new_public_urls": 0,
+    "new_indexable_urls": 0
   },
-  "next": "Review /gastronomia/coisas-de-bamba/ from the saved 38-pair memory and source/hash checkpoint; check for live PR, current Hostinger source, image/interactive components and sitemap before any work. For PR129, wait for a valid canonical /fr runtime QA route; no merge or indexing.",
+  "next": "Continue with /gastronomia/iraja-redux/ from saved memory (source previously 39,271 chars, SHA-256 8bca358ee2e836f792ffe41fa57054c3629388d69be8acb43a330ee73f62eac1, 61 manual pairs, 0 unmapped nodes). Reconcile current Hostinger source/hash, PR/branch overlap and sitemap before preparing. Keep PR129 and PR130 draft/noindex until canonical /fr runtime and dynamic/assets/responsive QA pass.",
   "root_deploy_blocker": {
     "hostinger_live_chars": 52146,
     "github_ref": "revision/rendimiento-traducciones-81a904c",
