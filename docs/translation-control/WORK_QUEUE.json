@@ -373,7 +373,7 @@
   "updated": "2026-12-02",
   "last_run": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 21:57:07 UTC",
+    "checked_at_utc": "2026-12-02 22:41:16 UTC",
     "tariffs_complete": false,
     "tariff_urls_checked": 8,
     "tariff_urls_published": 0,
@@ -384,11 +384,17 @@
     "production_changed": false,
     "gsc": "not checked",
     "builder_patch_commit": "48acdee3c1abcd51535e2746d36ffb3fe3db5094",
-    "builder_tests_executed": false,
-    "blocker": "Las 8 páginas de producción aún muestran las tarifas anteriores. La candidata FR sí quedó corregida en contenido (el enlace de guía solo ES está etiquetado explícitamente lang=es/hreflang=es porque no existe ruta FR equivalente), pero sigue en noindex hasta QA responsive/HTTP/dinámica final. Para ES/PT/EN, la rama raíz no coincide con Hostinger y no contiene las cuatro páginas; su auto-deploy ejecuta build/sync global, por lo que no se puede publicar de forma segura aún.",
-    "next": "Complete FR 390/1440, actual HTTP, full image loading, date/form behavior; then resolve safe Git-only per-file route for ES/PT/EN. Keep all 8 live pages out of claimed completion until verified."
+    "targeted_python_smoke": "passed",
+    "targeted_node_smoke": "passed",
+    "playwright_suite": "blocked: expected Chromium executable missing",
+    "browser_qa": {
+      "full_day_fr": "French visible; rates/lunch correct; no assistant; 340px/337px; 9/9 images; static date-branch review only; not submitted; no numeric HTTP",
+      "cristo_city_fr": "French visible; rates/lunch correct; no assistant; 340px/337px; only 2/7 images loaded; CTA not clicked; no numeric HTTP"
+    },
+    "blocker": "Tarifas obsoletas en las ocho URLs públicas. La raíz auto-despliega un build/sync global prohibido; fuentes ES no coinciden con Hostinger y rutas PT/EN faltan en la ref examinada. El staging FR sigue noindex y QA incompleta (HTTP numérico, 390/1440 y cinco imágenes lazy de Cristo City).",
+    "next": "P0: identificar una vía Git de Hostinger que actualice solo las ocho rutas sin npm run build ni sincronizar public_html entero; recuperar las fuentes exactas ES/PT-BR/EN y no usar la rama ES divergente. Completar QA FR de 390/1440, HTTP y galería lazy; luego preparar y verificar los ocho archivos. Mantener Carioc-IA pausado solo cuando una modificación reversible coincidente con producción pueda desplegarse con seguridad."
   },
-  "next": "Las 8 páginas vigentes de tarifas se leyeron en Hostinger: ninguna está actualizada. No desplegar hasta conseguir una publicación Git de Hostinger que afecte solo esos archivos, sin npm run build global/public_html. La raíz sí tiene auto-deploy desde revisión/rendimiento-traducciones-81a904c, pero el pipeline vuelve a generar/sincronizar 3.612 HTML y está prohibido. FR mantiene la discrepancia editorial conocida y no ha pasado QA completa. Siguiente: documentar/usar un mecanismo incremental per-file aprobado por Hostinger; actualizar las 8 fuentes contra contenido real, probar en staging noindex con QA funcional/diseño y recién entonces publicar; no abrir lotes generales antes de cerrar la prioridad tarifaria.",
+  "next": "P0: identificar una vía Git de Hostinger que actualice solo las ocho rutas sin npm run build ni sincronizar public_html entero; recuperar las fuentes exactas ES/PT-BR/EN y no usar la rama ES divergente. Completar QA FR de 390/1440, HTTP y galería lazy; luego preparar y verificar los ocho archivos. Mantener Carioc-IA pausado solo cuando una modificación reversible coincidente con producción pueda desplegarse con seguridad.",
   "root_deploy_blocker": {
     "0": "N",
     "1": "o",
@@ -872,7 +878,11 @@
     "stage_pages": 2,
     "verified_static": "Full Day R$440 through 21 Dec inclusive then R$470; Cristo + City R$255 then R$300; both include lunch. Old no-lunch options removed from candidate. Static staged content/readback checked; public HTTP/visual final not checked.",
     "production_published": 0,
-    "remaining": "ES root Git mismatch; PT/EN source files missing from checked root ref; Hostinger root deploy is global and unsafe; no per-file deploy proven."
+    "remaining": "ES root Git mismatch; PT/EN source files missing from checked root ref; Hostinger root deploy is global and unsafe; no per-file deploy proven.",
+    "last_checked": "2026-12-02 22:41:16 UTC",
+    "live_prices_confirmed": "all eight live URLs still old (Full Day R$430; Cristo + City Tour R$230 without lunch/R$250 with lunch)",
+    "production_urls_published": 0,
+    "staging_only": true
   },
   "staging_blocker": {
     "pr": 32,
