@@ -2573,25 +2573,157 @@
       "gsc": "not checked",
       "blocker": "Las dos rutas FR se publicaron de forma segura. Las seis rutas raíz/PT-BR/EN siguen con tarifas anteriores: Hostinger solo ofrece Git aislado en /fr y el auto-deploy de public_html ejecuta npm run build + sincronización global (prohibido). La operación Git de Hostinger clona/pullea un repositorio en un directorio vacío o ya perteneciente a la misma rama; no permite superponer sin riesgo una carpeta de páginas existente como /experiencias. No se lanzó deploy global ni se modificaron esas seis páginas. Próximo paso: obtener un destino Git documentado y no destructivo para las rutas existentes o un flujo Hostinger de despliegue selectivo; después parchear desde el contenido actual verificado y validar antes de modificar las páginas.",
       "next": "Maintain P0 on the six live ES/PT-BR/EN tariff routes. Find only a documented non-destructive Hostinger Git deployment to existing paths; do not run root global build. Once safely deployable, patch all six from current verified source and recheck all eight URLs before translation batches."
+    },
+    {
+      "event": "2026-12-02-root-tariff-selective-git-pilot-rejected-safe",
+      "date": "2026-12-02",
+      "checked_at_utc": "2026-12-03 00:24:39 UTC",
+      "control_head_before": "7d1842b6f78fb60ba1b593d5ab2e8a8cb0275736",
+      "production_root_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
+      "production_fr_head": "07925858921569f9dc0e96e577315df18a144b3a",
+      "live_sources_recovered": 6,
+      "backup": {
+        "branch": "backup/hostinger-tarifas-live-20261202-2124",
+        "commit": "4082244f256a9acf57994dbf0efffa81a705e45f"
+      },
+      "releases": [
+        {
+          "locale": "es",
+          "route": "/experiencias/full-day-rio/",
+          "branch": "release/tarifa-full-day-es-20261202",
+          "commit": "1c35d64ba0085bf63babd6ed20c996101109b898"
+        },
+        {
+          "locale": "pt-BR",
+          "route": "/pt/experiencias/full-day-rio/",
+          "branch": "release/tarifa-full-day-pt-20261202",
+          "commit": "ff628fd92970f291243726123dc87f170d0b8bc7"
+        },
+        {
+          "locale": "en",
+          "route": "/en/experiencias/full-day-rio/",
+          "branch": "release/tarifa-full-day-en-20261202",
+          "commit": "fc7754bb5bc3264effcb41f722c4823bfdaf08d9"
+        },
+        {
+          "locale": "es",
+          "route": "/experiencias/cristo-city-tour/",
+          "branch": "release/tarifa-cristo-city-es-20261202",
+          "commit": "ee7c67a31f4b84ec33a638634a77773d81d5ff71"
+        },
+        {
+          "locale": "pt-BR",
+          "route": "/pt/experiencias/cristo-city-tour/",
+          "branch": "release/tarifa-cristo-city-pt-20261202",
+          "commit": "0063c1093b3899da2c6d3d2ec64594b33752f056"
+        },
+        {
+          "locale": "en",
+          "route": "/en/experiencias/cristo-city-tour/",
+          "branch": "release/tarifa-cristo-city-en-20261202",
+          "commit": "f2bac8aabeb999f6d7d4a855f638df309186ab50"
+        }
+      ],
+      "qa": {
+        "static_pages": 6,
+        "inline_script_syntax": "pass",
+        "json_ld": "pass",
+        "canonical_self": "6/6",
+        "hreflang_fr_added": "6/6",
+        "non_assistant_images_preserved": "6/6",
+        "non_assistant_forms_preserved": "6/6",
+        "site_js_preserved": "6/6",
+        "carioc_ia_widget_removed": "6/6",
+        "old_prices_removed_in_candidates": "6/6",
+        "new_prices_present": "6/6",
+        "no_lunch_options_removed": "3/3 Cristo pages",
+        "production_http": "not rechecked because deploy was rejected; Hostinger live files directly re-read"
+      },
+      "pilot": {
+        "operation": "hosting_deploy",
+        "source_branch": "release/tarifa-full-day-es-20261202",
+        "target_directory": "experiencias/full-day-rio",
+        "type": "static",
+        "result": "rejected before write",
+        "error_code": "INVALID_ARGUMENT",
+        "error": "This website runs a Node.js app: deploy it with type nodejs, or leave type out. Saving Git settings on a Node.js website does not deploy anything."
+      },
+      "post_pilot": {
+        "root_auto_deploy_branch": "revision/rendimiento-traducciones-81a904c",
+        "root_auto_deploy_commit": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
+        "es_full_day_still_old_R430": true,
+        "es_cristo_still_old_R230_R250": true,
+        "fr_full_day_still_R440_R470": true,
+        "production_changed": false
+      },
+      "new_public_urls": 0,
+      "tariff_urls_published_this_run": 0,
+      "tariff_urls_published_cumulative": 2,
+      "translation_routes_published": 0,
+      "batch30_met": false,
+      "gsc": "not checked",
+      "blocker": "Se encontró y probó la operación oficial hosting_deploy con rama Git y subdirectorio, pero Hostinger la rechazó antes de escribir porque el dominio ejecuta una aplicación Node.js: “This website runs a Node.js app: deploy it with type nodejs, or leave type out. Saving Git settings on a Node.js website does not deploy anything.” Omitir type usaría el pipeline Node guardado (npm run build y sincronización global), prohibido. El deploy Git clásico también exige un directorio vacío o ya perteneciente a la misma rama, por lo que no puede superponerse a los seis directorios vivos. Producción raíz, ruta vecina y /fr permanecieron intactas.",
+      "next": "Mantener P0. Las seis páginas ya están preparadas como ramas mínimas y tienen respaldo exacto. No repetir hosting_deploy estático ni el deploy Git clásico sobre directorios no vacíos. La única salida compatible con la restricción vigente requiere que Hostinger admita un destino Git incremental para carpetas existentes o que el propietario permita un mecanismo de reemplazo de archivos distinto del build global; hasta entonces no publicar ni iniciar la tanda de traducciones."
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
   "rules": "Append actual URLs, commit, timestamp, HTTP and QA evidence, deployment outcome, counts and blockers. Never mark indexed without GSC evidence.",
   "updated": "2026-12-02",
   "last_run": {
-    "status": "Published and live-verified 2 of 8 urgent tariff URLs (FR); 6 ES/PT-BR/EN remain outdated; no translation batch",
+    "status": "0 new URLs published; six root tariff patches prepared and a selective Hostinger Git pilot safely rejected before writing",
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-03 00:09:55 UTC",
-    "tariff_urls_checked_this_run": 8,
-    "tariff_urls_last_verified": 8,
-    "tariff_urls_published": 2,
+    "checked_at_utc": "2026-12-03 00:24:39 UTC",
+    "tariff_urls_checked_this_run": 3,
+    "tariff_urls_published_this_run": 0,
+    "tariff_urls_published_cumulative": 2,
     "translation_routes_published": 0,
     "batch30_met": false,
-    "production_changed": true,
+    "production_changed": false,
     "gsc": "not checked",
-    "hostinger_fr_commit": "07925858921569f9dc0e96e577315df18a144b3a",
-    "blocker": "Las dos rutas FR se publicaron de forma segura. Las seis rutas raíz/PT-BR/EN siguen con tarifas anteriores: Hostinger solo ofrece Git aislado en /fr y el auto-deploy de public_html ejecuta npm run build + sincronización global (prohibido). La operación Git de Hostinger clona/pullea un repositorio en un directorio vacío o ya perteneciente a la misma rama; no permite superponer sin riesgo una carpeta de páginas existente como /experiencias. No se lanzó deploy global ni se modificaron esas seis páginas. Próximo paso: obtener un destino Git documentado y no destructivo para las rutas existentes o un flujo Hostinger de despliegue selectivo; después parchear desde el contenido actual verificado y validar antes de modificar las páginas.",
-    "next": "Maintain P0 on the six live ES/PT-BR/EN tariff routes. Find only a documented non-destructive Hostinger Git deployment to existing paths; do not run root global build. Once safely deployable, patch all six from current verified source and recheck all eight URLs before translation batches."
+    "backup": {
+      "branch": "backup/hostinger-tarifas-live-20261202-2124",
+      "commit": "4082244f256a9acf57994dbf0efffa81a705e45f"
+    },
+    "releases": [
+      {
+        "locale": "es",
+        "route": "/experiencias/full-day-rio/",
+        "branch": "release/tarifa-full-day-es-20261202",
+        "commit": "1c35d64ba0085bf63babd6ed20c996101109b898"
+      },
+      {
+        "locale": "pt-BR",
+        "route": "/pt/experiencias/full-day-rio/",
+        "branch": "release/tarifa-full-day-pt-20261202",
+        "commit": "ff628fd92970f291243726123dc87f170d0b8bc7"
+      },
+      {
+        "locale": "en",
+        "route": "/en/experiencias/full-day-rio/",
+        "branch": "release/tarifa-full-day-en-20261202",
+        "commit": "fc7754bb5bc3264effcb41f722c4823bfdaf08d9"
+      },
+      {
+        "locale": "es",
+        "route": "/experiencias/cristo-city-tour/",
+        "branch": "release/tarifa-cristo-city-es-20261202",
+        "commit": "ee7c67a31f4b84ec33a638634a77773d81d5ff71"
+      },
+      {
+        "locale": "pt-BR",
+        "route": "/pt/experiencias/cristo-city-tour/",
+        "branch": "release/tarifa-cristo-city-pt-20261202",
+        "commit": "0063c1093b3899da2c6d3d2ec64594b33752f056"
+      },
+      {
+        "locale": "en",
+        "route": "/en/experiencias/cristo-city-tour/",
+        "branch": "release/tarifa-cristo-city-en-20261202",
+        "commit": "f2bac8aabeb999f6d7d4a855f638df309186ab50"
+      }
+    ],
+    "blocker": "Se encontró y probó la operación oficial hosting_deploy con rama Git y subdirectorio, pero Hostinger la rechazó antes de escribir porque el dominio ejecuta una aplicación Node.js: “This website runs a Node.js app: deploy it with type nodejs, or leave type out. Saving Git settings on a Node.js website does not deploy anything.” Omitir type usaría el pipeline Node guardado (npm run build y sincronización global), prohibido. El deploy Git clásico también exige un directorio vacío o ya perteneciente a la misma rama, por lo que no puede superponerse a los seis directorios vivos. Producción raíz, ruta vecina y /fr permanecieron intactas.",
+    "next": "Mantener P0. Las seis páginas ya están preparadas como ramas mínimas y tienen respaldo exacto. No repetir hosting_deploy estático ni el deploy Git clásico sobre directorios no vacíos. La única salida compatible con la restricción vigente requiere que Hostinger admita un destino Git incremental para carpetas existentes o que el propietario permita un mecanismo de reemplazo de archivos distinto del build global; hasta entonces no publicar ni iniciar la tanda de traducciones."
   },
   "counts": {
     "route_denominator_verified": false,
@@ -2599,15 +2731,15 @@
     "fr_sitemap": null,
     "fr_sitemap_coverage_percent": null,
     "google_indexed": null,
-    "new_public_urls_this_run": 2,
-    "new_indexable_urls_this_run": 2,
-    "prepared_pages_this_run": 0,
+    "new_public_urls_this_run": 0,
+    "new_indexable_urls_this_run": 0,
+    "prepared_pages_this_run": 6,
     "prepared_translation_pairs_this_run": 0,
     "reused_draft_pairs_this_run": 0,
     "recovered_dictionary_pairs_this_run": 0,
-    "source_routes_reconciled_this_run": 0,
-    "production_changed": true,
-    "note": "Two French tariff URLs published and verified (HTTP 200, index/follow directives, canonical/hreflang, FR sitemap). Six ES/PT-BR/EN tariff URLs remain old; no 30-page translation batch. Historical denominator 1196 remains unverified.",
+    "source_routes_reconciled_this_run": 6,
+    "production_changed": false,
+    "note": "No new live URL this run. Six ES/PT-BR/EN tariff pages were rebuilt from exact live sources and passed static QA, but Hostinger rejected the selective Git subdirectory pilot before writing because the site is Node.js. FR remains 2 live tariff URLs. Historical denominator 1196 remains unverified.",
     "fr_sitemap_urls": 175,
     "fr_sitemap_denominator": null,
     "fr_sitemap_presence_percent": null,
@@ -2629,8 +2761,8 @@
     "source_hashes_rechecked_this_run": 0,
     "translation_routes_published": 0,
     "tariff_urls_published": 2,
-    "tariff_urls_checked_this_run": 8,
-    "tariff_candidate_pages_this_run": 2,
+    "tariff_urls_checked_this_run": 3,
+    "tariff_candidate_pages_this_run": 6,
     "batch30_met": false
   },
   "next": "Mantener tarifas en P0. Resolver un despliegue Git per-file/per-route sin build global, o reconstruir un mecanismo Hostinger documentado y no destructivo; no sobreescribir public_html. Completar QA FR con HTTP y anchos 390/1440 desde un runner/browser con soporte de viewport; para Cristo City cargar/verificar las cinco imágenes lazy restantes. No afirmar publicación/indexación ni empezar otra tanda traducida antes de publicar/validar las tarifas.",
