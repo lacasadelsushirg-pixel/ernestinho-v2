@@ -373,65 +373,47 @@
   "updated": "2026-12-02",
   "last_run": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-03 00:24:39 UTC",
-    "tariffs_complete": false,
-    "tariff_urls_last_verified": 8,
-    "tariff_urls_checked_this_run": 3,
-    "tariff_urls_published_this_run": 0,
-    "tariff_urls_published_cumulative": 2,
-    "tariff_candidate_pages": 6,
+    "checked_at_utc": "2026-12-03 01:27:54 UTC",
+    "status": "Hard blocker confirmed; 0 new URLs published; no unsafe workaround used.",
+    "current_heads": {
+      "control": "dd875e0cdcd47137ec3fc4ec0fa51aed75a245c6",
+      "root": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
+      "fr": "07925858921569f9dc0e96e577315df18a144b3a"
+    },
+    "heads_changed_since_previous": false,
+    "hostinger_root_build": {
+      "branch": "revision/rendimiento-traducciones-81a904c",
+      "commit": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
+      "rendered_routes": 0,
+      "seeded_routes": 3612,
+      "sitemap_routes": 3588,
+      "global_sync": true,
+      "safe": false
+    },
+    "live_spot_check": {
+      "es_full_day": "old R$430",
+      "fr_full_day": "correct R$440/R$470",
+      "production_changed": false
+    },
+    "hostinger_capability_review": {
+      "git_static_subdirectory": "rejected on Node.js site before write",
+      "git_classic_existing_directory": "rejected for non-empty directory",
+      "move_or_rename_directory_api": false,
+      "direct_file_upload_available_but_disallowed": true,
+      "cron_command_available_but_disallowed_as_bypass": true
+    },
+    "published_urls_this_run": 0,
+    "published_tariff_urls_cumulative": 2,
     "translation_routes_published": 0,
     "batch30_met": false,
-    "production_changed": false,
     "gsc": "not checked",
-    "backup": {
-      "branch": "backup/hostinger-tarifas-live-20261202-2124",
-      "commit": "4082244f256a9acf57994dbf0efffa81a705e45f"
-    },
-    "releases": [
-      {
-        "locale": "es",
-        "route": "/experiencias/full-day-rio/",
-        "branch": "release/tarifa-full-day-es-20261202",
-        "commit": "1c35d64ba0085bf63babd6ed20c996101109b898"
-      },
-      {
-        "locale": "pt-BR",
-        "route": "/pt/experiencias/full-day-rio/",
-        "branch": "release/tarifa-full-day-pt-20261202",
-        "commit": "ff628fd92970f291243726123dc87f170d0b8bc7"
-      },
-      {
-        "locale": "en",
-        "route": "/en/experiencias/full-day-rio/",
-        "branch": "release/tarifa-full-day-en-20261202",
-        "commit": "fc7754bb5bc3264effcb41f722c4823bfdaf08d9"
-      },
-      {
-        "locale": "es",
-        "route": "/experiencias/cristo-city-tour/",
-        "branch": "release/tarifa-cristo-city-es-20261202",
-        "commit": "ee7c67a31f4b84ec33a638634a77773d81d5ff71"
-      },
-      {
-        "locale": "pt-BR",
-        "route": "/pt/experiencias/cristo-city-tour/",
-        "branch": "release/tarifa-cristo-city-pt-20261202",
-        "commit": "0063c1093b3899da2c6d3d2ec64594b33752f056"
-      },
-      {
-        "locale": "en",
-        "route": "/en/experiencias/cristo-city-tour/",
-        "branch": "release/tarifa-cristo-city-en-20261202",
-        "commit": "f2bac8aabeb999f6d7d4a855f638df309186ab50"
-      }
-    ],
-    "pilot_result": "INVALID_ARGUMENT before write; root config and checked live files unchanged",
-    "blocker": "Se encontró y probó la operación oficial hosting_deploy con rama Git y subdirectorio, pero Hostinger la rechazó antes de escribir porque el dominio ejecuta una aplicación Node.js: “This website runs a Node.js app: deploy it with type nodejs, or leave type out. Saving Git settings on a Node.js website does not deploy anything.” Omitir type usaría el pipeline Node guardado (npm run build y sincronización global), prohibido. El deploy Git clásico también exige un directorio vacío o ya perteneciente a la misma rama, por lo que no puede superponerse a los seis directorios vivos. Producción raíz, ruta vecina y /fr permanecieron intactas.",
-    "next": "Mantener P0. Las seis páginas ya están preparadas como ramas mínimas y tienen respaldo exacto. No repetir hosting_deploy estático ni el deploy Git clásico sobre directorios no vacíos. La única salida compatible con la restricción vigente requiere que Hostinger admita un destino Git incremental para carpetas existentes o que el propietario permita un mecanismo de reemplazo de archivos distinto del build global; hasta entonces no publicar ni iniciar la tanda de traducciones."
+    "blocker": "Bloqueo duro confirmado sin cambios de HEAD. Hostinger no ofrece una operación para mover/renombrar carpetas ni un despliegue Git que superponga ramas mínimas sobre los seis directorios vivos. hosting_deploy estático fue rechazado por tratarse de un sitio Node.js; omitir type ejecutaría npm run build y sincronizaría las 3.612 páginas (prohibido). hosting_git_deploy-website-repository rechaza directorios no vacíos. Las únicas capacidades restantes del conector son carga directa de archivos o cron/command, que no cumplen la publicación exclusivamente por Git y podrían eludir la protección; no se usaron.",
+    "next": "P0 queda preparado pero no publicable bajo las restricciones vigentes. Reanudar solamente cuando Hostinger incorpore despliegue Git incremental sobre carpetas existentes o el propietario autorice explícitamente un mecanismo alternativo de reemplazo acotado; entonces desplegar las seis ramas ya validadas, verificar las ocho URLs y recién después continuar la tanda de 30+.",
+    "tariffs_complete": false,
+    "tariff_candidates_ready": 6
   },
-  "next": "Mantener P0. Las seis páginas ya están preparadas como ramas mínimas y tienen respaldo exacto. No repetir hosting_deploy estático ni el deploy Git clásico sobre directorios no vacíos. La única salida compatible con la restricción vigente requiere que Hostinger admita un destino Git incremental para carpetas existentes o que el propietario permita un mecanismo de reemplazo de archivos distinto del build global; hasta entonces no publicar ni iniciar la tanda de traducciones.",
-  "root_deploy_blocker": "Se encontró y probó la operación oficial hosting_deploy con rama Git y subdirectorio, pero Hostinger la rechazó antes de escribir porque el dominio ejecuta una aplicación Node.js: “This website runs a Node.js app: deploy it with type nodejs, or leave type out. Saving Git settings on a Node.js website does not deploy anything.” Omitir type usaría el pipeline Node guardado (npm run build y sincronización global), prohibido. El deploy Git clásico también exige un directorio vacío o ya perteneciente a la misma rama, por lo que no puede superponerse a los seis directorios vivos. Producción raíz, ruta vecina y /fr permanecieron intactas.",
+  "next": "P0 queda preparado pero no publicable bajo las restricciones vigentes. Reanudar solamente cuando Hostinger incorpore despliegue Git incremental sobre carpetas existentes o el propietario autorice explícitamente un mecanismo alternativo de reemplazo acotado; entonces desplegar las seis ramas ya validadas, verificar las ocho URLs y recién después continuar la tanda de 30+.",
+  "root_deploy_blocker": "Bloqueo duro confirmado sin cambios de HEAD. Hostinger no ofrece una operación para mover/renombrar carpetas ni un despliegue Git que superponga ramas mínimas sobre los seis directorios vivos. hosting_deploy estático fue rechazado por tratarse de un sitio Node.js; omitir type ejecutaría npm run build y sincronizaría las 3.612 páginas (prohibido). hosting_git_deploy-website-repository rechaza directorios no vacíos. Las únicas capacidades restantes del conector son carga directa de archivos o cron/command, que no cumplen la publicación exclusivamente por Git y podrían eludir la protección; no se usaron.",
   "pr32_recovery": {
     "branch": "integration/fr-guia-20261113",
     "manifest_route_count": 162,
@@ -573,8 +555,8 @@
       "status": "not deployed; root mapping unavailable",
       "safety": "do not deploy root; preserve reversible lazy-load change and UI removal patch on branch"
     },
-    "blocker": "Se encontró y probó la operación oficial hosting_deploy con rama Git y subdirectorio, pero Hostinger la rechazó antes de escribir porque el dominio ejecuta una aplicación Node.js: “This website runs a Node.js app: deploy it with type nodejs, or leave type out. Saving Git settings on a Node.js website does not deploy anything.” Omitir type usaría el pipeline Node guardado (npm run build y sincronización global), prohibido. El deploy Git clásico también exige un directorio vacío o ya perteneciente a la misma rama, por lo que no puede superponerse a los seis directorios vivos. Producción raíz, ruta vecina y /fr permanecieron intactas.",
-    "next": "Mantener P0. Las seis páginas ya están preparadas como ramas mínimas y tienen respaldo exacto. No repetir hosting_deploy estático ni el deploy Git clásico sobre directorios no vacíos. La única salida compatible con la restricción vigente requiere que Hostinger admita un destino Git incremental para carpetas existentes o que el propietario permita un mecanismo de reemplazo de archivos distinto del build global; hasta entonces no publicar ni iniciar la tanda de traducciones.",
+    "blocker": "Bloqueo duro confirmado sin cambios de HEAD. Hostinger no ofrece una operación para mover/renombrar carpetas ni un despliegue Git que superponga ramas mínimas sobre los seis directorios vivos. hosting_deploy estático fue rechazado por tratarse de un sitio Node.js; omitir type ejecutaría npm run build y sincronizaría las 3.612 páginas (prohibido). hosting_git_deploy-website-repository rechaza directorios no vacíos. Las únicas capacidades restantes del conector son carga directa de archivos o cron/command, que no cumplen la publicación exclusivamente por Git y podrían eludir la protección; no se usaron.",
+    "next": "P0 queda preparado pero no publicable bajo las restricciones vigentes. Reanudar solamente cuando Hostinger incorpore despliegue Git incremental sobre carpetas existentes o el propietario autorice explícitamente un mecanismo alternativo de reemplazo acotado; entonces desplegar las seis ramas ya validadas, verificar las ocho URLs y recién después continuar la tanda de 30+.",
     "hostinger_git_repositories": 43,
     "hostinger_fr_mapping": "release/fr-public-initial-20261115 -> /fr",
     "live_head_changes_since_previous": false,
@@ -708,7 +690,7 @@
       ],
       "root_build_safe": false
     },
-    "status": "P0 blocked after safe pilot: 2/8 FR live; 6/8 ES/PT-BR/EN corrected in durable branches but unpublished",
+    "status": "P0 blocked after safe Git pilot rejection; 2/8 live (FR), 6/8 prepared but not published",
     "candidate_commit": "12e4d36d62b70f0596fd6df2c93b54c0f19a8dcc",
     "stage_commit": "1ffa8783a00d29822caaf9ae57d8372667acee4c",
     "candidate_pages": 2,
@@ -731,7 +713,7 @@
     },
     "production_urls_published": 2,
     "staging_only": false,
-    "latest_cycle": "2026-12-03 00:24:39 UTC",
+    "latest_cycle": "2026-12-03 01:27:54 UTC",
     "fr_release_commit": "07925858921569f9dc0e96e577315df18a144b3a",
     "backup": {
       "branch": "backup/hostinger-tarifas-live-20261202-2124",
