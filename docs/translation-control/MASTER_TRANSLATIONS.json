@@ -52,7 +52,8 @@
     "denominator": null,
     "percent": null,
     "as_of": "not checked in current run",
-    "meaning": "No current route inventory; the historical 1196 denominator remains unverified. Sitemap presence is not Google indexation."
+    "meaning": "No current route inventory; the historical 1196 denominator remains unverified. Sitemap presence is not Google indexation.",
+    "denominator_verified": false
   },
   "google_indexed": null,
   "gsc_last_checked": "not checked",
@@ -18864,58 +18865,51 @@
     }
   },
   "last_run": {
-    "status": "Tariff deployment blocker confirmed; stage rendered but HTTP and wider responsive QA still unavailable; zero publication",
+    "status": "Published and verified two French tariff pages through Hostinger Git; six ES/PT-BR/EN tariff routes remain outdated and blocked by the global root build.",
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 23:30:13 UTC",
-    "delta_since_previous": "Reopened the existing Cristo City FR stage in the browser. Confirmed French price blocks, lunch, noindex, production canonical and absence of Carioc-IA. Browser sandbox does not expose fetch, resizeTo did not change the 340px viewport, and lazy assets remain unverified. Current Hostinger repo list contains 44 isolated QA folders and no document-root or experiences route mapping; root auto-deploy remains global.",
+    "checked_at_utc": "2026-12-03 00:09:55 UTC",
+    "delta_since_previous": "Promoted only two French tour pages and their sitemap lastmod entries from the verified FR branch. Hostinger deploy to /fr succeeded; public HTTP, content, canonical, hreflang, robots and sitemap were verified. Root six URLs remain old. No translation batch.",
     "current_heads": {
       "root": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
-      "fr": "4126658edd859d5fc67d0b5023841316360bf8b3",
-      "fr_tariff_candidate": "12e4d36d62b70f0596fd6df2c93b54c0f19a8dcc",
-      "tariff_staging": "1ffa8783a00d29822caaf9ae57d8372667acee4c",
-      "pr32": "48acdee3c1abcd51535e2746d36ffb3fe3db5094"
+      "fr": "07925858921569f9dc0e96e577315df18a144b3a",
+      "fr_tariff_candidate": "24760a77b6d13c4c346aae306b81816d927c76c9",
+      "tariff_staging": "97811790c05f8e9c6ec0c9caf6b12ef4b2861fcc"
     },
-    "production_changed": false,
-    "production_tariff_urls_published": 0,
+    "production_changed": true,
+    "production_tariff_urls_published": 2,
     "translation_routes_published": 0,
     "batch30_met": false,
     "gsc": "not checked",
     "hostinger_repo_map": {
       "repositories_listed": 44,
-      "document_root_git_repositories": 0,
-      "experiences_path_git_repositories": 0,
-      "tariff_stage": "qa/fr-tarifas-preview-20261202 -> fr-qa-tarifas-preview-20261202"
+      "fr_deployment": "release/fr-public-initial-20261115 -> /fr, successful",
+      "root_auto_deploy": "revision/rendimiento-traducciones-81a904c -> document root; npm run build -> scripts/build_multilingual.mjs -> global dist/public_html sync",
+      "safe_incremental_root": "not found"
     },
-    "hostinger_root_auto_deploy": {
-      "enabled": true,
-      "branch": "revision/rendimiento-traducciones-81a904c",
-      "directory": "document root",
-      "operation": "npm run build -> scripts/build_multilingual.mjs -> sync dist to public_html",
-      "safe_for_file_patch": false
+    "published_fr_routes": [
+      "https://www.ernestinhocarioca.com.br/fr/experiencias/full-day-rio/",
+      "https://www.ernestinhocarioca.com.br/fr/experiencias/cristo-city-tour/"
+    ],
+    "remaining_tariff_routes": [
+      "/experiencias/full-day-rio/",
+      "/pt/experiencias/full-day-rio/",
+      "/en/experiencias/full-day-rio/",
+      "/experiencias/cristo-city-tour/",
+      "/pt/experiencias/cristo-city-tour/",
+      "/en/experiencias/cristo-city-tour/"
+    ],
+    "live_recheck": {
+      "checked_at_utc": "2026-12-03 00:09:55 UTC",
+      "urls_checked": 8,
+      "http_200": 8,
+      "fr_correct": 2,
+      "es_pt_en_still_old": 6,
+      "fr_canonical_hreflang_index_follow_sitemap": true,
+      "root_sitemap_declares_fr_sitemap": true,
+      "gsc": "not checked"
     },
-    "browser_stage": {
-      "url": "https://www.ernestinhocarioca.com.br/fr-qa-tarifas-preview-20261202/experiencias/cristo-city-tour/",
-      "lang": "fr",
-      "robots": "noindex,follow",
-      "canonical": "production FR URL",
-      "carioc_ia_absent": true,
-      "visible_tariffs": "R$255 through 21/12/2026; R$300 from 22/12/2026, lunch included",
-      "viewport": 340,
-      "document_width": 337,
-      "horizontal_overflow": false,
-      "images_loaded": "2/7",
-      "http_numeric": "not captured",
-      "fetch_probe": "TypeError: fetch is not a function in isolated evaluation",
-      "resize_probe": "window.resizeTo ineffective; viewport unchanged",
-      "whatsapp": "not clicked"
-    },
-    "builder_test_checkpoint": {
-      "targeted_python_and_node_smokes": "passed previous run",
-      "full_playwright": "previously blocked because configured Chromium executable is missing; not retried",
-      "actual_dist_build": "not run"
-    },
-    "blocker": "Este ciclo no encontró un destino Git de Hostinger que actualice solo las rutas tarifarias: la lista actual devuelve 44 repositorios, todos en carpetas de QA/previews; ninguno en public_html raíz ni en experiencias/. El auto-deploy de raíz sigue apuntando a revision/rendimiento-traducciones-81a904c y ejecuta npm run build + sincronización global. El staging FR muestra el contenido correcto pero no ofrece HTTP numérico ni 390/1440 con las interfaces disponibles.",
-    "next": "Mantener tarifas en P0. Resolver un despliegue Git per-file/per-route sin build global, o reconstruir un mecanismo Hostinger documentado y no destructivo; no sobreescribir public_html. Completar QA FR con HTTP y anchos 390/1440 desde un runner/browser con soporte de viewport; para Cristo City cargar/verificar las cinco imágenes lazy restantes. No afirmar publicación/indexación ni empezar otra tanda traducida antes de publicar/validar las tarifas."
+    "blocker": "Las dos rutas FR se publicaron de forma segura. Las seis rutas raíz/PT-BR/EN siguen con tarifas anteriores: Hostinger solo ofrece Git aislado en /fr y el auto-deploy de public_html ejecuta npm run build + sincronización global (prohibido). La operación Git de Hostinger clona/pullea un repositorio en un directorio vacío o ya perteneciente a la misma rama; no permite superponer sin riesgo una carpeta de páginas existente como /experiencias. No se lanzó deploy global ni se modificaron esas seis páginas. Próximo paso: obtener un destino Git documentado y no destructivo para las rutas existentes o un flujo Hostinger de despliegue selectivo; después parchear desde el contenido actual verificado y validar antes de modificar las páginas.",
+    "next": "Maintain P0 on the six live ES/PT-BR/EN tariff routes. Find only a documented non-destructive Hostinger Git deployment to existing paths; do not run root global build. Once safely deployable, patch all six from current verified source and recheck all eight URLs before translation batches."
   },
   "next": "Mantener tarifas en P0. Resolver un despliegue Git per-file/per-route sin build global, o reconstruir un mecanismo Hostinger documentado y no destructivo; no sobreescribir public_html. Completar QA FR con HTTP y anchos 390/1440 desde un runner/browser con soporte de viewport; para Cristo City cargar/verificar las cinco imágenes lazy restantes. No afirmar publicación/indexación ni empezar otra tanda traducida antes de publicar/validar las tarifas.",
   "pr32_recovery": {
@@ -18952,16 +18946,16 @@
   },
   "urgent_tariff_checkpoint": {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02 22:41:16 UTC",
+    "checked_at_utc": "2026-12-03 00:09:55 UTC",
     "control_head_before": "576ef51ad01755ab9bc5bb0dc65a5f55fcc41320",
     "production_root_ref": "revision/rendimiento-traducciones-81a904c",
     "production_root_head": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
     "production_fr_ref": "release/fr-public-initial-20261115",
-    "production_fr_head": "4126658edd859d5fc67d0b5023841316360bf8b3",
+    "production_fr_head": "07925858921569f9dc0e96e577315df18a144b3a",
     "hostinger_repository_count": 44,
     "hostinger_root_git_mapping": "configured: branch revision/rendimiento-traducciones-81a904c -> document root (directory empty), Hostinger Git auto-deploy",
     "hostinger_fr_git_mapping": "release/fr-public-initial-20261115 -> /fr",
-    "root_git_mapping_blocker": "Hostinger sí tiene auto-despliegue Git para revisión/rendimiento-traducciones-81a904c en la raíz (directorio vacío), pero el pipeline corre npm run build y sincroniza todo public_html con 3.612 HTML; aunque declara renderizar 0 rutas en este build, es un flujo global prohibido. No usarlo para esta publicación. El mapeo FR sí existe y solo cubre /fr.",
+    "root_git_mapping_blocker": "Las dos rutas FR se publicaron de forma segura. Las seis rutas raíz/PT-BR/EN siguen con tarifas anteriores: Hostinger solo ofrece Git aislado en /fr y el auto-deploy de public_html ejecuta npm run build + sincronización global (prohibido). La operación Git de Hostinger clona/pullea un repositorio en un directorio vacío o ya perteneciente a la misma rama; no permite superponer sin riesgo una carpeta de páginas existente como /experiencias. No se lanzó deploy global ni se modificaron esas seis páginas. Próximo paso: obtener un destino Git documentado y no destructivo para las rutas existentes o un flujo Hostinger de despliegue selectivo; después parchear desde el contenido actual verificado y validar antes de modificar las páginas.",
     "verified_live_tariff_urls": [
       "/experiencias/full-day-rio/",
       "/pt/experiencias/full-day-rio/",
@@ -18972,9 +18966,9 @@
       "/en/experiencias/cristo-city-tour/",
       "/fr/experiencias/cristo-city-tour/"
     ],
-    "new_public_urls": 0,
-    "new_indexable_urls": 0,
-    "production_changed": false,
+    "new_public_urls": 2,
+    "new_indexable_urls": 2,
+    "production_changed": true,
     "gsc": "not checked",
     "tariff_branch_es": {
       "ref": "fix/tarifas-tours-diciembre-20261202-es",
@@ -18989,69 +18983,66 @@
         "e912983bafbc640d472b5d37e3b13e4d74e4ffa0",
         "24760a77b6d13c4c346aae306b81816d927c76c9"
       ],
-      "status": "corrected isolated two-page FR candidate; staging only; not released"
+      "status": "isolated French tariff patch promoted; published to Hostinger /fr and verified live",
+      "release_commit": "07925858921569f9dc0e96e577315df18a144b3a"
     },
     "tariff_qa": {
       "full_day_fr": {
-        "old_live_amounts": "R$430",
-        "candidate": "R$440 through 2026-12-21 inclusive; R$470 from 2026-12-22; lunch included; date is optional and WhatsApp rate logic was simulated for 12/21, 12/22, and blank date (both periods)",
-        "images_preserved": true,
-        "form_preserved": true,
-        "canonical_hreflang_robots_preserved": true,
+        "status": "published_live_verified",
         "staging_url": "https://www.ernestinhocarioca.com.br/fr-qa-tarifas-preview-20261202/experiencias/full-day-rio/",
-        "browser_visual": "French copy and both prices visible; no Carioc-IA; staging meta robots noindex,follow; canonical remains production /fr path; WhatsApp submit not sent",
-        "responsive_340": {
-          "viewport": 340,
-          "document": 337,
-          "status": "pass no horizontal overflow"
-        },
-        "responsive_390": "not checked",
-        "responsive_1440": "not checked",
-        "http_numeric": "not captured",
-        "images_loaded": "9/9",
-        "visible_editorial_issues": [
-          "El enlace a guía solo existe en español y está etiquetado lang=es/hreflang=es; no hay ruta FR equivalente en sitemap."
+        "production_url": "https://www.ernestinhocarioca.com.br/fr/experiencias/full-day-rio/",
+        "http": 200,
+        "lang": "fr",
+        "canonical": "self",
+        "hreflang": [
+          "es",
+          "pt-BR",
+          "en",
+          "fr",
+          "x-default"
         ],
-        "remaining_qa": "QA restante del candidato FR: anchos 390/1440, HTTP numérico, carga lazy de las 7 imágenes de Cristo City y comportamiento final del formulario/CTA sin enviar WhatsApp. Para el conjunto de 8, recuperar las fuentes ES/PT/EN exactas y habilitar un despliegue Git incremental probado."
+        "robots": "index,follow; googlebot index,follow",
+        "prices": "R$440 through 2026-12-21 inclusive; R$470 from 2026-12-22; lunch included",
+        "old_prices_absent": [
+          "R$430",
+          "no-lunch option"
+        ],
+        "date_selection": "verified: 21 Dec -> R$440; 22 Dec -> R$470; no date -> both periods",
+        "scripts": "inline scripts pass node --check; date-price rule checked",
+        "assets": "10 unique image URLs responded HTTP 206 to ranged requests; endpoint availability verified",
+        "responsive": "340px viewport / 337px document, no horizontal overflow; 390px and 1440px not tested",
+        "visual": "public page inspected after one reload cleared cached old HTML; no form submission",
+        "sitemap": "present in /fr/sitemap.xml with lastmod 2026-12-03; FR sitemap declared in root robots.txt",
+        "gsc": "not checked"
       },
       "cristo_city_fr": {
-        "old_live_amounts": "R$250 with lunch / R$230 without lunch",
-        "candidate": "R$255 through 2026-12-21 inclusive; R$300 from 2026-12-22; lunch included; no-lunch option and old amounts removed; pricing added to metadata and WebPage JSON-LD descriptions",
-        "images_preserved": true,
-        "form_preserved": true,
-        "canonical_hreflang_robots_preserved": true,
+        "status": "published_live_verified",
         "staging_url": "https://www.ernestinhocarioca.com.br/fr-qa-tarifas-preview-20261202/experiencias/cristo-city-tour/",
-        "browser_visual": "French copy and both prices/lunch visible; no Carioc-IA; meta robots noindex,follow; canonical remains production /fr path; page fits 340px (document width 337); 1440px not checked",
-        "responsive_340": {
-          "viewport": 340,
-          "document": 337,
-          "status": "pass no horizontal overflow"
-        },
-        "responsive_390": "not checked",
-        "responsive_1440": "not checked",
-        "http_numeric": "not captured",
-        "images_loaded": "2/7 observed before final scroll check on Full Day only; not rechecked on Cristo page",
-        "visible_editorial_issues": [
-          "El enlace a guía solo existe en español y está etiquetado lang=es/hreflang=es; no hay ruta FR equivalente en sitemap."
+        "production_url": "https://www.ernestinhocarioca.com.br/fr/experiencias/cristo-city-tour/",
+        "http": 200,
+        "lang": "fr",
+        "canonical": "self",
+        "hreflang": [
+          "es",
+          "pt-BR",
+          "en",
+          "fr",
+          "x-default"
         ],
-        "remaining_qa": "QA restante del candidato FR: anchos 390/1440, HTTP numérico, carga lazy de las 7 imágenes de Cristo City y comportamiento final del formulario/CTA sin enviar WhatsApp. Para el conjunto de 8, recuperar las fuentes ES/PT/EN exactas y habilitar un despliegue Git incremental probado."
-      },
-      "stage": {
-        "branch": "qa/fr-tarifas-preview-20261202",
-        "commit": "dab74149c1e0fd769598153cc97f7b7181daf7d6",
-        "directory": "fr-qa-tarifas-preview-20261202",
-        "preview_count": 2,
-        "robots": "noindex,follow",
-        "deployment": "Hostinger Git successful",
-        "publications": 0
-      },
-      "staging": {
-        "branch": "qa/fr-tarifas-preview-20261202",
-        "commit": "97811790c05f8e9c6ec0c9caf6b12ef4b2861fcc",
-        "directory": "fr-qa-tarifas-preview-20261202",
-        "preview_count": 2,
-        "robots": "noindex,follow",
-        "deployment": "Hostinger Git redeployed successfully"
+        "robots": "index,follow; googlebot index,follow",
+        "prices": "R$255 through 2026-12-21 inclusive; R$300 from 2026-12-22; lunch included",
+        "old_prices_absent": [
+          "R$230",
+          "R$250",
+          "no-lunch option"
+        ],
+        "date_selection": "CTA communicates both periods; no date input",
+        "scripts": "inline scripts pass node --check",
+        "assets": "10 unique image URLs responded HTTP 206 to ranged requests; endpoints verified; not all lazy images visually loaded",
+        "responsive": "340px viewport / 337px document, no horizontal overflow; 390px and 1440px not tested",
+        "visual": "public page inspected at narrow viewport; no form submission",
+        "sitemap": "present in /fr/sitemap.xml with lastmod 2026-12-03; FR sitemap declared in root robots.txt",
+        "gsc": "not checked"
       }
     },
     "carioc_ia_pause": {
@@ -19062,8 +19053,8 @@
       "status": "not deployed; root mapping unavailable",
       "safety": "do not deploy root; preserve reversible lazy-load change and UI removal patch on branch"
     },
-    "blocker": "Este ciclo no encontró un destino Git de Hostinger que actualice solo las rutas tarifarias: la lista actual devuelve 44 repositorios, todos en carpetas de QA/previews; ninguno en public_html raíz ni en experiencias/. El auto-deploy de raíz sigue apuntando a revision/rendimiento-traducciones-81a904c y ejecuta npm run build + sincronización global. El staging FR muestra el contenido correcto pero no ofrece HTTP numérico ni 390/1440 con las interfaces disponibles.",
-    "next": "Mantener tarifas en P0. Resolver un despliegue Git per-file/per-route sin build global, o reconstruir un mecanismo Hostinger documentado y no destructivo; no sobreescribir public_html. Completar QA FR con HTTP y anchos 390/1440 desde un runner/browser con soporte de viewport; para Cristo City cargar/verificar las cinco imágenes lazy restantes. No afirmar publicación/indexación ni empezar otra tanda traducida antes de publicar/validar las tarifas.",
+    "blocker": "Las dos rutas FR se publicaron de forma segura. Las seis rutas raíz/PT-BR/EN siguen con tarifas anteriores: Hostinger solo ofrece Git aislado en /fr y el auto-deploy de public_html ejecuta npm run build + sincronización global (prohibido). La operación Git de Hostinger clona/pullea un repositorio en un directorio vacío o ya perteneciente a la misma rama; no permite superponer sin riesgo una carpeta de páginas existente como /experiencias. No se lanzó deploy global ni se modificaron esas seis páginas. Próximo paso: obtener un destino Git documentado y no destructivo para las rutas existentes o un flujo Hostinger de despliegue selectivo; después parchear desde el contenido actual verificado y validar antes de modificar las páginas.",
+    "next": "Maintain P0 on the six live ES/PT-BR/EN tariff routes. Find only a documented non-destructive Hostinger Git deployment to existing paths; do not run root global build. Once safely deployable, patch all six from current verified source and recheck all eight URLs before translation batches.",
     "root_deploy_pipeline": {
       "build": "npm run build -> node scripts/build_multilingual.mjs",
       "deploy": "output dist is synced to public_html",
@@ -19071,7 +19062,7 @@
       "safe_for_tariff_patch": false,
       "reason": "global build/sync violates owner prohibition"
     },
-    "tariff_blocker": "Hostinger sí tiene auto-despliegue Git para revisión/rendimiento-traducciones-81a904c en la raíz (directorio vacío), pero el pipeline corre npm run build y sincroniza todo public_html con 3.612 HTML; aunque declara renderizar 0 rutas en este build, es un flujo global prohibido. No usarlo para esta publicación. El mapeo FR sí existe y solo cubre /fr. undefined",
+    "tariff_blocker": "Las dos rutas FR se publicaron de forma segura. Las seis rutas raíz/PT-BR/EN siguen con tarifas anteriores: Hostinger solo ofrece Git aislado en /fr y el auto-deploy de public_html ejecuta npm run build + sincronización global (prohibido). La operación Git de Hostinger clona/pullea un repositorio en un directorio vacío o ya perteneciente a la misma rama; no permite superponer sin riesgo una carpeta de páginas existente como /experiencias. No se lanzó deploy global ni se modificaron esas seis páginas. Próximo paso: obtener un destino Git documentado y no destructivo para las rutas existentes o un flujo Hostinger de despliegue selectivo; después parchear desde el contenido actual verificado y validar antes de modificar las páginas.",
     "tariff_candidate_fr_head": "24760a77b6d13c4c346aae306b81816d927c76c9",
     "staging_head": "97811790c05f8e9c6ec0c9caf6b12ef4b2861fcc",
     "live_tariff_source_reconciliation": {
@@ -19173,22 +19164,39 @@
       "tariff_urls_production_updated": 0
     },
     "latest": {
-      "checked_at_utc": "2026-12-02 21:57:07 UTC",
-      "fr_candidate_commit": "12e4d36d62b70f0596fd6df2c93b54c0f19a8dcc",
-      "staging_commit": "1ffa8783a00d29822caaf9ae57d8372667acee4c",
-      "candidate_prices": "Full Day 440 until 2026-12-21 inclusive, then 470; Cristo + City Tour 255 until 2026-12-21 inclusive, then 300; lunch included",
-      "qa": "Contenido de tarifas/almuerzo y textos visibles FR corregidos en candidate; el fallback enlaza a ES con lang=es/hreflang=es. Ambos HTML y JSON-LD estáticos muestran las tarifas nuevas, noindex y canonical FR. Falta QA responsive 390/1440, HTTP numérico y comprobar dinámicos/imagenes finales; en consecuencia no se publica.",
-      "live_status": "All eight live routes still old per 2026-12-02 21:32:40 UTC reconciliation.",
-      "production_changed": false,
-      "tariff_urls_published": 0,
+      "checked_at_utc": "2026-12-03 00:09:55 UTC",
+      "fr_candidate_commit": "24760a77b6d13c4c346aae306b81816d927c76c9",
+      "fr_release_commit": "07925858921569f9dc0e96e577315df18a144b3a",
+      "hostinger_deploy": "success; Git pull to /fr; only two HTML files and sitemap lastmod changed",
+      "candidate_prices": "Full Day R$440 through 2026-12-21 inclusive then R$470; Cristo + City Tour R$255 through 2026-12-21 inclusive then R$300; lunch included",
+      "qa": "Both live French routes HTTP 200, lang=fr, own canonical, hreflang ES/PT-BR/EN/FR/x-default, index,follow; prices and lunch correct; old prices absent; scripts checked; 340px no overflow; sitemap and robots declaration verified.",
+      "live_status": "2/8 tariff URLs published and indexable by page directives; six ES/PT-BR/EN URLs still show old prices.",
+      "production_changed": true,
+      "tariff_urls_published": 2,
       "gsc": "not checked",
-      "blocker": "Las 8 páginas de producción aún muestran las tarifas anteriores. La candidata FR sí quedó corregida en contenido (el enlace de guía solo ES está etiquetado explícitamente lang=es/hreflang=es porque no existe ruta FR equivalente), pero sigue en noindex hasta QA responsive/HTTP/dinámica final. Para ES/PT/EN, la rama raíz no coincide con Hostinger y no contiene las cuatro páginas; su auto-deploy ejecuta build/sync global, por lo que no se puede publicar de forma segura aún."
+      "blocker": "Las dos rutas FR se publicaron de forma segura. Las seis rutas raíz/PT-BR/EN siguen con tarifas anteriores: Hostinger solo ofrece Git aislado en /fr y el auto-deploy de public_html ejecuta npm run build + sincronización global (prohibido). La operación Git de Hostinger clona/pullea un repositorio en un directorio vacío o ya perteneciente a la misma rama; no permite superponer sin riesgo una carpeta de páginas existente como /experiencias. No se lanzó deploy global ni se modificaron esas seis páginas. Próximo paso: obtener un destino Git documentado y no destructivo para las rutas existentes o un flujo Hostinger de despliegue selectivo; después parchear desde el contenido actual verificado y validar antes de modificar las páginas."
     },
     "live_recheck": {
+      "checked_at_utc": "2026-12-03 00:09:55 UTC",
       "files_read": 8,
-      "old_prices_confirmed": true,
-      "full_day": "R$430",
-      "cristo_city": "R$230 without lunch/R$250 with lunch"
+      "http_200": 8,
+      "fr_published_prices_confirmed": true,
+      "root_old_prices_confirmed": true,
+      "fr_urls": [
+        "https://www.ernestinhocarioca.com.br/fr/experiencias/full-day-rio/",
+        "https://www.ernestinhocarioca.com.br/fr/experiencias/cristo-city-tour/"
+      ],
+      "root_routes_still_old": [
+        "/experiencias/full-day-rio/",
+        "/pt/experiencias/full-day-rio/",
+        "/en/experiencias/full-day-rio/",
+        "/experiencias/cristo-city-tour/",
+        "/pt/experiencias/cristo-city-tour/",
+        "/en/experiencias/cristo-city-tour/"
+      ],
+      "old_full_day": "R$430",
+      "old_cristo_city": "R$230 without lunch/R$250 with lunch",
+      "gsc": "not checked"
     },
     "candidate_fr": {
       "branch": "fix/tarifas-tours-diciembre-20261202-fr",
@@ -19197,8 +19205,9 @@
       "staging_commit": "1ffa8783a00d29822caaf9ae57d8372667acee4c",
       "status": "staging noindex only; partial browser QA"
     },
-    "production_urls_published": 0,
-    "current_status": "P0 unresolved; previous same-day Hostinger read showed all eight live pages at old rates; no safe root/per-route Git mapping found in current repo list"
+    "production_urls_published": 2,
+    "current_status": "Partial: 2/8 tariff URLs corrected, published and verified in FR; 6/8 ES/PT-BR/EN still show previous pricing. Google indexing not checked.",
+    "tariff_urls_published": 2
   },
   "staging_recovery_checkpoint": {
     "date": "2026-12-02",
