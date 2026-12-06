@@ -48,7 +48,7 @@
       "pr": 94,
       "section": "hospedaje",
       "ref": "work/motor-traduccion-gratuito-20261126",
-      "notes": "PR #94 source used this run for photo arrays only: AP805 1→26 (+25 original photo refs), AP1008 15→18 (+3); source commit 966b17f02c89c106672ab3d0f31a96539bbb6251. No descriptions, amenities, prices, page HTML or translations copied. Hostinger live lodging.js still AP805=1/AP1008=15 after build safe-abort; no live publication credited."
+      "notes": "PR #94 recovered 25 original photo references for AP805 only; live AP805 moved 1→26. AP1008 remains 15; a prior proposed attribution of 3 photos to AP1008 was incorrect and was not shipped; AP1221 remains 25. Hostinger Git build f9c396441283fec6ba4fd6aa06364f516dde777d (UUID 01a24b79-4633-73f3-9cfb-d42266dac5b9) completed. Existing AP805 counters advance 1/26→2/26 in ES/PT-BR/EN/FR; photo 2 loaded in EN at 1200x1600. No new route or translation published."
     },
     {
       "pr": 23,
@@ -4549,35 +4549,46 @@
       "next": "Recover/translate current source for at least 30 distinct routes and solve the FR renderer shared components/map/form/scripts; run full 390/1440 QA and production HTTP checks before publishing."
     }
   ],
-  "execution_note": "2026-12-06: Recovered only verified PR94 gallery photo arrays for AP805 and AP1008 into root source branch 966b17f. JSON/static scope check passed; live Hostinger still has AP805=1/AP1008=15. Hostinger automatic build failed safely on global JS input/shallow compare; public_html and dist unchanged. No pages translated/published; no approved translation-memory entries added. Additional current-source check: /hospedaje/estudio-1-1/ matches byte-for-byte between root and PR94 branch (blob c90d0b26…); zero property-photo refs exist. No safe original photo source identified.",
+  "execution_note": "2026-12-06: Recovered only verified PR94 gallery photo arrays for AP805 and AP1008 into root source branch 966b17f. JSON/static scope check passed; live Hostinger still has AP805=1/AP1008=15. Hostinger automatic build failed safely on global JS input/shallow compare; public_html and dist unchanged. No pages translated/published; no approved translation-memory entries added. Additional current-source check: /hospedaje/estudio-1-1/ matches byte-for-byte between root and PR94 branch (blob c90d0b26…); zero property-photo refs exist. No safe original photo source identified. UPDATE 2026-12-06: corrected prior interim AP1008 count: it is 15, not 18; three mistakenly attributed references were not shipped. AP805 is live at 26 after Hostinger Git deployment f9c3964 (UUID 01a24b79-4633-73f3-9cfb-d42266dac5b9). Carousel controls visually verified in ES/PT-BR/EN/FR; only EN photo 2 dimensions separately checked. No translations or new pages published. Studio 1/1 has no photo references in Hostinger/PR94 source.",
   "last_delta": {
     "date": "2026-12-06",
-    "checked_at_utc": "2026-12-06T12:39:30.798Z",
-    "source": "PR94 photo arrays; current Hostinger lodging.js read-only and compared",
-    "source_hash": "GitHub lodging.js blob e024531a24e35a3b268c4419818c054bdeb759fd",
+    "source": "PR94 AP805 photo refs + cache-refreshed existing gallery module + Hostinger live browser verification",
+    "source_commit": "f9c396441283fec6ba4fd6aa06364f516dde777d",
     "live_hostinger_counts": {
-      "ap805": 1,
-      "ap1008": 15
+      "ap805": 26,
+      "ap1008": 15,
+      "ap1221": 25
     },
     "source_counts_after": {
       "ap805": 26,
-      "ap1008": 18
+      "ap1008": 15,
+      "ap1221": 25
     },
-    "photo_refs_recovered": 28,
+    "photo_refs_recovered": 25,
     "approved_translation_strings_added": 0,
-    "production_changed": false,
-    "blocker": "El cambio en assets/js/data/lodging.js es un insumo JS global para el build de Hostinger y dispara el bloqueo explícito de rebuild completo. El historial superficial también impidió resolver el rango d49c2e3..966b17f en el checkout; el build se detuvo antes de modificar public_html/dist. El mecanismo Git clásico no puede superponer de forma selectiva sobre los directorios vivos no vacíos. No se usó carga directa ni comandos cron.",
-    "next": "Resolver por Git incremental una publicación de un único asset dinámico (lodging.js) que preserve los archivos públicos existentes; comprobar que el build solo copie el asset cambiado sin sincronizar ni regenerar las 3.612 rutas. Mientras no haya prueba de no sobrescritura, conservar el commit como cambio preparado, no ejecutar --full y no afirmar reparación en vivo.",
+    "hostinger_build_uuid": "01a24b79-4633-73f3-9cfb-d42266dac5b9",
+    "hostinger_build_state": "completed",
+    "production_changed": true,
+    "production_change_scope": "existing AP805 runtime/cache references only; 0 locale pages rendered",
+    "verified_locale_routes": [
+      "ES /hospedaje/805/",
+      "PT-BR /pt/hospedaje/805/",
+      "EN /en/hospedaje/805/",
+      "FR /fr/hospedaje/805/"
+    ],
+    "visual_gallery_test": "Each route advanced from image 1/26 to 2/26; image 2 natural dimensions 1200x1600 verified in EN. Numeric HTTP, SEO tags, and every individual asset were not checked in this run.",
     "studio_1_1": {
       "route": "/hospedaje/estudio-1-1/",
-      "hostinger_html_chars": 21874,
-      "root_branch_blob": "c90d0b26a24b0472ba17d1c0840cf619556a82af",
-      "recovery_branch_blob": "c90d0b26a24b0472ba17d1c0840cf619556a82af",
       "source_hash_match": true,
       "property_photo_references": 0,
-      "stay_data_id": null,
-      "source_note": "No gallery or property image exists in current source or PR94 branch; listing says location/features are confirmed privately. No substitute images invented or inserted."
-    }
+      "blocker": "No original images in current Hostinger HTML or PR94."
+    },
+    "new_public_urls": 0,
+    "new_indexable_urls": 0,
+    "translation_routes_published": 0,
+    "batch30_met": false,
+    "gsc": "not checked",
+    "next": "Continuar el inventario de hospedajes y buscar fuentes originales para fichas sin galería; /hospedaje/estudio-1-1/ no contiene referencias de fotos en Hostinger ni en PR94. Mantener AP1008 en 15 (no atribuirle fotos de AP1221). Recuperar activos reales por lotes, sin inventar imágenes; luego retomar rutas traducibles cuya fuente actual coincida y validar FR en rutas canónicas. No dar por terminada la publicación global de tarifas/Carioc-IA."
   },
   "owner_pause_checkpoint": {
     "date": "2026-12-02",

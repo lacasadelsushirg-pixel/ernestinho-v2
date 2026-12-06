@@ -7,8 +7,8 @@
         94,
         120
       ],
-      "status": "Hostinger root source repaired in Git only: AP805 gallery 1→26 photo refs and AP1008 15→18. Current live Hostinger remains 1/15 because the Node auto-build safe-aborted. Existing FR lodging galleries and sitemap records were not modified.",
-      "action": "Resolver por Git incremental una publicación de un único asset dinámico (lodging.js) que preserve los archivos públicos existentes; comprobar que el build solo copie el asset cambiado sin sincronizar ni regenerar las 3.612 rutas. Mientras no haya prueba de no sobrescritura, conservar el commit como cambio preparado, no ejecutar --full y no afirmar reparación en vivo.",
+      "status": "AP805 live gallery fixed: 26 photo refs; ES/PT-BR/EN/FR counters advance 1/26→2/26. AP1008 remains 15 (corrected); AP1221 remains 25. Hostinger Git build f9c3964 succeeded for an asset/cache-only update; no locale pages rendered or new URLs published.",
+      "action": "Continuar el inventario de hospedajes y buscar fuentes originales para fichas sin galería; /hospedaje/estudio-1-1/ no contiene referencias de fotos en Hostinger ni en PR94. Mantener AP1008 en 15 (no atribuirle fotos de AP1221). Recuperar activos reales por lotes, sin inventar imágenes; luego retomar rutas traducibles cuya fuente actual coincida y validar FR en rutas canónicas. No dar por terminada la publicación global de tarifas/Carioc-IA.",
       "live_reconciliation": {
         "date": "2026-12-01",
         "ap1008": {
@@ -59,26 +59,81 @@
         "checked_at_utc": "2026-12-01T08:54:09Z"
       },
       "root_live_gallery_recovery": {
+        "event": "2026-12-06-ap805-gallery-live-cache-refresh-verified",
         "date": "2026-12-06",
-        "live": {
-          "AP805": 1,
-          "AP1008": 15
+        "source_branch": "revision/rendimiento-traducciones-81a904c",
+        "source_commit": "f9c396441283fec6ba4fd6aa06364f516dde777d",
+        "supersedes_event": "2026-12-06-ap805-ap1008-gallery-recovery-safe-build-abort",
+        "provenance": "PR #94 / work/motor-traduccion-gratuito-20261126: 25 referencias originales recuperadas y aplicadas a AP805. La atribución previa de 3 referencias a AP1008 era errónea; no se incluyeron en el release. AP1008 permanece en 15; AP1221 en 25.",
+        "live_hostinger": {
+          "data_path": "assets/js/data/lodging.js",
+          "ap805_photo_refs": 26,
+          "ap1008_photo_refs": 15,
+          "ap1221_photo_refs": 25,
+          "all_13_lodging_entries_have_more_than_one_photo": true,
+          "gallery_module_path": "assets/js/hospedaje.js",
+          "asset_data_and_gallery_module_match_source": true
         },
-        "prepared": {
-          "AP805": 26,
-          "AP1008": 18
+        "deployment": {
+          "hostinger_build_uuid": "01a24b79-4633-73f3-9cfb-d42266dac5b9",
+          "state": "completed",
+          "commit": "f9c396441283fec6ba4fd6aa06364f516dde777d",
+          "locale_pages_rendered": 0,
+          "seeded_routes": 3612,
+          "sitemap_urls": 3588,
+          "operation": "Hostinger Git build: cache-version references refreshed on existing AP805 ES/PT-BR/EN HTML and gallery module import. No localized page rendered; no new page or route.",
+          "syntax_checks": "scripts/build_multilingual.mjs and assets/js/hospedaje.js passed node --check",
+          "previous_malformed_attempt": "An earlier cache-refresh attempt failed before public write; corrected and syntax-checked before this completed deployment."
         },
-        "source_commit": "966b17f02c89c106672ab3d0f31a96539bbb6251",
-        "static_validation": "passed",
-        "hostinger_deploy": "safe-aborted before write; no live pages fixed",
-        "published_urls": 0,
-        "studio_1_1": {
+        "public_gallery_qa": {
+          "routes": [
+            {
+              "locale": "es",
+              "url": "https://www.ernestinhocarioca.com.br/hospedaje/805/",
+              "counter": "Foto 1 / 26 → Foto 2 / 26",
+              "next_button": "works"
+            },
+            {
+              "locale": "pt-BR",
+              "url": "https://www.ernestinhocarioca.com.br/pt/hospedaje/805/",
+              "counter": "Foto 1 / 26 → Foto 2 / 26",
+              "next_button": "works"
+            },
+            {
+              "locale": "en",
+              "url": "https://www.ernestinhocarioca.com.br/en/hospedaje/805/",
+              "counter": "Photo 1 / 26 → Photo 2 / 26",
+              "next_button": "works"
+            },
+            {
+              "locale": "fr",
+              "url": "https://www.ernestinhocarioca.com.br/fr/hospedaje/805/",
+              "counter": "Photo 1 sur 26 → Photo 2 sur 26",
+              "next_button": "works"
+            }
+          ],
+          "image_asset_check": "Photo 2 loaded in EN; complete, natural dimensions 1200x1600.",
+          "http_numeric_status": "not captured",
+          "canonical_hreflang_robots_sitemap_per_route": "not rechecked in this gallery refresh",
+          "all_26_assets_individually_checked_in_this_run": false
+        },
+        "outcome": {
+          "existing_route_gallery_fixed": true,
+          "new_public_urls": 0,
+          "new_indexable_urls": 0,
+          "translation_routes_published": 0,
+          "sitemap_changed": false,
+          "gsc": "not checked",
+          "batch30_met": false
+        },
+        "blocked_photo_source": {
           "route": "/hospedaje/estudio-1-1/",
-          "source_hash_match": true,
-          "property_photo_references": 0,
-          "status": "no source images to recover; do not invent"
+          "source_html_hash": "c90d0b26a24b0472ba17d1c0840cf619556a82af",
+          "source_hash_match_between_root_and_recovery_branch": true,
+          "photo_references": 0,
+          "blocker": "No original property photos or gallery references in Hostinger source or PR94; no substitute images added."
         },
-        "checked_at_utc": "2026-12-06T12:39:30.798Z"
+        "next": "Continuar el inventario de hospedajes y buscar fuentes originales para fichas sin galería; /hospedaje/estudio-1-1/ no contiene referencias de fotos en Hostinger ni en PR94. Mantener AP1008 en 15 (no atribuirle fotos de AP1221). Recuperar activos reales por lotes, sin inventar imágenes; luego retomar rutas traducibles cuya fuente actual coincida y validar FR en rutas canónicas. No dar por terminada la publicación global de tarifas/Carioc-IA."
       }
     },
     {
@@ -395,39 +450,35 @@
   "updated": "2026-12-06",
   "last_run": {
     "date": "2026-12-06",
-    "checked_at_utc": "2026-12-06T12:39:30.798Z",
-    "status": "Recovered 28 gallery references in Git for AP805/AP1008; Hostinger build safe-aborted; 0 live URLs fixed/published.",
-    "current_heads": {
-      "control": "df2a6d2273104fb9e9b24f7c41cb29d7c5a1f3ab",
-      "root": "966b17f02c89c106672ab3d0f31a96539bbb6251"
+    "status": "AP805 gallery data/cache refresh deployed through Hostinger Git and visually checked in ES/PT-BR/EN/FR; existing routes show 26 photos; no new page or URL published.",
+    "heads": {
+      "control": "87c14f43034df05136744abc6120e505209c4573",
+      "root": "f9c396441283fec6ba4fd6aa06364f516dde777d"
     },
     "live_lodging_photo_refs": {
-      "AP805": 1,
-      "AP1008": 15
-    },
-    "prepared_lodging_photo_refs": {
-      "AP805": 26,
-      "AP1008": 18
+      "ap805": 26,
+      "ap1008": 15,
+      "ap1221": 25
     },
     "published_urls": 0,
     "indexable_urls": 0,
-    "production_changed": false,
+    "translation_routes_published": 0,
+    "production_changed": true,
+    "production_change_scope": "cache-version references on existing AP805 ES/PT-BR/EN pages and gallery import; no localized page rendering",
+    "hostinger_build_uuid": "01a24b79-4633-73f3-9cfb-d42266dac5b9",
+    "hostinger_build_state": "completed",
+    "gallery_verified_locales": [
+      "es",
+      "pt-BR",
+      "en",
+      "fr"
+    ],
     "batch30_met": false,
-    "blocker": "El cambio en assets/js/data/lodging.js es un insumo JS global para el build de Hostinger y dispara el bloqueo explícito de rebuild completo. El historial superficial también impidió resolver el rango d49c2e3..966b17f en el checkout; el build se detuvo antes de modificar public_html/dist. El mecanismo Git clásico no puede superponer de forma selectiva sobre los directorios vivos no vacíos. No se usó carga directa ni comandos cron.",
-    "next": "Resolver por Git incremental una publicación de un único asset dinámico (lodging.js) que preserve los archivos públicos existentes; comprobar que el build solo copie el asset cambiado sin sincronizar ni regenerar las 3.612 rutas. Mientras no haya prueba de no sobrescritura, conservar el commit como cambio preparado, no ejecutar --full y no afirmar reparación en vivo.",
-    "studio_1_1_photo_source": {
-      "route": "/hospedaje/estudio-1-1/",
-      "hostinger_html_chars": 21874,
-      "root_branch_blob": "c90d0b26a24b0472ba17d1c0840cf619556a82af",
-      "recovery_branch_blob": "c90d0b26a24b0472ba17d1c0840cf619556a82af",
-      "source_hash_match": true,
-      "property_photo_references": 0,
-      "stay_data_id": null,
-      "source_note": "No gallery or property image exists in current source or PR94 branch; listing says location/features are confirmed privately. No substitute images invented or inserted."
-    }
+    "gsc": "not checked",
+    "next": "Continuar el inventario de hospedajes y buscar fuentes originales para fichas sin galería; /hospedaje/estudio-1-1/ no contiene referencias de fotos en Hostinger ni en PR94. Mantener AP1008 en 15 (no atribuirle fotos de AP1221). Recuperar activos reales por lotes, sin inventar imágenes; luego retomar rutas traducibles cuya fuente actual coincida y validar FR en rutas canónicas. No dar por terminada la publicación global de tarifas/Carioc-IA."
   },
-  "next": "Mantener AP805/AP1008 preparado en Git y resolver solo por mecanismo Git incremental seguro el despliegue del asset; la ficha Estudio 1/1 no contiene fotos ni fuente de originales en root/PR94, así que queda bloqueada hasta recuperar material original. No reconstruir todo el sitio.",
-  "root_deploy_blocker": "El cambio en assets/js/data/lodging.js es un insumo JS global para el build de Hostinger y dispara el bloqueo explícito de rebuild completo. El historial superficial también impidió resolver el rango d49c2e3..966b17f en el checkout; el build se detuvo antes de modificar public_html/dist. El mecanismo Git clásico no puede superponer de forma selectiva sobre los directorios vivos no vacíos. No se usó carga directa ni comandos cron.",
+  "next": "Continuar el inventario de hospedajes y buscar fuentes originales para fichas sin galería; /hospedaje/estudio-1-1/ no contiene referencias de fotos en Hostinger ni en PR94. Mantener AP1008 en 15 (no atribuirle fotos de AP1221). Recuperar activos reales por lotes, sin inventar imágenes; luego retomar rutas traducibles cuya fuente actual coincida y validar FR en rutas canónicas. No dar por terminada la publicación global de tarifas/Carioc-IA.",
+  "root_deploy_blocker": "Hostinger now has one verified incremental Git build for an existing AP805 gallery asset/cache update (f9c3964; 0 locale pages rendered). This does not establish safe replacement of existing localized HTML or publication of new pages. Do not generalize this asset-only result to route publication.",
   "pr32_recovery": {
     "branch": "integration/fr-guia-20261113",
     "manifest_route_count": 162,
