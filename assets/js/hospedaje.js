@@ -1,5 +1,5 @@
 import { getLanguage, onLanguageChange, registerTranslations } from "./i18n.js";
-import { STAYS } from "./data/lodging.js";
+import { STAYS } from "./data/lodging.js?v=20261206-ap805-26";
 
 const UI = {
   ES: {
