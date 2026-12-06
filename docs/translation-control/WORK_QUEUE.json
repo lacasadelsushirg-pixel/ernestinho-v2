@@ -7,8 +7,8 @@
         94,
         120
       ],
-      "status": "AP805 26/26, AP1008 15/15, Casa Cândida 11/11, Casa Ñata 18/18, Casa Venti 34/34 gallery images loaded on their existing live FR routes. Ñata/Venti visually confirmed French, index/follow, self canonical, five hreflang, WhatsApp CTA, 340px viewport / 337px document with no overflow. All are already listed in FR sitemap; none are new pages. PR94 remains unsafe as a whole: its Casa Cândida file is stale noindex/nofollow; AP1008 and Candida are absent from release branch while live in Hostinger. PR120 Studio remains fact-blocked/noindex.",
-      "action": "Do not merge PR94 whole or overwrite current Hostinger lodging HTML. No new Hospedaje URL was added this run. Next resume with the next FR-missing candidate only after reconciling the current Hostinger source, assets and dynamic components; PR26 atardeceres remains incomplete/source-drifted.",
+      "status": "Hostinger root source repaired in Git only: AP805 gallery 1→26 photo refs and AP1008 15→18. Current live Hostinger remains 1/15 because the Node auto-build safe-aborted. Existing FR lodging galleries and sitemap records were not modified.",
+      "action": "Resolver por Git incremental una publicación de un único asset dinámico (lodging.js) que preserve los archivos públicos existentes; comprobar que el build solo copie el asset cambiado sin sincronizar ni regenerar las 3.612 rutas. Mientras no haya prueba de no sobrescritura, conservar el commit como cambio preparado, no ejecutar --full y no afirmar reparación en vivo.",
       "live_reconciliation": {
         "date": "2026-12-01",
         "ap1008": {
@@ -57,6 +57,21 @@
           }
         },
         "checked_at_utc": "2026-12-01T08:54:09Z"
+      },
+      "root_live_gallery_recovery": {
+        "date": "2026-12-06",
+        "live": {
+          "AP805": 1,
+          "AP1008": 15
+        },
+        "prepared": {
+          "AP805": 26,
+          "AP1008": 18
+        },
+        "source_commit": "966b17f02c89c106672ab3d0f31a96539bbb6251",
+        "static_validation": "passed",
+        "hostinger_deploy": "safe-aborted before write; no live pages fixed",
+        "published_urls": 0
       }
     },
     {
@@ -373,57 +388,29 @@
   "updated": "2026-12-06",
   "last_run": {
     "date": "2026-12-06",
-    "checked_at_utc": "2026-12-06 11:34:20 UTC",
-    "status": "Hostinger tariff text now correct in 8/8 files; public English metadata/copy and Carioc-IA remain unresolved; no routes counted as safely published in this run.",
+    "checked_at_utc": "2026-12-06T12:33:12.950Z",
+    "status": "Recovered 28 gallery references in Git for AP805/AP1008; Hostinger build safe-aborted; 0 live URLs fixed/published.",
     "current_heads": {
-      "control": "dd875e0cdcd47137ec3fc4ec0fa51aed75a245c6",
-      "root": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
-      "fr": "07925858921569f9dc0e96e577315df18a144b3a"
+      "control": "72cb8c9fc3fca473d097dc05a689fe557cf945fa",
+      "root": "966b17f02c89c106672ab3d0f31a96539bbb6251"
     },
-    "heads_changed_since_previous": false,
-    "hostinger_root_build": {
-      "branch": "revision/rendimiento-traducciones-81a904c",
-      "commit": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
-      "rendered_routes": 0,
-      "seeded_routes": 3612,
-      "sitemap_routes": 3588,
-      "global_sync": true,
-      "safe": false
+    "live_lodging_photo_refs": {
+      "AP805": 1,
+      "AP1008": 15
     },
-    "live_spot_check": {
-      "es_full_day": "old R$430",
-      "fr_full_day": "correct R$440/R$470",
-      "production_changed": false
+    "prepared_lodging_photo_refs": {
+      "AP805": 26,
+      "AP1008": 18
     },
-    "hostinger_capability_review": {
-      "git_static_subdirectory": "rejected on Node.js site before write",
-      "git_classic_existing_directory": "rejected for non-empty directory",
-      "move_or_rename_directory_api": false,
-      "direct_file_upload_available_but_disallowed": true,
-      "cron_command_available_but_disallowed_as_bypass": true
-    },
-    "published_urls_this_run": 0,
-    "published_tariff_urls_cumulative": 2,
-    "translation_routes_published": 0,
+    "published_urls": 0,
+    "indexable_urls": 0,
+    "production_changed": false,
     "batch30_met": false,
-    "gsc": "not checked",
-    "blocker": "Hostinger leído el 2026-12-06 contiene las dos tarifas nuevas en las 8 páginas de excursión, pero no coincide con el HEAD de Git raíz (d49c2e3): el EN público aún muestra título R$430, texto de Cristo City “with or without lunch”, y el lanzador Carioc-IA sigue visible en ES/PT-BR/EN. El log del despliegue Node sigue asociado a d49c2e3; el mecanismo/procedencia de la modificación de archivos actuales no está registrado. La publicación tarifaria no debe darse por cerrada: falta corregir metadata, copy dinámico y widget, integrar los archivos en Git, y completar QA pública sin tocar archivos directamente.",
-    "next": "Reconciliar con el dueño de escritura en Hostinger/Git la divergencia entre archivos actuales y rama d49c2e3; recuperar el origen exacto de la modificación de tarifas, integrar en una rama de publicación autorizada con solo Git, corregir los remanentes demostrados (metadata de Full Day EN, idioma/copy de ambos tours, menú hreflang FR y pausa Carioc-IA en ES/PT-BR/EN), luego QA público por las 8 rutas. No iniciar tanda de 30 hasta cerrar P0 y confirmar despliegue por Git.",
-    "tariffs_complete": false,
-    "tariff_candidates_ready": 6,
-    "heads": {
-      "control": "31922095065c771f4d10dd722769aa01f7b1b2cf",
-      "root": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
-      "fr": "07925858921569f9dc0e96e577315df18a144b3a"
-    },
-    "hostinger_current_tariff_files": "8/8 contienen los importes correctos (Full Day R$440 hasta 21/12, R$470 desde 22/12; Cristo City R$255 hasta 21/12, R$300 desde 22/12)",
-    "public_en_observation": "Browser EN Full Day page title still R$430 while page body shows both new prices; EN Cristo City body shows prices but still says with or without lunch / whether prefer lunch and Carioc-IA launcher is visible.",
-    "root_git_source": "branch root d49c2e3 still contains old R$430 / R$230-R$250 in ES source; PT and EN files not found at that branch/path via GitHub fetch_file.",
-    "production_file_git_provenance": "unverified; do not count as compliant Git publication until source/deploy provenance reconciled",
-    "production_change_by_this_check": false
+    "blocker": "El cambio en assets/js/data/lodging.js es un insumo JS global para el build de Hostinger y dispara el bloqueo explícito de rebuild completo. El historial superficial también impidió resolver el rango d49c2e3..966b17f en el checkout; el build se detuvo antes de modificar public_html/dist. El mecanismo Git clásico no puede superponer de forma selectiva sobre los directorios vivos no vacíos. No se usó carga directa ni comandos cron.",
+    "next": "Resolver por Git incremental una publicación de un único asset dinámico (lodging.js) que preserve los archivos públicos existentes; comprobar que el build solo copie el asset cambiado sin sincronizar ni regenerar las 3.612 rutas. Mientras no haya prueba de no sobrescritura, conservar el commit como cambio preparado, no ejecutar --full y no afirmar reparación en vivo."
   },
-  "next": "Reconciliar con el dueño de escritura en Hostinger/Git la divergencia entre archivos actuales y rama d49c2e3; recuperar el origen exacto de la modificación de tarifas, integrar en una rama de publicación autorizada con solo Git, corregir los remanentes demostrados (metadata de Full Day EN, idioma/copy de ambos tours, menú hreflang FR y pausa Carioc-IA en ES/PT-BR/EN), luego QA público por las 8 rutas. No iniciar tanda de 30 hasta cerrar P0 y confirmar despliegue por Git.",
-  "root_deploy_blocker": "Hostinger leído el 2026-12-06 contiene las dos tarifas nuevas en las 8 páginas de excursión, pero no coincide con el HEAD de Git raíz (d49c2e3): el EN público aún muestra título R$430, texto de Cristo City “with or without lunch”, y el lanzador Carioc-IA sigue visible en ES/PT-BR/EN. El log del despliegue Node sigue asociado a d49c2e3; el mecanismo/procedencia de la modificación de archivos actuales no está registrado. La publicación tarifaria no debe darse por cerrada: falta corregir metadata, copy dinámico y widget, integrar los archivos en Git, y completar QA pública sin tocar archivos directamente.",
+  "next": "Resolver por Git incremental una publicación de un único asset dinámico (lodging.js) que preserve los archivos públicos existentes; comprobar que el build solo copie el asset cambiado sin sincronizar ni regenerar las 3.612 rutas. Mientras no haya prueba de no sobrescritura, conservar el commit como cambio preparado, no ejecutar --full y no afirmar reparación en vivo.",
+  "root_deploy_blocker": "El cambio en assets/js/data/lodging.js es un insumo JS global para el build de Hostinger y dispara el bloqueo explícito de rebuild completo. El historial superficial también impidió resolver el rango d49c2e3..966b17f en el checkout; el build se detuvo antes de modificar public_html/dist. El mecanismo Git clásico no puede superponer de forma selectiva sobre los directorios vivos no vacíos. No se usó carga directa ni comandos cron.",
   "pr32_recovery": {
     "branch": "integration/fr-guia-20261113",
     "manifest_route_count": 162,
