@@ -370,11 +370,11 @@
   ],
   "target_batch": "Minimum 30 complete and QA-passed new pages per release batch; existing FR sitemap routes, dictionaries, branches, staging, drafts and noindex pages do not count. PR35 provides 55 dictionaries but 47 map to already-listed FR routes; only eight missing routes are candidates, pending current-source/hash and runtime QA.",
   "rules": "Read current production and existing PR before editing. Resume incomplete batch, skip blocked routes, do not redo completed routes. Update control files every run. Single writer; use expected head checks and never force push.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-06",
   "last_run": {
-    "date": "2026-12-02",
-    "checked_at_utc": "2026-12-03 01:27:54 UTC",
-    "status": "Hard blocker confirmed; 0 new URLs published; no unsafe workaround used.",
+    "date": "2026-12-06",
+    "checked_at_utc": "2026-12-06 11:34:20 UTC",
+    "status": "Hostinger tariff text now correct in 8/8 files; public English metadata/copy and Carioc-IA remain unresolved; no routes counted as safely published in this run.",
     "current_heads": {
       "control": "dd875e0cdcd47137ec3fc4ec0fa51aed75a245c6",
       "root": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
@@ -407,13 +407,23 @@
     "translation_routes_published": 0,
     "batch30_met": false,
     "gsc": "not checked",
-    "blocker": "Bloqueo duro confirmado sin cambios de HEAD. Hostinger no ofrece una operación para mover/renombrar carpetas ni un despliegue Git que superponga ramas mínimas sobre los seis directorios vivos. hosting_deploy estático fue rechazado por tratarse de un sitio Node.js; omitir type ejecutaría npm run build y sincronizaría las 3.612 páginas (prohibido). hosting_git_deploy-website-repository rechaza directorios no vacíos. Las únicas capacidades restantes del conector son carga directa de archivos o cron/command, que no cumplen la publicación exclusivamente por Git y podrían eludir la protección; no se usaron.",
-    "next": "P0 queda preparado pero no publicable bajo las restricciones vigentes. Reanudar solamente cuando Hostinger incorpore despliegue Git incremental sobre carpetas existentes o el propietario autorice explícitamente un mecanismo alternativo de reemplazo acotado; entonces desplegar las seis ramas ya validadas, verificar las ocho URLs y recién después continuar la tanda de 30+.",
+    "blocker": "Hostinger leído el 2026-12-06 contiene las dos tarifas nuevas en las 8 páginas de excursión, pero no coincide con el HEAD de Git raíz (d49c2e3): el EN público aún muestra título R$430, texto de Cristo City “with or without lunch”, y el lanzador Carioc-IA sigue visible en ES/PT-BR/EN. El log del despliegue Node sigue asociado a d49c2e3; el mecanismo/procedencia de la modificación de archivos actuales no está registrado. La publicación tarifaria no debe darse por cerrada: falta corregir metadata, copy dinámico y widget, integrar los archivos en Git, y completar QA pública sin tocar archivos directamente.",
+    "next": "Reconciliar con el dueño de escritura en Hostinger/Git la divergencia entre archivos actuales y rama d49c2e3; recuperar el origen exacto de la modificación de tarifas, integrar en una rama de publicación autorizada con solo Git, corregir los remanentes demostrados (metadata de Full Day EN, idioma/copy de ambos tours, menú hreflang FR y pausa Carioc-IA en ES/PT-BR/EN), luego QA público por las 8 rutas. No iniciar tanda de 30 hasta cerrar P0 y confirmar despliegue por Git.",
     "tariffs_complete": false,
-    "tariff_candidates_ready": 6
+    "tariff_candidates_ready": 6,
+    "heads": {
+      "control": "31922095065c771f4d10dd722769aa01f7b1b2cf",
+      "root": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
+      "fr": "07925858921569f9dc0e96e577315df18a144b3a"
+    },
+    "hostinger_current_tariff_files": "8/8 contienen los importes correctos (Full Day R$440 hasta 21/12, R$470 desde 22/12; Cristo City R$255 hasta 21/12, R$300 desde 22/12)",
+    "public_en_observation": "Browser EN Full Day page title still R$430 while page body shows both new prices; EN Cristo City body shows prices but still says with or without lunch / whether prefer lunch and Carioc-IA launcher is visible.",
+    "root_git_source": "branch root d49c2e3 still contains old R$430 / R$230-R$250 in ES source; PT and EN files not found at that branch/path via GitHub fetch_file.",
+    "production_file_git_provenance": "unverified; do not count as compliant Git publication until source/deploy provenance reconciled",
+    "production_change_by_this_check": false
   },
-  "next": "P0 queda preparado pero no publicable bajo las restricciones vigentes. Reanudar solamente cuando Hostinger incorpore despliegue Git incremental sobre carpetas existentes o el propietario autorice explícitamente un mecanismo alternativo de reemplazo acotado; entonces desplegar las seis ramas ya validadas, verificar las ocho URLs y recién después continuar la tanda de 30+.",
-  "root_deploy_blocker": "Bloqueo duro confirmado sin cambios de HEAD. Hostinger no ofrece una operación para mover/renombrar carpetas ni un despliegue Git que superponga ramas mínimas sobre los seis directorios vivos. hosting_deploy estático fue rechazado por tratarse de un sitio Node.js; omitir type ejecutaría npm run build y sincronizaría las 3.612 páginas (prohibido). hosting_git_deploy-website-repository rechaza directorios no vacíos. Las únicas capacidades restantes del conector son carga directa de archivos o cron/command, que no cumplen la publicación exclusivamente por Git y podrían eludir la protección; no se usaron.",
+  "next": "Reconciliar con el dueño de escritura en Hostinger/Git la divergencia entre archivos actuales y rama d49c2e3; recuperar el origen exacto de la modificación de tarifas, integrar en una rama de publicación autorizada con solo Git, corregir los remanentes demostrados (metadata de Full Day EN, idioma/copy de ambos tours, menú hreflang FR y pausa Carioc-IA en ES/PT-BR/EN), luego QA público por las 8 rutas. No iniciar tanda de 30 hasta cerrar P0 y confirmar despliegue por Git.",
+  "root_deploy_blocker": "Hostinger leído el 2026-12-06 contiene las dos tarifas nuevas en las 8 páginas de excursión, pero no coincide con el HEAD de Git raíz (d49c2e3): el EN público aún muestra título R$430, texto de Cristo City “with or without lunch”, y el lanzador Carioc-IA sigue visible en ES/PT-BR/EN. El log del despliegue Node sigue asociado a d49c2e3; el mecanismo/procedencia de la modificación de archivos actuales no está registrado. La publicación tarifaria no debe darse por cerrada: falta corregir metadata, copy dinámico y widget, integrar los archivos en Git, y completar QA pública sin tocar archivos directamente.",
   "pr32_recovery": {
     "branch": "integration/fr-guia-20261113",
     "manifest_route_count": 162,

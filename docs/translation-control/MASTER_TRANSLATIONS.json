@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-06",
   "languages": [
     "es",
     "pt-BR",
@@ -18862,6 +18862,25 @@
       "gsc": "not checked",
       "blocker": "no fresh source or production-ready FR runtime QA; 129 previously checked PR32 sources remain source-drifted",
       "next": "Fix/replace private renderer and validate dynamic FR UI/map/form/scripts against real current-source pages before attempting a 30-route publication batch."
+    },
+    "latest_hostinger_snapshot": {
+      "date": "2026-12-06",
+      "checked_at_utc": "2026-12-06 11:34:20 UTC",
+      "heads": {
+        "control": "31922095065c771f4d10dd722769aa01f7b1b2cf",
+        "root": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
+        "fr": "07925858921569f9dc0e96e577315df18a144b3a"
+      },
+      "hostinger_current_tariff_files": "8/8 contienen los importes correctos (Full Day R$440 hasta 21/12, R$470 desde 22/12; Cristo City R$255 hasta 21/12, R$300 desde 22/12)",
+      "public_en_observation": "Browser EN Full Day page title still R$430 while page body shows both new prices; EN Cristo City body shows prices but still says with or without lunch / whether prefer lunch and Carioc-IA launcher is visible.",
+      "root_git_source": "branch root d49c2e3 still contains old R$430 / R$230-R$250 in ES source; PT and EN files not found at that branch/path via GitHub fetch_file.",
+      "production_file_git_provenance": "unverified; do not count as compliant Git publication until source/deploy provenance reconciled",
+      "production_change_by_this_check": false,
+      "translation_routes_published": 0,
+      "batch30_met": false,
+      "gsc": "not checked",
+      "blocker": "Hostinger leído el 2026-12-06 contiene las dos tarifas nuevas en las 8 páginas de excursión, pero no coincide con el HEAD de Git raíz (d49c2e3): el EN público aún muestra título R$430, texto de Cristo City “with or without lunch”, y el lanzador Carioc-IA sigue visible en ES/PT-BR/EN. El log del despliegue Node sigue asociado a d49c2e3; el mecanismo/procedencia de la modificación de archivos actuales no está registrado. La publicación tarifaria no debe darse por cerrada: falta corregir metadata, copy dinámico y widget, integrar los archivos en Git, y completar QA pública sin tocar archivos directamente.",
+      "next": "Reconciliar con el dueño de escritura en Hostinger/Git la divergencia entre archivos actuales y rama d49c2e3; recuperar el origen exacto de la modificación de tarifas, integrar en una rama de publicación autorizada con solo Git, corregir los remanentes demostrados (metadata de Full Day EN, idioma/copy de ambos tours, menú hreflang FR y pausa Carioc-IA en ES/PT-BR/EN), luego QA público por las 8 rutas. No iniciar tanda de 30 hasta cerrar P0 y confirmar despliegue por Git."
     }
   },
   "last_run": {
@@ -18904,7 +18923,7 @@
     "next": "P0 queda preparado pero no publicable bajo las restricciones vigentes. Reanudar solamente cuando Hostinger incorpore despliegue Git incremental sobre carpetas existentes o el propietario autorice explícitamente un mecanismo alternativo de reemplazo acotado; entonces desplegar las seis ramas ya validadas, verificar las ocho URLs y recién después continuar la tanda de 30+.",
     "delta_since_previous": "Reconciled only the post-checkpoint delta. Control/root/FR HEADs are unchanged; root Git deployment and two representative live tariff files were re-read. No new safe Git deployment capability exists."
   },
-  "next": "P0 queda preparado pero no publicable bajo las restricciones vigentes. Reanudar solamente cuando Hostinger incorpore despliegue Git incremental sobre carpetas existentes o el propietario autorice explícitamente un mecanismo alternativo de reemplazo acotado; entonces desplegar las seis ramas ya validadas, verificar las ocho URLs y recién después continuar la tanda de 30+.",
+  "next": "Reconciliar con el dueño de escritura en Hostinger/Git la divergencia entre archivos actuales y rama d49c2e3; recuperar el origen exacto de la modificación de tarifas, integrar en una rama de publicación autorizada con solo Git, corregir los remanentes demostrados (metadata de Full Day EN, idioma/copy de ambos tours, menú hreflang FR y pausa Carioc-IA en ES/PT-BR/EN), luego QA público por las 8 rutas. No iniciar tanda de 30 hasta cerrar P0 y confirmar despliegue por Git.",
   "pr32_recovery": {
     "branch": "integration/fr-guia-20261113",
     "manifest_route_count": 162,
