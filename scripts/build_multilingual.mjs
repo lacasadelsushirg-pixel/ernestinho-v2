@@ -248,54 +248,59 @@ if(useLiveIncremental){
   return !fs.existsSync(path.join(out,relative));
  });
  if(missingPublished.length)throw Error('SAFE ABORT: the published tree copy is incomplete ('+missingPublished.slice(0,10).join(', ')+'); refusing a partial deployment.');
- console.log('Seeded '+previous.routes.length+' published routes from public_html before incrif(runtimeAssetOnlyRelease||runtimeLodgingCacheRelease){
- if(!useLiveIncremental||targets.length!==0)throw Error('SAFE ABORT: lodging runtime-only mode lost its incremental zero-route preconditions.');
+ console.log('Seeded '+previous.routes.length+' published routes from public_html before incremental build');
+}else if(!updating)fs.rmSync(out,{recursive:true,force:true});
+fs.mkdirSync(out,{recursive:true});
+// Copy assets and route-local modules/data; exclude editorial/report/build inputs.
+function copy(dir,dest){for(const e of fs.readdirSync(dir,{withFileTypes:true})){
+ if(useLiveIncremental&&dir===root&&e.name==='fr')continue;
+ if(ignore.has(e.name)||e.name.startsWith('.')||['package.json','package-lock.json','AGENTS.md','README.md','vercel.json','sitemap.xml'].includes(e.name))continue;
+ const from=path.join(dir,e.name),to=path.join(dest,e.name);
+ if(e.isDirectory()){fs.mkdirSync(to,{recursive:true});copy(from,to);}else if(!e.name.endsWith('.html')||isGoogleVerification(from)||path.relative(root,from).split(path.sep)[0]==='fr')fs.copyFileSync(from,to);
+}}
+if(runtimeAssetOnlyRelease){
+ if(!useLiveIncremental||targets.length!==0||runtimeLodgingBaseCommit!==runtimeLodgingExpectedBase)throw Error('SAFE ABORT: lodging photo asset-only mode lost its incremental zero-route preconditions.');
  const sourcePath=path.join(root,runtimeLodgingAsset),livePath=path.join(liveRoot,runtimeLodgingAsset);
  const readStayData=content=>{const marker='export const STAYS = ',start=content.indexOf(marker);if(start<0)throw Error('STAYS export missing');const rest=content.slice(start+marker.length),end=rest.lastIndexOf(';');if(end<0)throw Error('STAYS export terminator missing');return JSON.parse(rest.slice(0,end));};
  const liveContent=fs.readFileSync(livePath,'utf8'),sourceContent=fs.readFileSync(sourcePath,'utf8');
  const sourceData=readStayData(sourceContent),liveData=readStayData(liveContent),normalized=JSON.parse(JSON.stringify(sourceData));
- if(runtimeAssetOnlyRelease){
-  if(runtimeLodgingBaseCommit!==runtimeLodgingExpectedBase)throw Error('SAFE ABORT: lodging photo release base changed.');
-  for(const id of ['805','1008']){if(!sourceData[id]||!liveData[id]||!Array.isArray(sourceData[id].photos)||!Array.isArray(liveData[id].photos))throw Error('SAFE ABORT: required lodging records or photo arrays are missing.');normalized[id].photos=liveData[id].photos;}
-  if(liveData['805'].photos.length!==1||liveData['1008'].photos.length!==15||sourceData['805'].photos.length!==26||sourceData['1008'].photos.length!==15)throw Error('SAFE ABORT: lodging photo counts changed; manual reconciliation required.');
-  if(JSON.stringify(normalized)!==JSON.stringify(liveData))throw Error('SAFE ABORT: changes extend beyond AP805/AP1008 photos.');
-  for(const id of ['805','1008']){const photos=sourceData[id].photos;if(new Set(photos).size!==photos.length||!photos.every(url=>{try{return new URL(url).protocol==='https:';}catch{return false;}}))throw Error('SAFE ABORT: '+id+' photo references are duplicated or invalid.');}
-  const destination=path.join(out,runtimeLodgingAsset);fs.mkdirSync(path.dirname(destination),{recursive:true});fs.copyFileSync(sourcePath,destination);
-  console.log('Verified runtime-only lodging photo release: 0 locale pages rendered; only lodging.js replaced.');
- }else{
-  if(runtimeLodgingBaseCommit!==runtimeLodgingCacheExpectedBase)throw Error('SAFE ABORT: AP805 cache refresh base changed.');
-  if(liveData['805']?.photos?.length!==26||liveData['1008']?.photos?.length!==15||sourceData['805']?.photos?.length!==26||sourceData['1008']?.photos?.length!==15)throw Error('SAFE ABORT: live lodging photo counts are not the verified AP805=26/AP1008=15 baseline.');
-  if(JSON.stringify(sourceData)!==JSON.stringify(liveData))throw Error('SAFE ABORT: lodging source data differs from the currently published data.');
-  const photos=sourceData['805'].photos;
-  if(new Set(photos).size!==photos.length||!photos.every(url=>{try{return new URL(url).protocol==='https:';}catch{return false;}}))throw Error('SAFE ABORT: AP805 photo references are duplicated or invalid.');
-  const modulePath=path.join(root,'assets/js/hospedaje.js'),moduleContent=fs.readFileSync(modulePath,'utf8');
-  const expectedImport='import { STAYS } from "./data/lodging.js?v='+runtimeLodgingCacheVersion+'";';
-  if(!moduleContent.includes(expectedImport))throw Error('SAFE ABORT: lodging module does not import the explicitly versioned data asset.');
-  for(const asset of [runtimeLodgingAsset,'assets/js/hospedaje.js']){
-   const destination=path.join(out,asset);fs.mkdirSync(path.dirname(destination),{recursive:true});fs.copyFileSync(path.join(root,asset),destination);
-  }
-  const pageSources=[
-   ['hospedaje/805/index.html','src="/assets/js/hospedaje.js?v=20261114-gallery"'],
-   ['pt/hospedaje/805/index.html','src="/assets/js/hospedaje.js"'],
-   ['en/hospedaje/805/index.html','src="/assets/js/hospedaje.js"']
-  ];
-  const newScript='src="/assets/js/hospedaje.js?v='+runtimeLodgingCacheVersion+'"';
-  for(const [relativePath,oldScript] of pageSources){
-   const pagePath=path.join(out,relativePath);
-   if(!fs.existsSync(pagePath))throw Error('SAFE ABORT: published AP805 page is missing: '+relativePath);
-   const html=fs.readFileSync(pagePath,'utf8'),count=html.split(oldScript).length-1;
-   if(count!==1)throw Error('SAFE ABORT: expected exactly one approved AP805 script reference in '+relativePath+', found '+count);
-   const updated=html.replace(oldScript,newScript);
-   if(updated.replace(newScript,oldScript)!==html)throw Error('SAFE ABORT: AP805 HTML patch changed content beyond its script version in '+relativePath);
-   fs.writeFileSync(pagePath,updated);
-  }
-  console.log('Verified AP805 cache refresh: 0 locale pages rendered; only the gallery module/data were versioned and 3 existing ES/PT/EN page script references updated.');
- }
-}else copy(root,out);row Error('SAFE ABORT: lodging photo counts changed; manual reconciliation required.');
+ for(const id of ['805','1008']){if(!sourceData[id]||!liveData[id]||!Array.isArray(sourceData[id].photos)||!Array.isArray(liveData[id].photos))throw Error('SAFE ABORT: required lodging records or photo arrays are missing.');normalized[id].photos=liveData[id].photos;}
+ if(liveData['805'].photos.length!==1||liveData['1008'].photos.length!==15||sourceData['805'].photos.length!==26||sourceData['1008'].photos.length!==15)throw Error('SAFE ABORT: lodging photo counts changed; manual reconciliation required.');
  if(JSON.stringify(normalized)!==JSON.stringify(liveData))throw Error('SAFE ABORT: changes extend beyond AP805/AP1008 photos.');
  for(const id of ['805','1008']){const photos=sourceData[id].photos;if(new Set(photos).size!==photos.length||!photos.every(url=>{try{return new URL(url).protocol==='https:';}catch{return false;}}))throw Error('SAFE ABORT: '+id+' photo references are duplicated or invalid.');}
  const destination=path.join(out,runtimeLodgingAsset);fs.mkdirSync(path.dirname(destination),{recursive:true});fs.copyFileSync(sourcePath,destination);
  console.log('Verified runtime-only lodging photo release: 0 locale pages rendered; only lodging.js replaced.');
+}else if(runtimeLodgingCacheRelease){
+ if(!useLiveIncremental||targets.length!==0||runtimeLodgingBaseCommit!==runtimeLodgingCacheExpectedBase)throw Error('SAFE ABORT: AP805 cache release requires the verified live base and zero rendered routes.');
+ const sourcePath=path.join(root,runtimeLodgingAsset),livePath=path.join(liveRoot,runtimeLodgingAsset);
+ const readStayData=content=>{const marker='export const STAYS = ',start=content.indexOf(marker);if(start<0)throw Error('STAYS export missing');const rest=content.slice(start+marker.length),end=rest.lastIndexOf(';');if(end<0)throw Error('STAYS export terminator missing');return JSON.parse(rest.slice(0,end));};
+ const sourceData=readStayData(fs.readFileSync(sourcePath,'utf8')),liveData=readStayData(fs.readFileSync(livePath,'utf8'));
+ if(sourceData['805']?.photos?.length!==26||sourceData['1008']?.photos?.length!==15||liveData['805']?.photos?.length!==26||liveData['1008']?.photos?.length!==15)throw Error('SAFE ABORT: live and source galleries must match the verified AP805=26/AP1008=15 baseline.');
+ if(JSON.stringify(sourceData)!==JSON.stringify(liveData))throw Error('SAFE ABORT: source lodging data differs from the currently published data.');
+ const photos=sourceData['805'].photos;
+ if(new Set(photos).size!==photos.length||!photos.every(url=>{try{return new URL(url).protocol==='https:';}catch{return false;}}))throw Error('SAFE ABORT: AP805 photo references are duplicated or invalid.');
+ const modulePath=path.join(root,'assets/js/hospedaje.js'),moduleContent=fs.readFileSync(modulePath,'utf8');
+ const expectedImport='import { STAYS } from "./data/lodging.js?v='+runtimeLodgingCacheVersion+'";';
+ if(!moduleContent.includes(expectedImport))throw Error('SAFE ABORT: lodging module does not import the explicitly versioned data asset.');
+ for(const asset of [runtimeLodgingAsset,'assets/js/hospedaje.js']){
+  const destination=path.join(out,asset);fs.mkdirSync(path.dirname(destination),{recursive:true});fs.copyFileSync(path.join(root,asset),destination);
+ }
+ const pageSources=[
+  ['hospedaje/805/index.html','src="/assets/js/hospedaje.js?v=20261114-gallery"'],
+  ['pt/hospedaje/805/index.html','src="/assets/js/hospedaje.js"'],
+  ['en/hospedaje/805/index.html','src="/assets/js/hospedaje.js"']
+ ];
+ const newScript='src="/assets/js/hospedaje.js?v='+runtimeLodgingCacheVersion+'"';
+ for(const [relativePath,oldScript] of pageSources){
+  const pagePath=path.join(out,relativePath);
+  if(!fs.existsSync(pagePath))throw Error('SAFE ABORT: published AP805 page is missing: '+relativePath);
+  const html=fs.readFileSync(pagePath,'utf8'),count=html.split(oldScript).length-1;
+  if(count!==1)throw Error('SAFE ABORT: expected exactly one AP805 script reference in '+relativePath+', found '+count);
+  const updated=html.replace(oldScript,newScript);
+  if(updated.replace(newScript,oldScript)!==html)throw Error('SAFE ABORT: AP805 page changed beyond its gallery script URL in '+relativePath);
+  fs.writeFileSync(pagePath,updated);
+ }
+ console.log('Verified AP805 cache refresh: 0 locale pages rendered; gallery module/data cache-busted; only 3 existing ES/PT/EN AP805 script URLs updated.');
 }else copy(root,out);
 for(const route of deletedSourceRoutes)for(const language of ['ES','PT','EN']){
  const localized=prefix(route,language);
