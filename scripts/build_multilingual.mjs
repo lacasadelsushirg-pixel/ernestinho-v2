@@ -5,6 +5,7 @@ import path from 'node:path';
 import http from 'node:http';
 import {createRequire} from 'node:module';
 import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
 import {loadBuildLibraries} from './build_vendor.mjs';
 import {buildBrowserOptions} from './build_browser.mjs';
 import {SEO_METADATA} from '../assets/js/seo-metadata.js';
@@ -39,6 +40,10 @@ const pilot=process.argv.find(a=>a.startsWith('--routes='))?.slice(9).split(',')
 const manualUpdating=process.argv.includes('--update');
 const explicitFull=process.argv.includes('--full');
 const planOnly=process.argv.includes('--plan-only');
+let runtimeAssetOnlyRelease=false;
+let runtimeLodgingBaseCommit=null;
+const runtimeLodgingAsset='assets/js/data/lodging.js';
+const runtimeLodgingExpectedBase='d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907';
 if(manualUpdating&&!pilot)throw Error('--update requires --routes');
 const liveRoot=path.resolve(process.env.EC_LIVE_ROOT||path.join(root,'../../../public_html'));
 const liveManifestPath=path.join(liveRoot,'locale-manifest.json');
@@ -73,7 +78,7 @@ const deletedSourceRoutes=new Set();
 let incrementalRoutes=null;
 let requiresFull=explicitFull;
 // Runtime-only modules are copied during incremental builds; they don't require rerendering every locale page.
-const runtimeOnlyJsAssets=new Set(['assets/js/site.js','assets/js/bulk-photo-references.js']);
+const runtimeOnlyJsAssets=new Set(['assets/js/site.js','assets/js/bulk-photo-references.js','assets/js/data/lodging.js']);
 // These files are the complete Home locale bundle. Re-render only the three indexable
 // Home variants; the private FR source is copied as-is and remains noindex.
 const homeLocaleInputs=new Set([
@@ -85,6 +90,7 @@ const homeLocaleInputs=new Set([
 ]);
 if(liveManifest&&!manualUpdating&&!requiresFull){
  const baseCommit=liveManifest.sourceCommit||'34a2e081f39d95245f6720a1fb3296bde3f5891d';
+ runtimeLodgingBaseCommit=baseCommit;
  let changes;
  try{
   changes=execFileSync('git',['diff','--name-status','--no-renames',baseCommit+'..'+currentCommit],{cwd:root,encoding:'utf8'}).trim().split('\n').filter(Boolean);
@@ -102,6 +108,12 @@ if(liveManifest&&!manualUpdating&&!requiresFull){
    console.log('GitHub compare: '+comparison.status+', '+comparison.ahead_by+' commits ahead, '+comparison.files.length+' changed files.');
    changes=comparison.files.flatMap(file=>file.status==='renamed'&&file.previous_filename?['D\t'+file.previous_filename,'A\t'+file.filename]:[(file.status==='removed'?'D':file.status==='added'?'A':'M')+'\t'+file.filename]);
   }
+ }
+ const changeEntries=changes.map(line=>{const [status,file]=line.split('\t');return {status,file};}).filter(entry=>entry.file);
+ const lodgingPhotoPatch=changeEntries.length===2&&changeEntries.every(entry=>entry.status==='M')&&new Set(changeEntries.map(entry=>entry.file)).size===2&&changeEntries.some(entry=>entry.file===runtimeLodgingAsset)&&changeEntries.some(entry=>entry.file==='scripts/build_multilingual.mjs');
+ if(lodgingPhotoPatch){
+  if(baseCommit!==runtimeLodgingExpectedBase||liveManifest.sourceCommit!==runtimeLodgingExpectedBase)throw Error('SAFE ABORT: lodging photo asset-only release requires the verified published base '+runtimeLodgingExpectedBase);
+  runtimeAssetOnlyRelease=true;
  }
  const routes=new Set();let allBuzios=baseCommit==='25e117329015a3d8a7544787b6e2ab0fff5a7508';let fullRequired=false;
  if(!changes.length&&baseCommit!==currentCommit&&baseCommit!=='25e117329015a3d8a7544787b6e2ab0fff5a7508'){
@@ -239,7 +251,21 @@ function copy(dir,dest){for(const e of fs.readdirSync(dir,{withFileTypes:true}))
  const from=path.join(dir,e.name),to=path.join(dest,e.name);
  if(e.isDirectory()){fs.mkdirSync(to,{recursive:true});copy(from,to);}else if(!e.name.endsWith('.html')||isGoogleVerification(from)||path.relative(root,from).split(path.sep)[0]==='fr')fs.copyFileSync(from,to);
 }}
-copy(root,out);
+if(runtimeAssetOnlyRelease){
+ if(!useLiveIncremental||targets.length!==0||runtimeLodgingBaseCommit!==runtimeLodgingExpectedBase)throw Error('SAFE ABORT: lodging photo asset-only mode lost its incremental zero-route preconditions.');
+ const sourcePath=path.join(root,runtimeLodgingAsset),livePath=path.join(liveRoot,runtimeLodgingAsset);
+ const readStayData=content=>{const marker='export const STAYS = ',start=content.indexOf(marker);if(start<0)throw Error('STAYS export missing');const rest=content.slice(start+marker.length),end=rest.lastIndexOf(';');if(end<0)throw Error('STAYS export terminator missing');return JSON.parse(rest.slice(0,end));};
+ const liveContent=fs.readFileSync(livePath,'utf8'),sourceContent=fs.readFileSync(sourcePath,'utf8');
+ const liveBlob=createHash('sha1').update(Buffer.concat([Buffer.from('blob '+Buffer.byteLength(liveContent)),Buffer.from([0]),Buffer.from(liveContent)])).digest('hex');
+ const sourceData=readStayData(sourceContent),liveData=readStayData(liveContent),normalized=JSON.parse(JSON.stringify(sourceData));
+ for(const id of ['805','1008']){if(!sourceData[id]||!liveData[id]||!Array.isArray(sourceData[id].photos)||!Array.isArray(liveData[id].photos))throw Error('SAFE ABORT: required lodging records or photo arrays are missing.');normalized[id].photos=liveData[id].photos;}
+ if(liveBlob!=='585e3263f3c622b854dec31c2958599c48eca29c')throw Error('SAFE ABORT: live lodging.js differs from the verified source snapshot.');
+ if(liveData['805'].photos.length!==1||liveData['1008'].photos.length!==15||sourceData['805'].photos.length!==26||sourceData['1008'].photos.length!==18)throw Error('SAFE ABORT: lodging photo counts changed; manual reconciliation required.');
+ if(JSON.stringify(normalized)!==JSON.stringify(liveData))throw Error('SAFE ABORT: changes extend beyond AP805/AP1008 photos.');
+ for(const id of ['805','1008']){const photos=sourceData[id].photos;if(new Set(photos).size!==photos.length||!photos.every(url=>{try{return new URL(url).protocol==='https:';}catch{return false;}}))throw Error('SAFE ABORT: '+id+' photo references are duplicated or invalid.');}
+ const destination=path.join(out,runtimeLodgingAsset);fs.mkdirSync(path.dirname(destination),{recursive:true});fs.copyFileSync(sourcePath,destination);
+ console.log('Verified runtime-only lodging photo release: 0 locale pages rendered; only lodging.js replaced.');
+}else copy(root,out);
 for(const route of deletedSourceRoutes)for(const language of ['ES','PT','EN']){
  const localized=prefix(route,language);
  const destination=path.join(out,localized.endsWith('/')?localized.slice(1)+'index.html':localized.slice(1));
@@ -473,5 +499,6 @@ manifest.sort((a,b)=>a.route.localeCompare(b.route));
 const isPilot=previous?previous.pilot:!!pilot;
 const outputManifest=path.join(out,'locale-manifest.json');
 fs.writeFileSync(outputManifest,JSON.stringify({sourceDocuments:files.length,indexablePerLanguage:indexableRoutes.size,generated:manifest.length,pilot:isPilot,sourceCommit:currentCommit,routes:manifest},null,2));
-if(!isPilot)execFileSync('python3',[path.join(root,'scripts/build_sitemap.py'),'--root',out,'--manifest',outputManifest],{stdio:'inherit'});
-console.log(`Complete: ${manifest.length} generated HTML; ${indexableRoutes.size} indexable URLs per language.`);
+if(!isPilot&&!runtimeAssetOnlyRelease)execFileSync('python3',[path.join(root,'scripts/build_sitemap.py'),'--root',out,'--manifest',outputManifest],{stdio:'inherit'});
+if(runtimeAssetOnlyRelease)console.log('Preserved live sitemap unchanged; no locale routes were added or rendered.');
+console.log(runtimeAssetOnlyRelease?`Complete: asset-only release; ${targets.length} HTML rendered; ${manifest.length} manifest routes preserved.`:`Complete: ${manifest.length} generated HTML; ${indexableRoutes.size} indexable URLs per language.`);
