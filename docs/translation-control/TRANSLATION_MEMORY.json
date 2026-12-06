@@ -4549,10 +4549,10 @@
       "next": "Recover/translate current source for at least 30 distinct routes and solve the FR renderer shared components/map/form/scripts; run full 390/1440 QA and production HTTP checks before publishing."
     }
   ],
-  "execution_note": "2026-12-06: Recovered only verified PR94 gallery photo arrays for AP805 and AP1008 into root source branch 966b17f. JSON/static scope check passed; live Hostinger still has AP805=1/AP1008=15. Hostinger automatic build failed safely on global JS input/shallow compare; public_html and dist unchanged. No pages translated/published; no approved translation-memory entries added.",
+  "execution_note": "2026-12-06: Recovered only verified PR94 gallery photo arrays for AP805 and AP1008 into root source branch 966b17f. JSON/static scope check passed; live Hostinger still has AP805=1/AP1008=15. Hostinger automatic build failed safely on global JS input/shallow compare; public_html and dist unchanged. No pages translated/published; no approved translation-memory entries added. Additional current-source check: /hospedaje/estudio-1-1/ matches byte-for-byte between root and PR94 branch (blob c90d0b26…); zero property-photo refs exist. No safe original photo source identified.",
   "last_delta": {
     "date": "2026-12-06",
-    "checked_at_utc": "2026-12-06T12:33:12.950Z",
+    "checked_at_utc": "2026-12-06T12:39:30.798Z",
     "source": "PR94 photo arrays; current Hostinger lodging.js read-only and compared",
     "source_hash": "GitHub lodging.js blob e024531a24e35a3b268c4419818c054bdeb759fd",
     "live_hostinger_counts": {
@@ -4567,7 +4567,17 @@
     "approved_translation_strings_added": 0,
     "production_changed": false,
     "blocker": "El cambio en assets/js/data/lodging.js es un insumo JS global para el build de Hostinger y dispara el bloqueo explícito de rebuild completo. El historial superficial también impidió resolver el rango d49c2e3..966b17f en el checkout; el build se detuvo antes de modificar public_html/dist. El mecanismo Git clásico no puede superponer de forma selectiva sobre los directorios vivos no vacíos. No se usó carga directa ni comandos cron.",
-    "next": "Resolver por Git incremental una publicación de un único asset dinámico (lodging.js) que preserve los archivos públicos existentes; comprobar que el build solo copie el asset cambiado sin sincronizar ni regenerar las 3.612 rutas. Mientras no haya prueba de no sobrescritura, conservar el commit como cambio preparado, no ejecutar --full y no afirmar reparación en vivo."
+    "next": "Resolver por Git incremental una publicación de un único asset dinámico (lodging.js) que preserve los archivos públicos existentes; comprobar que el build solo copie el asset cambiado sin sincronizar ni regenerar las 3.612 rutas. Mientras no haya prueba de no sobrescritura, conservar el commit como cambio preparado, no ejecutar --full y no afirmar reparación en vivo.",
+    "studio_1_1": {
+      "route": "/hospedaje/estudio-1-1/",
+      "hostinger_html_chars": 21874,
+      "root_branch_blob": "c90d0b26a24b0472ba17d1c0840cf619556a82af",
+      "recovery_branch_blob": "c90d0b26a24b0472ba17d1c0840cf619556a82af",
+      "source_hash_match": true,
+      "property_photo_references": 0,
+      "stay_data_id": null,
+      "source_note": "No gallery or property image exists in current source or PR94 branch; listing says location/features are confirmed privately. No substitute images invented or inserted."
+    }
   },
   "owner_pause_checkpoint": {
     "date": "2026-12-02",

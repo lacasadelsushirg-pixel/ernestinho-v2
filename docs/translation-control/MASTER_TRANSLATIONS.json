@@ -64,7 +64,7 @@
     "root_head": "966b17f02c89c106672ab3d0f31a96539bbb6251"
   },
   "last_reconciled": {
-    "control_head_before": "72cb8c9fc3fca473d097dc05a689fe557cf945fa",
+    "control_head_before": "df2a6d2273104fb9e9b24f7c41cb29d7c5a1f3ab",
     "production_head": "966b17f02c89c106672ab3d0f31a96539bbb6251",
     "hostinger_fr_deploy": {
       "branch": "release/fr-public-initial-20261115",
@@ -386,7 +386,7 @@
     "latest_gallery_recovery": {
       "event": "2026-12-06-ap805-ap1008-gallery-recovery-safe-build-abort",
       "date": "2026-12-06",
-      "checked_at_utc": "2026-12-06T12:33:12.950Z",
+      "checked_at_utc": "2026-12-06T12:39:30.798Z",
       "control_head_before": "72cb8c9fc3fca473d097dc05a689fe557cf945fa",
       "production_root_head_before": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
       "production_root_head_after": "966b17f02c89c106672ab3d0f31a96539bbb6251",
@@ -429,7 +429,17 @@
         "gsc": "not checked"
       },
       "blocker": "El cambio en assets/js/data/lodging.js es un insumo JS global para el build de Hostinger y dispara el bloqueo explícito de rebuild completo. El historial superficial también impidió resolver el rango d49c2e3..966b17f en el checkout; el build se detuvo antes de modificar public_html/dist. El mecanismo Git clásico no puede superponer de forma selectiva sobre los directorios vivos no vacíos. No se usó carga directa ni comandos cron.",
-      "next": "Resolver por Git incremental una publicación de un único asset dinámico (lodging.js) que preserve los archivos públicos existentes; comprobar que el build solo copie el asset cambiado sin sincronizar ni regenerar las 3.612 rutas. Mientras no haya prueba de no sobrescritura, conservar el commit como cambio preparado, no ejecutar --full y no afirmar reparación en vivo."
+      "next": "Resolver por Git incremental una publicación de un único asset dinámico (lodging.js) que preserve los archivos públicos existentes; comprobar que el build solo copie el asset cambiado sin sincronizar ni regenerar las 3.612 rutas. Mientras no haya prueba de no sobrescritura, conservar el commit como cambio preparado, no ejecutar --full y no afirmar reparación en vivo.",
+      "studio_1_1": {
+        "route": "/hospedaje/estudio-1-1/",
+        "hostinger_html_chars": 21874,
+        "root_branch_blob": "c90d0b26a24b0472ba17d1c0840cf619556a82af",
+        "recovery_branch_blob": "c90d0b26a24b0472ba17d1c0840cf619556a82af",
+        "source_hash_match": true,
+        "property_photo_references": 0,
+        "stay_data_id": null,
+        "source_note": "No gallery or property image exists in current source or PR94 branch; listing says location/features are confirmed privately. No substitute images invented or inserted."
+      }
     }
   },
   "languages_content_qa": "Plage Café source 30,108 chars, SHA-256 56967f0bc89ddadc37a57cd04bb489809e6aeff94f817bb2f44214adc2d28c09; PR35 dictionary 27 entries/21 matches; 13 manual French draft pairs added for source text. Closure/restoration claims from Nov 2026 were not fact-checked; page remains unpublished. Total today: 47 manual draft pairs added, 103 dictionary pairs recovered, 37 shared draft strings reused; zero HTML pages prepared/deployed. Production unchanged; FR sitemap 175/1196 (14.63% presence only), GSC not checked. Canonical /fr visual and interaction QA unavailable. Same-day live reconciliation: Confeitaria Colombo already exists in Hostinger /fr, byte-identical to release branch blob dae912484923d99faf4047fd37c50bbde8de084b; French lang, index/follow, self-canonical, five hreflang, sitemap inclusion, all 15 images loaded, 340px viewport/document 337px without overflow. Assistant remains Spanish; some links fall back to ES; map rendering and 1440px remain unverified. This was recovery/verification, not a new publication; no GSC confirmation. Root ES Confeitaria Colombo source also checked: live Hostinger file 52,146 chars differs from branch revision/rendimiento-traducciones-81a904c snapshot blob 2c47c51647f5819905445620f641b587040d74a5 (28,108 chars); Hostinger Git repository listing shows no document-root Git mapping. Do not deploy ES/PT-BR/EN via this stale/uncertain ref. Cafe do Alto already live in FR sitemap; current Hostinger file exactly matches release branch blob a82518303798fb192ec12a68c120f00dd7062882; lang=fr,index/follow,self canonical,five hreflang,8 images,0 forms. Visual/dynamic/responsive QA not checked; no new page or deployment. Coisas de Bamba source reverified at 46,546 chars and exact saved SHA-256 af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59; PR35 dictionary 60 entries/59 literal matches; existing 38 draft/shared pairs cover saved 80 visible nodes. Added 9 current-source metadata/alt draft pairs (title, description, 6 image alts, map title). No page/preview/publication; canonical /fr runtime QA still unavailable.\\n\\n2026-12-01 (UTC 2026-12-02T01:11:09Z): PR129 Adega was deployed only to nested Hostinger staging and browser-reviewed. French article body is visible, but runtime lang/navigation/assistant/CTA/footer are Spanish and canonical points at the staging URL; map blank, lazy images unverified, form not submitted, 1440px and numeric HTTP unverified. Preview remains noindex/follow; route absent from FR sitemap. No production changes. Independent next source route Plage Café checked: Hostinger 30,108 chars, 11 img, one form, no iframe, WhatsApp; FR file API 422; sitemap 175 excludes route. No new translation/page this run.\\n\\n2026-12-01 2026-12-02T01:39:18Z: Coisas de Bamba current Hostinger source re-read and SHA-256 verified against saved memory: 46,546 chars, hash af9b5c19ec7e7e242df45e19854e82d95b874e43d17e8e679fd58a6248718f59. No matching FR file, PR or branch existed before preparation; live FR sitemap still 175 URLs and excludes the route. Prepared one static French HTML draft in PR130 on current production base: 60-key PR35 dictionary (59 current-key matches) + 38 saved draft/shared pairs + 9 metadata/alt pairs; no new translation strings. Static checks pass: 11/11 image src values preserved, one form and one iframe preserved, site.js retained, JS syntax passes, lang=fr, self canonical, five hreflang, robots noindex/follow. PR130 remains draft; runtime visual, dynamic UI, map/form interaction and 1440px remain unverified because nested staging changes language/canonical. No production change, no sitemap inclusion, GSC not checked.\n\n2026-12-02 2026-12-02 20:35:31 UTC: Reconciled the FR tariff staging correction. Candidate commit 24760a77b6d13c4c346aae306b81816d927c76c9 removed the stray post-HTML code fragment; Hostinger staging is updated at 97811790c05f8e9c6ec0c9caf6b12ef4b2861fcc. Browser QA at 340 CSS px shows document width 337px (no horizontal overflow) and 9/9 Full Day images loaded; no Carioc-IA present, robots noindex/follow, canonical is the production FR URL. Release still blocked: visible Spanish/product labels and a link to /atracciones/cristo-redentor/ with no equivalent route in current FR sitemap; 390/1440 responsiveness and numeric HTTP were not captured. Two FR pages remain staging only; zero production URLs/indexable URLs.\n\n2026-12-02 2026-12-02 20:39:48 UTC correction: Hostinger deployment inspection shows a Git auto-deployment from branch revision/rendimiento-traducciones-81a904c to the document root. It runs npm run build (scripts/build_multilingual.mjs), seeds 3,612 published routes, writes a sitemap from 3,588 routes, and syncs dist to public_html. Even though that run rendered 0 locale pages, this is still a global build/deployment and is not an approved incremental method. Do not use it. FR remains separately mapped to /fr.",
@@ -19433,7 +19443,7 @@
   "lodging_gallery_recovery_checkpoint": {
     "event": "2026-12-06-ap805-ap1008-gallery-recovery-safe-build-abort",
     "date": "2026-12-06",
-    "checked_at_utc": "2026-12-06T12:33:12.950Z",
+    "checked_at_utc": "2026-12-06T12:39:30.798Z",
     "control_head_before": "72cb8c9fc3fca473d097dc05a689fe557cf945fa",
     "production_root_head_before": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
     "production_root_head_after": "966b17f02c89c106672ab3d0f31a96539bbb6251",
@@ -19476,6 +19486,16 @@
       "gsc": "not checked"
     },
     "blocker": "El cambio en assets/js/data/lodging.js es un insumo JS global para el build de Hostinger y dispara el bloqueo explícito de rebuild completo. El historial superficial también impidió resolver el rango d49c2e3..966b17f en el checkout; el build se detuvo antes de modificar public_html/dist. El mecanismo Git clásico no puede superponer de forma selectiva sobre los directorios vivos no vacíos. No se usó carga directa ni comandos cron.",
-    "next": "Resolver por Git incremental una publicación de un único asset dinámico (lodging.js) que preserve los archivos públicos existentes; comprobar que el build solo copie el asset cambiado sin sincronizar ni regenerar las 3.612 rutas. Mientras no haya prueba de no sobrescritura, conservar el commit como cambio preparado, no ejecutar --full y no afirmar reparación en vivo."
+    "next": "Resolver por Git incremental una publicación de un único asset dinámico (lodging.js) que preserve los archivos públicos existentes; comprobar que el build solo copie el asset cambiado sin sincronizar ni regenerar las 3.612 rutas. Mientras no haya prueba de no sobrescritura, conservar el commit como cambio preparado, no ejecutar --full y no afirmar reparación en vivo.",
+    "studio_1_1": {
+      "route": "/hospedaje/estudio-1-1/",
+      "hostinger_html_chars": 21874,
+      "root_branch_blob": "c90d0b26a24b0472ba17d1c0840cf619556a82af",
+      "recovery_branch_blob": "c90d0b26a24b0472ba17d1c0840cf619556a82af",
+      "source_hash_match": true,
+      "property_photo_references": 0,
+      "stay_data_id": null,
+      "source_note": "No gallery or property image exists in current source or PR94 branch; listing says location/features are confirmed privately. No substitute images invented or inserted."
+    }
   }
 }

@@ -2728,7 +2728,7 @@
     {
       "event": "2026-12-06-ap805-ap1008-gallery-recovery-safe-build-abort",
       "date": "2026-12-06",
-      "checked_at_utc": "2026-12-06T12:33:12.950Z",
+      "checked_at_utc": "2026-12-06T12:39:30.798Z",
       "control_head_before": "72cb8c9fc3fca473d097dc05a689fe557cf945fa",
       "production_root_head_before": "d49c2e3c0beae8fe76418ac0fd0b0d3bf219d907",
       "production_root_head_after": "966b17f02c89c106672ab3d0f31a96539bbb6251",
@@ -2771,7 +2771,17 @@
         "gsc": "not checked"
       },
       "blocker": "El cambio en assets/js/data/lodging.js es un insumo JS global para el build de Hostinger y dispara el bloqueo explícito de rebuild completo. El historial superficial también impidió resolver el rango d49c2e3..966b17f en el checkout; el build se detuvo antes de modificar public_html/dist. El mecanismo Git clásico no puede superponer de forma selectiva sobre los directorios vivos no vacíos. No se usó carga directa ni comandos cron.",
-      "next": "Resolver por Git incremental una publicación de un único asset dinámico (lodging.js) que preserve los archivos públicos existentes; comprobar que el build solo copie el asset cambiado sin sincronizar ni regenerar las 3.612 rutas. Mientras no haya prueba de no sobrescritura, conservar el commit como cambio preparado, no ejecutar --full y no afirmar reparación en vivo."
+      "next": "Mantener AP805/AP1008 preparado en Git y resolver solo por mecanismo Git incremental seguro el despliegue del asset; la ficha Estudio 1/1 no contiene fotos ni fuente de originales en root/PR94, así que queda bloqueada hasta recuperar material original. No reconstruir todo el sitio.",
+      "studio_1_1": {
+        "route": "/hospedaje/estudio-1-1/",
+        "hostinger_html_chars": 21874,
+        "root_branch_blob": "c90d0b26a24b0472ba17d1c0840cf619556a82af",
+        "recovery_branch_blob": "c90d0b26a24b0472ba17d1c0840cf619556a82af",
+        "source_hash_match": true,
+        "property_photo_references": 0,
+        "stay_data_id": null,
+        "source_note": "No gallery or property image exists in current source or PR94 branch; listing says location/features are confirmed privately. No substitute images invented or inserted."
+      }
     }
   ],
   "indexation": "not verified in Google Search Console. Sitemap presence is not Google indexation.",
@@ -2779,10 +2789,10 @@
   "updated": "2026-12-06",
   "last_run": {
     "date": "2026-12-06",
-    "checked_at_utc": "2026-12-06T12:33:12.950Z",
+    "checked_at_utc": "2026-12-06T12:39:30.798Z",
     "status": "Gallery source recovery committed to root branch, but Hostinger safe-aborted automatic build; no photos/pages changed in live public_html.",
     "current_heads": {
-      "control": "72cb8c9fc3fca473d097dc05a689fe557cf945fa",
+      "control": "df2a6d2273104fb9e9b24f7c41cb29d7c5a1f3ab",
       "root": "966b17f02c89c106672ab3d0f31a96539bbb6251"
     },
     "hostinger_build": {
@@ -2807,7 +2817,17 @@
     "batch30_met": false,
     "gsc": "not checked",
     "blocker": "El cambio en assets/js/data/lodging.js es un insumo JS global para el build de Hostinger y dispara el bloqueo explícito de rebuild completo. El historial superficial también impidió resolver el rango d49c2e3..966b17f en el checkout; el build se detuvo antes de modificar public_html/dist. El mecanismo Git clásico no puede superponer de forma selectiva sobre los directorios vivos no vacíos. No se usó carga directa ni comandos cron.",
-    "next": "Resolver por Git incremental una publicación de un único asset dinámico (lodging.js) que preserve los archivos públicos existentes; comprobar que el build solo copie el asset cambiado sin sincronizar ni regenerar las 3.612 rutas. Mientras no haya prueba de no sobrescritura, conservar el commit como cambio preparado, no ejecutar --full y no afirmar reparación en vivo."
+    "next": "Mantener AP805/AP1008 preparado en Git y resolver solo por mecanismo Git incremental seguro el despliegue del asset; la ficha Estudio 1/1 no contiene fotos ni fuente de originales en root/PR94, así que queda bloqueada hasta recuperar material original. No reconstruir todo el sitio.",
+    "studio_1_1_photo_source": {
+      "route": "/hospedaje/estudio-1-1/",
+      "hostinger_html_chars": 21874,
+      "root_branch_blob": "c90d0b26a24b0472ba17d1c0840cf619556a82af",
+      "recovery_branch_blob": "c90d0b26a24b0472ba17d1c0840cf619556a82af",
+      "source_hash_match": true,
+      "property_photo_references": 0,
+      "stay_data_id": null,
+      "source_note": "No gallery or property image exists in current source or PR94 branch; listing says location/features are confirmed privately. No substitute images invented or inserted."
+    }
   },
   "counts": {
     "route_denominator_verified": false,
@@ -2854,7 +2874,7 @@
     "live_AP805_refs": 1,
     "live_AP1008_refs": 15
   },
-  "next": "Resolver por Git incremental una publicación de un único asset dinámico (lodging.js) que preserve los archivos públicos existentes; comprobar que el build solo copie el asset cambiado sin sincronizar ni regenerar las 3.612 rutas. Mientras no haya prueba de no sobrescritura, conservar el commit como cambio preparado, no ejecutar --full y no afirmar reparación en vivo.",
+  "next": "Mantener AP805/AP1008 preparado en Git y resolver solo por mecanismo Git incremental seguro el despliegue del asset; la ficha Estudio 1/1 no contiene fotos ni fuente de originales en root/PR94, así que queda bloqueada hasta recuperar material original. No reconstruir todo el sitio.",
   "owner_pause_checkpoint": {
     "date": "2026-12-02",
     "decision": "Owner authorized temporary Carioc-IA suspension across ES/PT-BR/EN/FR; exclude assistant QA from publication gate until reactivation. Preserve all other QA and code.",
