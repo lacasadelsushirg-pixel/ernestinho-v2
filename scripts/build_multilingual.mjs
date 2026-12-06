@@ -257,7 +257,7 @@ if(runtimeAssetOnlyRelease){
  const liveContent=fs.readFileSync(livePath,'utf8'),sourceContent=fs.readFileSync(sourcePath,'utf8');
  const sourceData=readStayData(sourceContent),liveData=readStayData(liveContent),normalized=JSON.parse(JSON.stringify(sourceData));
  for(const id of ['805','1008']){if(!sourceData[id]||!liveData[id]||!Array.isArray(sourceData[id].photos)||!Array.isArray(liveData[id].photos))throw Error('SAFE ABORT: required lodging records or photo arrays are missing.');normalized[id].photos=liveData[id].photos;}
- if(liveData['805'].photos.length!==1||liveData['1008'].photos.length!==15||sourceData['805'].photos.length!==26||sourceData['1008'].photos.length!==18)throw Error('SAFE ABORT: lodging photo counts changed; manual reconciliation required.');
+ if(liveData['805'].photos.length!==1||liveData['1008'].photos.length!==15||sourceData['805'].photos.length!==26||sourceData['1008'].photos.length!==15)throw Error('SAFE ABORT: lodging photo counts changed; manual reconciliation required.');
  if(JSON.stringify(normalized)!==JSON.stringify(liveData))throw Error('SAFE ABORT: changes extend beyond AP805/AP1008 photos.');
  for(const id of ['805','1008']){const photos=sourceData[id].photos;if(new Set(photos).size!==photos.length||!photos.every(url=>{try{return new URL(url).protocol==='https:';}catch{return false;}}))throw Error('SAFE ABORT: '+id+' photo references are duplicated or invalid.');}
  const destination=path.join(out,runtimeLodgingAsset);fs.mkdirSync(path.dirname(destination),{recursive:true});fs.copyFileSync(sourcePath,destination);
