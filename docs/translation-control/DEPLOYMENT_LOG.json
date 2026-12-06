@@ -2797,7 +2797,82 @@
         "ap1221_photo_refs": 25,
         "all_13_lodging_entries_have_more_than_one_photo": true,
         "gallery_module_path": "assets/js/hospedaje.js",
-        "asset_data_and_gallery_module_match_source": true
+        "asset_data_and_gallery_module_match_source": true,
+        "inventory": {
+          "date": "2026-12-06",
+          "source": "Hostinger live assets/js/data/lodging.js read-only; STAYS parsed from file",
+          "entries": [
+            {
+              "id": "54",
+              "name": "AP 54",
+              "photos": 21
+            },
+            {
+              "id": "217",
+              "name": "AP 217",
+              "photos": 17
+            },
+            {
+              "id": "605",
+              "name": "AP 605",
+              "photos": 24
+            },
+            {
+              "id": "621",
+              "name": "AP 621",
+              "photos": 16
+            },
+            {
+              "id": "702",
+              "name": "AP 702",
+              "photos": 8
+            },
+            {
+              "id": "805",
+              "name": "AP 805",
+              "photos": 26
+            },
+            {
+              "id": "1008",
+              "name": "AP 1008",
+              "photos": 15
+            },
+            {
+              "id": "1015",
+              "name": "AP 1015",
+              "photos": 17
+            },
+            {
+              "id": "1221",
+              "name": "AP 1221",
+              "photos": 25
+            },
+            {
+              "id": "goia",
+              "name": "Casa Goia",
+              "photos": 26
+            },
+            {
+              "id": "venti",
+              "name": "Casa Venti",
+              "photos": 34
+            },
+            {
+              "id": "nata",
+              "name": "Casa Ñata",
+              "photos": 18
+            },
+            {
+              "id": "casa-candida",
+              "name": "Casa Cândida",
+              "photos": 11
+            }
+          ],
+          "entries_with_one_photo": 0,
+          "entries_with_zero_photo_refs": 0,
+          "all_13_have_more_than_one_photo": true,
+          "note": "This covers 13 entries in the shared lodging data asset, not every HTML route or every image HTTP response. /hospedaje/estudio-1-1/ has no STAYS id or photo refs in its HTML/source; original images still unavailable."
+        }
       },
       "deployment": {
         "hostinger_build_uuid": "01a24b79-4633-73f3-9cfb-d42266dac5b9",
@@ -2904,7 +2979,82 @@
     },
     "recovered_photo_refs": 25,
     "verified_existing_routes": 4,
-    "blocker": "No originals found for /hospedaje/estudio-1-1/ in current Hostinger HTML or PR94 source. Translated page batch and commercial tariff/Carioc-IA work remain open."
+    "blocker": "No originals found for /hospedaje/estudio-1-1/ in current Hostinger HTML or PR94 source. Translated page batch and commercial tariff/Carioc-IA work remain open.",
+    "lodging_inventory": {
+      "date": "2026-12-06",
+      "source": "Hostinger live assets/js/data/lodging.js read-only; STAYS parsed from file",
+      "entries": [
+        {
+          "id": "54",
+          "name": "AP 54",
+          "photos": 21
+        },
+        {
+          "id": "217",
+          "name": "AP 217",
+          "photos": 17
+        },
+        {
+          "id": "605",
+          "name": "AP 605",
+          "photos": 24
+        },
+        {
+          "id": "621",
+          "name": "AP 621",
+          "photos": 16
+        },
+        {
+          "id": "702",
+          "name": "AP 702",
+          "photos": 8
+        },
+        {
+          "id": "805",
+          "name": "AP 805",
+          "photos": 26
+        },
+        {
+          "id": "1008",
+          "name": "AP 1008",
+          "photos": 15
+        },
+        {
+          "id": "1015",
+          "name": "AP 1015",
+          "photos": 17
+        },
+        {
+          "id": "1221",
+          "name": "AP 1221",
+          "photos": 25
+        },
+        {
+          "id": "goia",
+          "name": "Casa Goia",
+          "photos": 26
+        },
+        {
+          "id": "venti",
+          "name": "Casa Venti",
+          "photos": 34
+        },
+        {
+          "id": "nata",
+          "name": "Casa Ñata",
+          "photos": 18
+        },
+        {
+          "id": "casa-candida",
+          "name": "Casa Cândida",
+          "photos": 11
+        }
+      ],
+      "entries_with_one_photo": 0,
+      "entries_with_zero_photo_refs": 0,
+      "all_13_have_more_than_one_photo": true,
+      "note": "This covers 13 entries in the shared lodging data asset, not every HTML route or every image HTTP response. /hospedaje/estudio-1-1/ has no STAYS id or photo refs in its HTML/source; original images still unavailable."
+    }
   },
   "counts": {
     "route_denominator_verified": false,
