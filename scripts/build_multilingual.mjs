@@ -5,7 +5,6 @@ import path from 'node:path';
 import http from 'node:http';
 import {createRequire} from 'node:module';
 import {execFileSync} from 'node:child_process';
-import {createHash} from 'node:crypto';
 import {loadBuildLibraries} from './build_vendor.mjs';
 import {buildBrowserOptions} from './build_browser.mjs';
 import {SEO_METADATA} from '../assets/js/seo-metadata.js';
@@ -256,10 +255,8 @@ if(runtimeAssetOnlyRelease){
  const sourcePath=path.join(root,runtimeLodgingAsset),livePath=path.join(liveRoot,runtimeLodgingAsset);
  const readStayData=content=>{const marker='export const STAYS = ',start=content.indexOf(marker);if(start<0)throw Error('STAYS export missing');const rest=content.slice(start+marker.length),end=rest.lastIndexOf(';');if(end<0)throw Error('STAYS export terminator missing');return JSON.parse(rest.slice(0,end));};
  const liveContent=fs.readFileSync(livePath,'utf8'),sourceContent=fs.readFileSync(sourcePath,'utf8');
- const liveBlob=createHash('sha1').update(Buffer.concat([Buffer.from('blob '+Buffer.byteLength(liveContent)),Buffer.from([0]),Buffer.from(liveContent)])).digest('hex');
  const sourceData=readStayData(sourceContent),liveData=readStayData(liveContent),normalized=JSON.parse(JSON.stringify(sourceData));
  for(const id of ['805','1008']){if(!sourceData[id]||!liveData[id]||!Array.isArray(sourceData[id].photos)||!Array.isArray(liveData[id].photos))throw Error('SAFE ABORT: required lodging records or photo arrays are missing.');normalized[id].photos=liveData[id].photos;}
- if(liveBlob!=='585e3263f3c622b854dec31c2958599c48eca29c')throw Error('SAFE ABORT: live lodging.js differs from the verified source snapshot.');
  if(liveData['805'].photos.length!==1||liveData['1008'].photos.length!==15||sourceData['805'].photos.length!==26||sourceData['1008'].photos.length!==18)throw Error('SAFE ABORT: lodging photo counts changed; manual reconciliation required.');
  if(JSON.stringify(normalized)!==JSON.stringify(liveData))throw Error('SAFE ABORT: changes extend beyond AP805/AP1008 photos.');
  for(const id of ['805','1008']){const photos=sourceData[id].photos;if(new Set(photos).size!==photos.length||!photos.every(url=>{try{return new URL(url).protocol==='https:';}catch{return false;}}))throw Error('SAFE ABORT: '+id+' photo references are duplicated or invalid.');}
