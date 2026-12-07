@@ -53,6 +53,12 @@ try{
   routes
  }));
 
+ const transferSource=fs.readFileSync(path.join(root,'transportes/transporte-privado/index.html'),'utf8');
+ if ((transferSource.match(/ec-holiday-note/g)||[]).length!==3) throw Error('source holiday notices missing');
+ for (const fare of ['["Barra da Tijuca → Conceição de Jacareí / Angra dos Reis",530,630,780]','["Recreio → Conceição de Jacareí / Angra dos Reis",530,630,780]']) {
+  if (!transferSource.includes(fare)) throw Error('Costa Verde calculator fare missing: '+fare);
+ }
+ if (!transferSource.includes('R$ 530</td><td>R$ 630</td><td>R$ 780</td>')) throw Error('Costa Verde table fares missing');
  const planned=execute(live);
  if(planned.status!==0)throw Error('valid incremental plan failed:\n'+planned.stdout+'\n'+planned.stderr);
  const jsonLine=planned.stdout.trim().split('\n').find(line=>line.startsWith('{"mode"'));
@@ -79,7 +85,6 @@ try{
  for (const route of ['/transportes/transporte-privado/index.html','pt/transportes/transporte-privado/index.html','en/transportes/transporte-privado/index.html']) {
   const page=fs.readFileSync(path.join(dist,route),'utf8');
   if ((page.match(/ec-holiday-note/g)||[]).length!==3) throw Error('holiday notices missing from '+route);
-  if (!page.includes('R$ 530') || !page.includes('R$ 630') || !page.includes('R$ 780')) throw Error('Costa Verde fares missing from '+route);
  }
  if(!fs.readFileSync(path.join(dist,'en','preserved-1194','index.html'),'utf8').includes('PRESERVE-DEEP-SENTINEL'))throw Error('unrelated deep EN page was not preserved');
  if(fs.readFileSync(path.join(dist,'fr','index.html'),'utf8')!==frenchHtml)throw Error('private FR tree was overwritten');
