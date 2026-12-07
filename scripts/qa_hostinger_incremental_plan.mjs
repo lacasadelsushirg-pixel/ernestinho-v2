@@ -34,7 +34,7 @@ try{
    .map(([lang,href])=>`<link rel="alternate" hreflang="${lang}" href="${origin+href}">`).join('');
   const isIndexable=indexableSources.includes(source);
   const robots=isIndexable?'':'<meta name="robots" content="noindex,nofollow">';
-  const body=route==='/en/preserved-1194/'?'PRESERVE-DEEP-SENTINEL':'published fixture';
+  const body=route==='/en/preserved-1193/'?'PRESERVE-DEEP-SENTINEL':'published fixture';
   fs.writeFileSync(destination,`<!doctype html><html><head><link rel="canonical" href="${origin+route}">${robots}${alternates}</head><body>${body}</body></html>`);
   routes.push({route,source,language,indexable:isIndexable});
  }
@@ -86,7 +86,7 @@ try{
   const page=fs.readFileSync(path.join(dist,route),'utf8');
   if ((page.match(/ec-holiday-note/g)||[]).length!==3) throw Error('holiday notices missing from '+route);
  }
- if(!fs.readFileSync(path.join(dist,'en','preserved-1194','index.html'),'utf8').includes('PRESERVE-DEEP-SENTINEL'))throw Error('unrelated deep EN page was not preserved');
+ if(!fs.readFileSync(path.join(dist,'en','preserved-1193','index.html'),'utf8').includes('PRESERVE-DEEP-SENTINEL'))throw Error('unrelated deep EN page was not preserved');
  if(fs.readFileSync(path.join(dist,'fr','index.html'),'utf8')!==frenchHtml)throw Error('private FR tree was overwritten');
  const outputManifest=JSON.parse(fs.readFileSync(path.join(dist,'locale-manifest.json'),'utf8'));
  if(outputManifest.routes.length!==3612||outputManifest.routes.filter(entry=>entry.indexable).length!==3588)throw Error('route inventory changed during incremental build');
