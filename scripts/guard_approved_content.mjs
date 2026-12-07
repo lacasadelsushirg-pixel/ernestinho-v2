@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const APPROVED_BLOBS = Object.freeze({
-  "docs/FROZEN_PAGES_20260930.json": "30b57d0ff39aa1dde138aeff75cd688a4f48da1a",
+  "docs/FROZEN_PAGES_20260930.json": "357ee935f9db22f12253f28a20a64d893169a544",
 // Owner-authorized, path-scoped baseline approval (16 Nov 2026): see docs/HOME_LANGUAGE_RELEASE_20261116.md.
 // Exact scope: French desktop/mobile selector, FR route to /fr/, and Home locale content. Follow-up scope (16 Nov 2026): recognize FR in the locale router/i18n, add the complete FR Home dictionary, and retain all manual phrase-dictionary entries; see docs/HOME_LANGUAGE_RELEASE_20261116.md.
   "assets/js/site.js": "53f19888370724acb43ab1ac24029462b1d1a345",
@@ -27,12 +27,16 @@ const MANIFEST_PATH = 'docs/FROZEN_PAGES_20260930.json';
 const PUBLISHED_SNAPSHOT_PATH = 'docs/PUBLISHED_PROTECTION_SNAPSHOT_20261109.json';
 const PUBLISHED_SNAPSHOT_BLOB = 'fe9d73bb386c482afe10c05f59c7591309f19268';
 const APPROVED_PAGE_COUNT = 586;
+// Owner-authorized, path-scoped fare correction (7 Dec 2026): current production fares and holiday-only surcharge.
+// Exact page scope: /transportes/transporte-privado/ in ES, PT and EN; source page only.
+// Production files were updated individually to preserve all other live content and the AP805 release.
 // Owner-requested, path-scoped correction (13 Nov 2026): restore visuals and all
 // eight map pins on /quiero/ only. The immutable published snapshot and all 585
 // other protected HTML baselines remain unchanged. Owner-authorized 19 Nov 2026:\n// only two image src references on /quiero/ were changed (Carnaval and Mosteiro).\n// Preserve 10 img tags and the interactive map; all other approved baselines unchanged.\n// Any future edits require
 // a new explicit owner authorization and a new reviewed exact-blob pin.
 const OWNER_AUTHORIZED_ROUTE_BLOBS = Object.freeze({
-  "quiero/index.html": "77aee41730354b4a6031585d39966a4d1d2d4803"
+  "quiero/index.html": "77aee41730354b4a6031585d39966a4d1d2d4803",
+  "transportes/transporte-privado/index.html": "75231b246a8321eed8ac68fdf8765f83cf561744"
 });
 
 function gitBlobHash(bytes) {

@@ -20,8 +20,8 @@ const execute=(liveRoot,args=['--plan-only'])=>spawnSync(process.execPath,['scri
 const localize=(source,language)=>language==='ES'?source:`/${language.toLowerCase()}${source}`;
 
 try{
- const indexableSources=['/'];
- for(let index=0;index<1195;index++)indexableSources.push(`/preserved-${index}/`);
+ const indexableSources=['/','/transportes/transporte-privado/'];
+ for(let index=0;index<1194;index++)indexableSources.push(`/preserved-${index}/`);
  const nonIndexableSources=['/quiero/',...Array.from({length:7},(_,index)=>`/private-fixture-${index}/`)];
  const sources=[...indexableSources,...nonIndexableSources];
  const routes=[];
@@ -34,7 +34,7 @@ try{
    .map(([lang,href])=>`<link rel="alternate" hreflang="${lang}" href="${origin+href}">`).join('');
   const isIndexable=indexableSources.includes(source);
   const robots=isIndexable?'':'<meta name="robots" content="noindex,nofollow">';
-  const body=route==='/en/preserved-1194/'?'PRESERVE-DEEP-SENTINEL':'published fixture';
+  const body=route==='/en/preserved-1193/'?'PRESERVE-DEEP-SENTINEL':'published fixture';
   fs.writeFileSync(destination,`<!doctype html><html><head><link rel="canonical" href="${origin+route}">${robots}${alternates}</head><body>${body}</body></html>`);
   routes.push({route,source,language,indexable:isIndexable});
  }
@@ -53,11 +53,21 @@ try{
   routes
  }));
 
+ const transferSource=fs.readFileSync(path.join(root,'transportes/transporte-privado/index.html'),'utf8');
+ if ((transferSource.match(/ec-holiday-note/g)||[]).length!==3) throw Error('source holiday notices missing');
+ if ((transferSource.match(/ec-transfer-season-alert/g)||[]).length<2) throw Error('source seasonal alert missing');
+ for (const id of ['ec-rate-pill','ec-rate-validity','ec-rate-source']) {
+  if (!transferSource.includes('id="'+id+'"')) throw Error('dynamic fare hook missing: '+id);
+ }
+ for (const fare of ['["Barra da Tijuca → Conceição de Jacareí / Angra dos Reis",530,630,780]','["Recreio → Conceição de Jacareí / Angra dos Reis",530,630,780]']) {
+  if (!transferSource.includes(fare)) throw Error('Costa Verde calculator fare missing: '+fare);
+ }
+ if (!transferSource.includes('R$ 530</td><td>R$ 630</td><td>R$ 780</td>')) throw Error('Costa Verde table fares missing');
  const planned=execute(live);
  if(planned.status!==0)throw Error('valid incremental plan failed:\n'+planned.stdout+'\n'+planned.stderr);
  const jsonLine=planned.stdout.trim().split('\n').find(line=>line.startsWith('{"mode"'));
  const plan=JSON.parse(jsonLine||'null');
- if(plan?.mode!=='incremental'||JSON.stringify(plan.selectedRoutes)!=='["/","/quiero/"]'||JSON.stringify(plan.targets)!=='["/","/pt/","/en/","/quiero/","/pt/quiero/","/en/quiero/"]'){
+ if(plan?.mode!=='incremental'||JSON.stringify(plan.selectedRoutes)!=='["/","/quiero/","/transportes/transporte-privado/"]'||JSON.stringify(plan.targets)!=='["/","/pt/","/en/","/quiero/","/pt/quiero/","/en/quiero/","/transportes/transporte-privado/","/pt/transportes/transporte-privado/","/en/transportes/transporte-privado/"]'){
   throw Error('unexpected incremental plan: '+jsonLine);
  }
 
@@ -74,9 +84,17 @@ try{
 
  const built=execute(live,[]);
  if(built.status!==0)throw Error('full-tree incremental QA failed:\n'+built.stdout+'\n'+built.stderr);
- if(!built.stdout.includes('Build mode: incremental; rendering 6 of 3612 locale pages'))throw Error('incremental build did not render exactly 6/3612 pages');
+ if(!built.stdout.includes('Build mode: incremental; rendering 9 of 3612 locale pages'))throw Error('incremental build did not render exactly 9/3612 pages');
  if(!built.stdout.includes('Seeded 3613 published routes from public_html'))throw Error('published tree was not seeded before rendering');
- if(!fs.readFileSync(path.join(dist,'en','preserved-1194','index.html'),'utf8').includes('PRESERVE-DEEP-SENTINEL'))throw Error('unrelated deep EN page was not preserved');
+ for (const route of ['/transportes/transporte-privado/index.html','pt/transportes/transporte-privado/index.html','en/transportes/transporte-privado/index.html']) {
+  const page=fs.readFileSync(path.join(dist,route),'utf8');
+  if ((page.match(/ec-holiday-note/g)||[]).length!==3) throw Error('holiday notices missing from '+route);
+  if ((page.match(/ec-transfer-season-alert/g)||[]).length<2) throw Error('seasonal alert missing from '+route);
+  for (const id of ['ec-rate-pill','ec-rate-validity','ec-rate-source']) {
+   if (!page.includes('id="'+id+'"')) throw Error('dynamic fare hook missing from '+route+': '+id);
+  }
+ }
+ if(!fs.readFileSync(path.join(dist,'en','preserved-1193','index.html'),'utf8').includes('PRESERVE-DEEP-SENTINEL'))throw Error('unrelated deep EN page was not preserved');
  if(fs.readFileSync(path.join(dist,'fr','index.html'),'utf8')!==frenchHtml)throw Error('private FR tree was overwritten');
  const outputManifest=JSON.parse(fs.readFileSync(path.join(dist,'locale-manifest.json'),'utf8'));
  if(outputManifest.routes.length!==3612||outputManifest.routes.filter(entry=>entry.indexable).length!==3588)throw Error('route inventory changed during incremental build');
@@ -85,7 +103,7 @@ try{
  const sitemap=fs.readFileSync(path.join(dist,'sitemap.xml'),'utf8');
  if((sitemap.match(/<url>/g)||[]).length!==3588||sitemap.includes('<loc>'+origin+'/fr/</loc>'))throw Error('public sitemap changed its 3588-route/FR-private contract');
 
- console.log('HOSTINGER INCREMENTAL QA PASS: 6/3612 rendered; 3613 published input documents incl legacy FR, 3612 output manifest routes, 3588 indexable routes, deep EN page, private FR tree and sitemap preserved; missing manifest aborts before dist changes.');
+ console.log('HOSTINGER INCREMENTAL QA PASS: 9/3612 rendered; 3613 published input documents incl legacy FR, 3612 output manifest routes, 3588 indexable routes, deep EN page, private FR tree and sitemap preserved; missing manifest aborts before dist changes.');
 }finally{
  fs.rmSync(sandbox,{recursive:true,force:true});
 }
