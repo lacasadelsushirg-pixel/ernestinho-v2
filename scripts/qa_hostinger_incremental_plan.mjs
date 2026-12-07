@@ -55,6 +55,10 @@ try{
 
  const transferSource=fs.readFileSync(path.join(root,'transportes/transporte-privado/index.html'),'utf8');
  if ((transferSource.match(/ec-holiday-note/g)||[]).length!==3) throw Error('source holiday notices missing');
+ if ((transferSource.match(/ec-transfer-season-alert/g)||[]).length<2) throw Error('source seasonal alert missing');
+ for (const id of ['ec-rate-pill','ec-rate-validity','ec-rate-source']) {
+  if (!transferSource.includes('id="'+id+'"')) throw Error('dynamic fare hook missing: '+id);
+ }
  for (const fare of ['["Barra da Tijuca → Conceição de Jacareí / Angra dos Reis",530,630,780]','["Recreio → Conceição de Jacareí / Angra dos Reis",530,630,780]']) {
   if (!transferSource.includes(fare)) throw Error('Costa Verde calculator fare missing: '+fare);
  }
@@ -80,11 +84,15 @@ try{
 
  const built=execute(live,[]);
  if(built.status!==0)throw Error('full-tree incremental QA failed:\n'+built.stdout+'\n'+built.stderr);
- if(!built.stdout.includes('Build mode: incremental; rendering 9 of 3612 locale pages'))throw Error('incremental build did not render exactly 6/3612 pages');
+ if(!built.stdout.includes('Build mode: incremental; rendering 9 of 3612 locale pages'))throw Error('incremental build did not render exactly 9/3612 pages');
  if(!built.stdout.includes('Seeded 3613 published routes from public_html'))throw Error('published tree was not seeded before rendering');
  for (const route of ['/transportes/transporte-privado/index.html','pt/transportes/transporte-privado/index.html','en/transportes/transporte-privado/index.html']) {
   const page=fs.readFileSync(path.join(dist,route),'utf8');
   if ((page.match(/ec-holiday-note/g)||[]).length!==3) throw Error('holiday notices missing from '+route);
+  if ((page.match(/ec-transfer-season-alert/g)||[]).length<2) throw Error('seasonal alert missing from '+route);
+  for (const id of ['ec-rate-pill','ec-rate-validity','ec-rate-source']) {
+   if (!page.includes('id="'+id+'"')) throw Error('dynamic fare hook missing from '+route+': '+id);
+  }
  }
  if(!fs.readFileSync(path.join(dist,'en','preserved-1193','index.html'),'utf8').includes('PRESERVE-DEEP-SENTINEL'))throw Error('unrelated deep EN page was not preserved');
  if(fs.readFileSync(path.join(dist,'fr','index.html'),'utf8')!==frenchHtml)throw Error('private FR tree was overwritten');
