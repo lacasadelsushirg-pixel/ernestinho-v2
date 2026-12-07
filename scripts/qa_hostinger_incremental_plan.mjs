@@ -20,8 +20,8 @@ const execute=(liveRoot,args=['--plan-only'])=>spawnSync(process.execPath,['scri
 const localize=(source,language)=>language==='ES'?source:`/${language.toLowerCase()}${source}`;
 
 try{
- const indexableSources=['/'];
- for(let index=0;index<1195;index++)indexableSources.push(`/preserved-${index}/`);
+ const indexableSources=['/','/transportes/transporte-privado/'];
+ for(let index=0;index<1194;index++)indexableSources.push(`/preserved-${index}/`);
  const nonIndexableSources=['/quiero/',...Array.from({length:7},(_,index)=>`/private-fixture-${index}/`)];
  const sources=[...indexableSources,...nonIndexableSources];
  const routes=[];
@@ -57,7 +57,7 @@ try{
  if(planned.status!==0)throw Error('valid incremental plan failed:\n'+planned.stdout+'\n'+planned.stderr);
  const jsonLine=planned.stdout.trim().split('\n').find(line=>line.startsWith('{"mode"'));
  const plan=JSON.parse(jsonLine||'null');
- if(plan?.mode!=='incremental'||JSON.stringify(plan.selectedRoutes)!=='["/","/quiero/"]'||JSON.stringify(plan.targets)!=='["/","/pt/","/en/","/quiero/","/pt/quiero/","/en/quiero/"]'){
+ if(plan?.mode!=='incremental'||JSON.stringify(plan.selectedRoutes)!=='["/","/quiero/","/transportes/transporte-privado/"]'||JSON.stringify(plan.targets)!=='["/","/pt/","/en/","/quiero/","/pt/quiero/","/en/quiero/","/transportes/transporte-privado/","/pt/transportes/transporte-privado/","/en/transportes/transporte-privado/"]'){
   throw Error('unexpected incremental plan: '+jsonLine);
  }
 
@@ -74,8 +74,13 @@ try{
 
  const built=execute(live,[]);
  if(built.status!==0)throw Error('full-tree incremental QA failed:\n'+built.stdout+'\n'+built.stderr);
- if(!built.stdout.includes('Build mode: incremental; rendering 6 of 3612 locale pages'))throw Error('incremental build did not render exactly 6/3612 pages');
+ if(!built.stdout.includes('Build mode: incremental; rendering 9 of 3612 locale pages'))throw Error('incremental build did not render exactly 6/3612 pages');
  if(!built.stdout.includes('Seeded 3613 published routes from public_html'))throw Error('published tree was not seeded before rendering');
+ for (const route of ['/transportes/transporte-privado/index.html','pt/transportes/transporte-privado/index.html','en/transportes/transporte-privado/index.html']) {
+  const page=fs.readFileSync(path.join(dist,route),'utf8');
+  if ((page.match(/ec-holiday-note/g)||[]).length!==3) throw Error('holiday notices missing from '+route);
+  if (!page.includes('Conceição de Jacareí / Angra dos Reis') || !page.includes('530,630,780')) throw Error('Costa Verde fare source missing from '+route);
+ }
  if(!fs.readFileSync(path.join(dist,'en','preserved-1194','index.html'),'utf8').includes('PRESERVE-DEEP-SENTINEL'))throw Error('unrelated deep EN page was not preserved');
  if(fs.readFileSync(path.join(dist,'fr','index.html'),'utf8')!==frenchHtml)throw Error('private FR tree was overwritten');
  const outputManifest=JSON.parse(fs.readFileSync(path.join(dist,'locale-manifest.json'),'utf8'));
@@ -85,7 +90,7 @@ try{
  const sitemap=fs.readFileSync(path.join(dist,'sitemap.xml'),'utf8');
  if((sitemap.match(/<url>/g)||[]).length!==3588||sitemap.includes('<loc>'+origin+'/fr/</loc>'))throw Error('public sitemap changed its 3588-route/FR-private contract');
 
- console.log('HOSTINGER INCREMENTAL QA PASS: 6/3612 rendered; 3613 published input documents incl legacy FR, 3612 output manifest routes, 3588 indexable routes, deep EN page, private FR tree and sitemap preserved; missing manifest aborts before dist changes.');
+ console.log('HOSTINGER INCREMENTAL QA PASS: 9/3612 rendered; 3613 published input documents incl legacy FR, 3612 output manifest routes, 3588 indexable routes, deep EN page, private FR tree and sitemap preserved; missing manifest aborts before dist changes.');
 }finally{
  fs.rmSync(sandbox,{recursive:true,force:true});
 }
