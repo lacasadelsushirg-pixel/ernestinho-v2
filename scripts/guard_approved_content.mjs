@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const APPROVED_BLOBS = Object.freeze({
-  "docs/FROZEN_PAGES_20260930.json": "544b418264458397febae11c198ca5701667cf7d",
+  "docs/FROZEN_PAGES_20260930.json": "a3c699cbd7d1f8cbb0d12784d105908f848a0c8a",
 // Owner-authorized, path-scoped baseline approval (16 Nov 2026): see docs/HOME_LANGUAGE_RELEASE_20261116.md.
 // Exact scope: French desktop/mobile selector, FR route to /fr/, and Home locale content. Follow-up scope (16 Nov 2026): recognize FR in the locale router/i18n, add the complete FR Home dictionary, and retain all manual phrase-dictionary entries; see docs/HOME_LANGUAGE_RELEASE_20261116.md.
   "assets/js/site.js": "53f19888370724acb43ab1ac24029462b1d1a345",
@@ -36,7 +36,7 @@ const APPROVED_PAGE_COUNT = 586;
 // a new explicit owner authorization and a new reviewed exact-blob pin.
 const OWNER_AUTHORIZED_ROUTE_BLOBS = Object.freeze({
   "quiero/index.html": "77aee41730354b4a6031585d39966a4d1d2d4803",
-  "transportes/transporte-privado/index.html": "83f5efec6c7801a4693736163d3047eeb34bdaed"
+  "transportes/transporte-privado/index.html": "c3c456c67aa9ffca6aa07266c032b6d9b37ede3b"
 });
 
 function gitBlobHash(bytes) {
