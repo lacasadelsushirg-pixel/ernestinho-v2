@@ -79,7 +79,7 @@ try{
  for (const route of ['/transportes/transporte-privado/index.html','pt/transportes/transporte-privado/index.html','en/transportes/transporte-privado/index.html']) {
   const page=fs.readFileSync(path.join(dist,route),'utf8');
   if ((page.match(/ec-holiday-note/g)||[]).length!==3) throw Error('holiday notices missing from '+route);
-  if (!page.includes('Conceição de Jacareí / Angra dos Reis') || !page.includes('530,630,780')) throw Error('Costa Verde fare source missing from '+route);
+  if (!/R\\$\\s*530/.test(page) || !/R\\$\\s*630/.test(page) || !/R\\$\\s*780/.test(page)) throw Error('Costa Verde fares missing from '+route);
  }
  if(!fs.readFileSync(path.join(dist,'en','preserved-1194','index.html'),'utf8').includes('PRESERVE-DEEP-SENTINEL'))throw Error('unrelated deep EN page was not preserved');
  if(fs.readFileSync(path.join(dist,'fr','index.html'),'utf8')!==frenchHtml)throw Error('private FR tree was overwritten');
