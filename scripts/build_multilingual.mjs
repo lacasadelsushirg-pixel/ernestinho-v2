@@ -402,8 +402,8 @@ async function worker(){
    },target.language);
    const value=await page.evaluate(({origin,route,indexable,allRoutes,originalLanguageBar,seoCopy,standaloneTranslations,frenchHomeIndexable})=>{
     const language=document.documentElement.lang;
-    if(standaloneTranslations&&/^\/experiencias\/pedra-(?:telegrafo|gavea|bonita)\/$/.test(route.replace(/^\/(?:pt|en)(?=\/|$)/,''))){
-     const selected=language==='pt-BR'?'PT':language==='en'?'EN':'ES';
+    if(standaloneTranslations&&/^\/experiencias\/(?:rocinha|pedra-(?:telegrafo|gavea|bonita))\/$/.test(route.replace(/^\/(?:pt|en|fr)(?=\/|$)/,''))){
+     const selected=language==='pt-BR'?'PT':language==='en'?'EN':language==='fr'?'FR':'ES';
      if(selected!=='ES'){
       const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
       let node;while((node=walker.nextNode())){
