@@ -2,6 +2,24 @@ import ATTRACTION_SEO from './attraction-seo.js';
 // Controlled on-page plan: metadata only. Editorial HTML remains unchanged.
 import { routeParts } from './locale-routing.js';
 export const SEO_METADATA = {
+  "/experiencias/rocinha/": {
+    "ES": [
+      "Favela Rocinha | Ernestinho Carioca",
+      "Vive Rocinha con guía local: moto-taxi, Mirador Laboriaux, capoeira, callejones, miradores y la vida real de una de las comunidades más conocidas de Río."
+    ],
+    "PT": [
+      "Passeio pela favela da Rocinha | Ernestinho Carioca",
+      "Conheça a Rocinha com guia local: mototáxi, Mirante Laboriaux, capoeira, becos, mirantes e a vida real de uma das comunidades mais conhecidas do Rio."
+    ],
+    "EN": [
+      "Rocinha Favela Tour | Ernestinho Carioca",
+      "Explore Rocinha with a local guide: motorcycle taxi, Laboriaux viewpoint, capoeira, alleys, scenic viewpoints and daily life in one of Rio’s best-known communities."
+    ],
+    "FR": [
+      "Visite de la favela de Rocinha | Ernestinho Carioca",
+      "Découvrez Rocinha avec un guide local : moto-taxi, belvédère de Laboriaux, capoeira, ruelles, panoramas et vie quotidienne dans l’une des communautés les plus connues de Rio."
+    ]
+  },
   "/naturaleza/": {
     ES: ["Naturaleza en Río: miradores, parques y trilhas | Ernestinho Carioca", "Te acompaño por la naturaleza de Río: miradores, parques, trilhas, cascadas y el Parque Estadual da Pedra Branca, con consejos para planificar cada salida."],
     PT: ["Natureza no Rio: mirantes, parques e trilhas | Ernestinho Carioca", "Acompanho você pela natureza do Rio: mirantes, parques, trilhas, cachoeiras e o Parque Estadual da Pedra Branca, com dicas para planejar cada passeio."],
