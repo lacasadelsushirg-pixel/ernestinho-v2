@@ -1,5 +1,6 @@
 // Build all locale HTML with the existing renderers, never maintain three sources.
 import { verifyApprovedContent } from './guard_approved_content.mjs';
+import { assertFrenchPreviewIsolation, frenchPreviewTargets, emitFrenchPreview } from './french_preview.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
@@ -39,6 +40,7 @@ const pilot=process.argv.find(a=>a.startsWith('--routes='))?.slice(9).split(',')
 const manualUpdating=process.argv.includes('--update');
 const explicitFull=process.argv.includes('--full');
 const planOnly=process.argv.includes('--plan-only');
+const frenchPreview=process.argv.includes('--french-preview');
 let runtimeAssetOnlyRelease=false;
 let runtimeLodgingCacheRelease=false;
 let runtimeLodgingBaseCommit=null;
@@ -49,6 +51,7 @@ const runtimeLodgingCacheVersion='20261206-ap805-26';
 if(manualUpdating&&!pilot)throw Error('--update requires --routes');
 const liveRoot=path.resolve(process.env.EC_LIVE_ROOT||path.join(root,'../../../public_html'));
 const liveManifestPath=path.join(liveRoot,'locale-manifest.json');
+if(frenchPreview)assertFrenchPreviewIsolation({root,out,liveRoot,explicitOutput:!!process.env.EC_DIST_ROOT,explicitFull,pilot,manualUpdating});
 let liveManifest=null;
 if(!manualUpdating&&!explicitFull){
  try{
@@ -180,13 +183,14 @@ const previous=manualUpdating?JSON.parse(fs.readFileSync(path.join(out,'locale-m
 // Automatic incremental releases inherit the live FR tree and its current
 // indexability exactly. A source-side FR candidate must never become public as
 // a side effect of an unrelated PT/EN build.
-const frenchHomeIndexable=!useLiveIncremental&&sourceFrenchHomeIndexable;
+const frenchHomeIndexable=!frenchPreview&&!useLiveIncremental&&sourceFrenchHomeIndexable;
 const selectedRoutes=pilot?new Set(pilot):useLiveIncremental?incrementalRoutes:null;
 const targets=files.filter(f=>!selectedRoutes||selectedRoutes.has(routeFor(f))).flatMap(f=>['ES','PT','EN'].map(language=>({file:f,route:routeFor(f),language})));
-console.log('Build mode: '+(useLiveIncremental?'incremental':'full')+'; rendering '+targets.length+' of '+(files.length*3)+' locale pages; source '+currentCommit);
+if(frenchPreview)targets.push(...frenchPreviewTargets({files,routeFor,root,selectedRoutes,indexableRoutes}));
+console.log('Build mode: '+(frenchPreview?'isolated French preview':useLiveIncremental?'incremental':'full')+'; rendering '+targets.length+' locale targets; source '+currentCommit);
 if(selectedRoutes)console.log('Selected source routes ('+selectedRoutes.size+'): '+[...selectedRoutes].sort().join(', '));
 if(planOnly){
- console.log(JSON.stringify({mode:useLiveIncremental?'incremental':'full',selectedRoutes:[...(selectedRoutes||[])].sort(),targets:targets.map(target=>prefix(target.route,target.language))}));
+ console.log(JSON.stringify({mode:frenchPreview?'french-preview':useLiveIncremental?'incremental':'full',selectedRoutes:[...(selectedRoutes||[])].sort(),targets:targets.map(target=>prefix(target.route,target.language))}));
  process.exit(0);
 }
 // A legacy page shipped two plain-text meta declarations inside <head> without
@@ -256,7 +260,7 @@ function copy(dir,dest){for(const e of fs.readdirSync(dir,{withFileTypes:true}))
  if(useLiveIncremental&&dir===root&&e.name==='fr')continue;
  if(ignore.has(e.name)||e.name.startsWith('.')||['package.json','package-lock.json','AGENTS.md','README.md','vercel.json','sitemap.xml'].includes(e.name))continue;
  const from=path.join(dir,e.name),to=path.join(dest,e.name);
- if(e.isDirectory()){fs.mkdirSync(to,{recursive:true});copy(from,to);}else if(!e.name.endsWith('.html')||isGoogleVerification(from)||path.relative(root,from).split(path.sep)[0]==='fr')fs.copyFileSync(from,to);
+ if(e.isDirectory()){fs.mkdirSync(to,{recursive:true});copy(from,to);}else if(!e.name.endsWith('.html')||isGoogleVerification(from)||(!frenchPreview&&path.relative(root,from).split(path.sep)[0]==='fr'))fs.copyFileSync(from,to);
 }}
 if(runtimeAssetOnlyRelease){
  if(!useLiveIncremental||targets.length!==0||runtimeLodgingBaseCommit!==runtimeLodgingExpectedBase)throw Error('SAFE ABORT: lodging photo asset-only mode lost its incremental zero-route preconditions.');
@@ -338,6 +342,11 @@ async function worker(){
  while(next<targets.length){
  const target=targets[next++],route=prefix(target.route,target.language);
   try{
+   if(target.language==='FR'){
+    if(!frenchPreview)throw Error('FR candidate is not authorized outside isolated preview');
+    manifest.push(emitFrenchPreview({root,out,source:target.route,candidate:target.frenchCandidate,origin}));
+    continue;
+   }
    if (regionalRouteSet.has(target.route)) {
     const destination = path.join(out, route.slice(1), 'index.html');
     fs.mkdirSync(path.dirname(destination), { recursive: true });
@@ -532,7 +541,7 @@ if(useLiveIncremental&&manifest.some(row=>row.route==='/fr/')){
 }
 
 manifest.sort((a,b)=>a.route.localeCompare(b.route));
-const isPilot=previous?previous.pilot:!!pilot;
+const isPilot=frenchPreview||(previous?previous.pilot:!!pilot);
 const outputManifest=path.join(out,'locale-manifest.json');
 fs.writeFileSync(outputManifest,JSON.stringify({sourceDocuments:files.length,indexablePerLanguage:indexableRoutes.size,generated:manifest.length,pilot:isPilot,sourceCommit:currentCommit,routes:manifest},null,2));
 if(!isPilot&&!runtimeAssetOnlyRelease)execFileSync('python3',[path.join(root,'scripts/build_sitemap.py'),'--root',out,'--manifest',outputManifest],{stdio:'inherit'});
