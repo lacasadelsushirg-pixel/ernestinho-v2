@@ -17,20 +17,46 @@ register_namespace("", "http://www.sitemaps.org/schemas/sitemap/0.9")
 arguments = argparse.ArgumentParser()
 arguments.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1])
 arguments.add_argument('--manifest', type=Path, help='Require exactly the indexable routes from a completed locale build.')
+arguments.add_argument('--require-four-locales', action='store_true', help='Reject any indexable source missing a French counterpart.')
 args = arguments.parse_args()
 root = args.root.resolve()
+LANG_PREFIX = {'es': '', 'pt-BR': '/pt', 'en': '/en', 'fr': '/fr'}
+def locale_route(route):
+    for language, prefix in LANG_PREFIX.items():
+        if prefix and route.startswith(prefix + '/'):
+            return language, route[len(prefix):]
+    return 'es', route
+
 expected_routes = None
+expected_alternates = {}
+if args.require_four_locales and not args.manifest:
+    raise SystemExit('--require-four-locales requires --manifest')
 if args.manifest:
     manifest = json.loads(args.manifest.read_text(encoding='utf-8'))
     if manifest.get('pilot'):
         raise SystemExit('Cannot generate the public sitemap from a pilot build')
-    expected_routes = {item['route'] for item in manifest['routes'] if item['indexable']}
-    extra_language_routes = sum(
-        1 for item in manifest['routes']
-        if item.get('indexable') and str(item.get('language', '')).lower() not in ('es', 'pt', 'en')
-    )
-    if len(expected_routes) != manifest['indexablePerLanguage'] * 3 + extra_language_routes:
-        raise SystemExit('Indexable route count disagrees with the locale manifest')
+    indexed = [item for item in manifest['routes'] if item.get('indexable')]
+    expected_routes = {item['route'] for item in indexed}
+    if len(expected_routes) != len(indexed):
+        raise SystemExit('Duplicate indexable routes in locale manifest')
+    groups = {}
+    language_alias = {'es':'es','pt':'pt-BR','pt-br':'pt-BR','en':'en','fr':'fr'}
+    for item in indexed:
+        route = item['route']
+        language, source = locale_route(route)
+        if language_alias.get(str(item.get('language','')).lower()) != language:
+            raise SystemExit(f'Locale route/language mismatch: {route}')
+        groups.setdefault(source, {})[language] = route
+    required = {'es','pt-BR','en'} | ({'fr'} if args.require_four_locales else set())
+    if len(groups) != manifest['indexablePerLanguage']:
+        raise SystemExit('Source route count disagrees with the locale manifest')
+    for source, group in groups.items():
+        if not required.issubset(group):
+            raise SystemExit(f'Incomplete locale group: {source}: missing {sorted(required-set(group))}')
+        alternates = {language:origin+route for language,route in group.items()}
+        alternates['x-default'] = origin + source
+        for route in group.values():
+            expected_alternates[route] = alternates
 emitted = set()
 urlset = Element("{http://www.sitemaps.org/schemas/sitemap/0.9}urlset")
 count = 0
@@ -71,11 +97,15 @@ for page in sorted(root.rglob("*.html")):
         continue
     metadata = Metadata()
     metadata.feed(page.read_text(encoding='utf-8'))
-    source_route = route[3:] if route.startswith(('/pt/', '/en/')) else route
+    _, source_route = locale_route(route)
     if metadata.excluded or (source_route.rstrip('/') or '/') in redirects:
         continue
     if metadata.canonical != origin + route:
         raise SystemExit(f"Canonical must match the sitemap URL: {relative}")
+    if expected_routes is not None:
+        actual = dict(metadata.alternates)
+        if len(actual) != len(metadata.alternates) or actual != expected_alternates[route]:
+            raise SystemExit(f'Incomplete, duplicate or nonreciprocal alternate set: {route}')
     url = SubElement(urlset, "{http://www.sitemaps.org/schemas/sitemap/0.9}url")
     SubElement(url, "{http://www.sitemaps.org/schemas/sitemap/0.9}loc").text = origin + route
     for language, href in metadata.alternates:
