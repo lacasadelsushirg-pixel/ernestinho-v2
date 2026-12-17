@@ -107,3 +107,9 @@ try{
 }finally{
  fs.rmSync(sandbox,{recursive:true,force:true});
 }
+
+// Exercise the previously untested four-locale preview alongside (never instead of) the protected incremental assertions.
+const fourLocaleQA=spawnSync(process.execPath,['scripts/qa_four_locale_preview.mjs'],{cwd:root,encoding:'utf8',maxBuffer:30*1024*1024,timeout:240000});
+if(fourLocaleQA.stdout)console.log(fourLocaleQA.stdout);
+if(fourLocaleQA.stderr)console.error(fourLocaleQA.stderr);
+if(fourLocaleQA.error||fourLocaleQA.status!==0)throw Error('Four-locale isolated QA failed: '+(fourLocaleQA.error||fourLocaleQA.status));
