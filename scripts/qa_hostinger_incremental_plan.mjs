@@ -119,3 +119,8 @@ if(fourLocaleQA.error||fourLocaleQA.status!==0)throw Error('Four-locale isolated
  if(localeRecoveryQA.stdout)console.log(localeRecoveryQA.stdout);
  if(localeRecoveryQA.stderr)console.error(localeRecoveryQA.stderr);
  if(localeRecoveryQA.error||localeRecoveryQA.status!==0)throw Error('Locale recovery plan unit tests failed: '+(localeRecoveryQA.error||localeRecoveryQA.status));
+
+ const memoryReconcileQA=spawnSync('python3',['scripts/test_reconcile_translation_memory.py'],{cwd:root,encoding:'utf8',timeout:30000});
+ if(memoryReconcileQA.stdout)console.log(memoryReconcileQA.stdout);
+ if(memoryReconcileQA.stderr)console.error(memoryReconcileQA.stderr);
+ if(memoryReconcileQA.error||memoryReconcileQA.status!==0)throw Error('Translation memory reconciliation unit tests failed: '+(memoryReconcileQA.error||memoryReconcileQA.status));

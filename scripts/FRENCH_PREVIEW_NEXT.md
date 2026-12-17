@@ -48,3 +48,22 @@ Read-only execution of exact planner code against live Hostinger tree; 10 sample
 - 4 Python unit tests pass (temporary fixture, no production file modifications); rebased complete generator source passed Node 24 syntax check. New exact-commit CI pending.
 - Times measure static triage only, NOT translation or build. No new translations certified, no new URLs published. Next: actual context-aware segment extraction and verified memory resolution; benchmark Apache-2.0 OPUS-MT es-fr in free standard GitHub runner and verify other pairs individually. Compare FR candidate layouts and dynamic assets against baseline, especially home/tours, then promote only QA-passed groups. Existing four-locale preview now passes prior CI; do not bypass guard.
 
+
+
+### Live HTTP and selective memory follow-up (2026-12-17)
+CI on 9e32148e2c8ae60ce1ba552a62c3a20a790659be: Protect approved content run 50112046788 and Petrópolis preview 50112046730 both SUCCESS. Prior run 50085558321 logs verified: 113/113 historical candidates with unchanged body/literal assets; 23 local HTML routes in isolated six-source preview (5 FR present, one FR missing isolated), browser smoke passed, live sentinel unchanged; 29 external requests not fetched, 13 local references absent from selected fixture; not full asset/translation verification.
+
+Hostinger HTTP GET on five groups (home, Full Day Río, private transfer, money guide, AP805) x ES/PT-BR/EN/FR: 19 HTTP 200 at exact expected URL and response bytes SHA-256 matched on-disk files, FR private transfer 404 as expected absent. All old, no new publication. No Google indexation claims.
+
+Added scripts/reconcile_translation_memory.py (no writes, reuse existing control registry, do not duplicate it; --emit-candidates is unapproved review data) and two fixture tests. Exact script executed with selected existing draft entries from work/translation-control-master/TRANSLATION_MEMORY.json via stdin, against current live Hostinger ES HTML. Seven missing-FR routes, 301 unique per-route candidate keys, 273 exact current text/attribute node matches, 9 conflicting keys isolated, 6 exact source SHA-256 matches. Route counts:
+- Adega da Velha 29/43 (9 conflicts; recorded source hash missing)
+- Oteque 37/47 (hash matches)
+- Coisas de Bamba 47/47 (hash matches; PR130 draft)
+- Iraja Redux 61/61 (hash matches)
+- Talho Capixaba Ipanema 42/42 (hash matches)
+- Plage Café 19/20 (hash matches)
+- Boa Praça Leblon 38/41 (hash matches)
+These are candidate-memory matches, NOT full page coverage or approved strings. Confirm context, shared UI and dynamic components before use. All 7 FR files absent; zero translated/pages published. Two memory regression tests pass (temporary fixture; conflict, source hash, scope and unchanged file). Added to existing CI, no new workflow or writer.
+  python3 scripts/reconcile_translation_memory.py --root /path/to/live-mirror --memory /path/to/control-checkout/docs/translation-control/TRANSLATION_MEMORY.json
+  python3 scripts/test_reconcile_translation_memory.py
+Next: use the six exact-source candidates, particularly 3 with all saved pairs matching, integrate into isolated DOM translation and verify remaining content; do not invent approval. Benchmark licensed local engine for new text. No deployment and no pricing changes from this research turn.
