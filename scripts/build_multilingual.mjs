@@ -189,7 +189,8 @@ const selectedRoutes=pilot?new Set(pilot):useLiveIncremental?incrementalRoutes:n
 const targets=files.filter(f=>!selectedRoutes||selectedRoutes.has(routeFor(f))).flatMap(f=>baseLocales.map(language=>({file:f,route:routeFor(f),language})));
 const frenchPlan=frenchPreview?buildFrenchPreviewPlan({files,routeFor,root,selectedRoutes,indexableRoutes,origin}):null;
 if(frenchPlan)targets.push(...frenchPlan.targets);
-console.log('Build mode: '+(frenchPreview?'isolated French preview':useLiveIncremental?'incremental':'full')+'; rendering '+targets.length+' locale targets; source '+currentCommit);
+const renderedScope=useLiveIncremental?targets.length+' of '+previous.routes.filter(row=>!/^\/fr(?:\/|$)/i.test(row.route)).length+' locale pages':targets.length+' locale targets';
+console.log('Build mode: '+(frenchPreview?'isolated French preview':useLiveIncremental?'incremental':'full')+'; rendering '+renderedScope+'; source '+currentCommit);
 if(selectedRoutes)console.log('Selected source routes ('+selectedRoutes.size+'): '+[...selectedRoutes].sort().join(', '));
 if(planOnly){
  console.log(JSON.stringify({mode:frenchPreview?'french-preview':useLiveIncremental?'incremental':'full',selectedRoutes:[...(selectedRoutes||[])].sort(),targets:targets.map(target=>target.outputRoute||prefix(target.route,target.language)),...(frenchPlan?{frenchReview:frenchPlan.review.map(({resources,sourceResources,...row})=>row),rejectedFrenchCandidates:frenchPlan.rejected}: {})}));
