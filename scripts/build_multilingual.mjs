@@ -1,6 +1,6 @@
 // Build all locale HTML with the existing renderers, never maintain three sources.
 import { verifyApprovedContent } from './guard_approved_content.mjs';
-import { assertFrenchPreviewIsolation, frenchPreviewTargets, emitFrenchPreview } from './french_preview.mjs';
+import { assertFrenchPreviewIsolation, buildFrenchPreviewPlan, emitFrenchPreview, LOCALES, localeRoute } from './french_preview.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
@@ -35,7 +35,8 @@ const indexable=f=>{const route=routeFor(f);if(regionalRouteSet.has(route))retur
 const indexableRoutes=new Set(files.filter(indexable).map(routeFor));
 const frenchHomeSource=path.join(root,'fr','index.html');
 const sourceFrenchHomeIndexable=fs.existsSync(frenchHomeSource)&&!/<meta\b[^>]*(?:http-equiv=["']refresh|name=["'](?:robots|googlebot)["'][^>]*content=["'][^"']*(?:noindex|none))/i.test(fs.readFileSync(frenchHomeSource,'utf8'));
-const prefix=(route,lang)=>lang==='ES'?route:'/'+lang.toLowerCase()+route;
+const prefix=localeRoute;
+const baseLocales=Object.keys(LOCALES).filter(locale=>locale!=='FR');
 const pilot=process.argv.find(a=>a.startsWith('--routes='))?.slice(9).split(',');
 const manualUpdating=process.argv.includes('--update');
 const explicitFull=process.argv.includes('--full');
@@ -185,12 +186,13 @@ const previous=manualUpdating?JSON.parse(fs.readFileSync(path.join(out,'locale-m
 // a side effect of an unrelated PT/EN build.
 const frenchHomeIndexable=!frenchPreview&&!useLiveIncremental&&sourceFrenchHomeIndexable;
 const selectedRoutes=pilot?new Set(pilot):useLiveIncremental?incrementalRoutes:null;
-const targets=files.filter(f=>!selectedRoutes||selectedRoutes.has(routeFor(f))).flatMap(f=>['ES','PT','EN'].map(language=>({file:f,route:routeFor(f),language})));
-if(frenchPreview)targets.push(...frenchPreviewTargets({files,routeFor,root,selectedRoutes,indexableRoutes}));
+const targets=files.filter(f=>!selectedRoutes||selectedRoutes.has(routeFor(f))).flatMap(f=>baseLocales.map(language=>({file:f,route:routeFor(f),language})));
+const frenchPlan=frenchPreview?buildFrenchPreviewPlan({files,routeFor,root,selectedRoutes,indexableRoutes,origin}):null;
+if(frenchPlan)targets.push(...frenchPlan.targets);
 console.log('Build mode: '+(frenchPreview?'isolated French preview':useLiveIncremental?'incremental':'full')+'; rendering '+targets.length+' locale targets; source '+currentCommit);
 if(selectedRoutes)console.log('Selected source routes ('+selectedRoutes.size+'): '+[...selectedRoutes].sort().join(', '));
 if(planOnly){
- console.log(JSON.stringify({mode:frenchPreview?'french-preview':useLiveIncremental?'incremental':'full',selectedRoutes:[...(selectedRoutes||[])].sort(),targets:targets.map(target=>prefix(target.route,target.language))}));
+ console.log(JSON.stringify({mode:frenchPreview?'french-preview':useLiveIncremental?'incremental':'full',selectedRoutes:[...(selectedRoutes||[])].sort(),targets:targets.map(target=>target.outputRoute||prefix(target.route,target.language)),...(frenchPlan?{frenchReview:frenchPlan.review.map(({resources,sourceResources,...row})=>row),rejectedFrenchCandidates:frenchPlan.rejected}: {})}));
  process.exit(0);
 }
 // A legacy page shipped two plain-text meta declarations inside <head> without
@@ -306,7 +308,7 @@ if(runtimeAssetOnlyRelease){
  }
  console.log('Verified AP805 cache refresh: 0 locale pages rendered; gallery module/data cache-busted; only 3 existing ES/PT/EN AP805 script URLs updated.');
 }else copy(root,out);
-for(const route of deletedSourceRoutes)for(const language of ['ES','PT','EN']){
+for(const route of deletedSourceRoutes)for(const language of baseLocales){
  const localized=prefix(route,language);
  const destination=path.join(out,localized.endsWith('/')?localized.slice(1)+'index.html':localized.slice(1));
  fs.rmSync(destination,{force:true});
@@ -340,11 +342,11 @@ async function worker(){
   });
  const page=await context.newPage();
  while(next<targets.length){
- const target=targets[next++],route=prefix(target.route,target.language);
+ const target=targets[next++],route=target.outputRoute||prefix(target.route,target.language);
   try{
    if(target.language==='FR'){
     if(!frenchPreview)throw Error('FR candidate is not authorized outside isolated preview');
-    manifest.push(emitFrenchPreview({root,out,source:target.route,candidate:target.frenchCandidate,origin}));
+    manifest.push(emitFrenchPreview({root,out,source:target.route,candidate:target.frenchCandidate,origin,candidateRoute:route,sourceFile:target.file}));
     continue;
    }
    if (regionalRouteSet.has(target.route)) {
@@ -544,6 +546,11 @@ manifest.sort((a,b)=>a.route.localeCompare(b.route));
 const isPilot=frenchPreview||(previous?previous.pilot:!!pilot);
 const outputManifest=path.join(out,'locale-manifest.json');
 fs.writeFileSync(outputManifest,JSON.stringify({sourceDocuments:files.length,indexablePerLanguage:indexableRoutes.size,generated:manifest.length,pilot:isPilot,sourceCommit:currentCommit,routes:manifest},null,2));
+if(frenchPlan){
+ const emitted=new Map(manifest.filter(row=>row.language==='FR'&&row.preview).map(row=>[row.source,row]));
+ const review=frenchPlan.review.map(row=>{const result=emitted.get(row.contentId);return {...row,qaStatus:result?'preview-emitted-not-reviewed':row.qaStatus};});
+ fs.writeFileSync(path.join(out,'french-review-inventory.json'),JSON.stringify({sourceCommit:currentCommit,preview:true,review,rejected:frenchPlan.rejected},null,2));
+}
 if(!isPilot&&!runtimeAssetOnlyRelease)execFileSync('python3',[path.join(root,'scripts/build_sitemap.py'),'--root',out,'--manifest',outputManifest],{stdio:'inherit'});
 if(runtimeAssetOnlyRelease)console.log('Preserved live sitemap unchanged; no locale routes were added or rendered.');
 console.log(runtimeAssetOnlyRelease?`Complete: asset-only release; ${targets.length} HTML rendered; ${manifest.length} manifest routes preserved.`:`Complete: ${manifest.length} generated HTML; ${indexableRoutes.size} indexable URLs per language.`);
