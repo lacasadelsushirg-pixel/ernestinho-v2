@@ -27,3 +27,24 @@ Local verification on retrieved exact work-branch files (722 files): node --chec
 Draft PR #132 runs existing protected-content workflow without deployment. Run 50073359032 passed immutable approved baseline and completed the actual incremental build, then failed the existing log-contract assertion in qa_hostinger_incremental_plan.mjs: expected 'Build mode: incremental; rendering 9 of 3612 locale pages'. Restored truthful incremental log using the actual prior base-locale route count (excludes legacy FR entry), without modifying the QA or gate; next CI must pass remaining assertions. Petrópolis preview QA run 50073359045 passed. No production changes.
 
 Follow-up: existing CI runs 50081895507 (Protect approved content) and 50081895440 (Petrópolis preview) both passed on 924c271c382494a35d7ad84d5f7e3228437b0637; the real incremental build passed all original assertions (9 of 3612 rendered, 3588 indexable, historic FR and unrelated EN preserved). Added separate four-locale preview CI test *after* every original incremental assertion, without changing existing checks or workflows. It runs all candidate tests, a six-source/four-locale isolated build (five available FR, one missing), compares exact body/resource hashes and verifies noindex, then intercepts browser requests to local preview assets. No external image-load claims and no deployment. Await new CI result.
+
+
+## 2026-12-17 — independent live recovery planner, no deploy
+
+The protected CI run 50085558321 and Petrópolis run 50085557945 both completed successfully on e4460bcaf. Preserved all candidate/guard updates from that HEAD. The live Hostinger shell is available for safe read-only tasks (Node 24, Python, Git). Verified actual manifest bff1c4272: 3612 routes, 3588 listed indexable rows (1196 in each base locale), root sitemap 3588 distinct locs, /fr/sitemap.xml 175 distinct locs. All 175 FR URLs match the current canonical content IDs and have files on disk; 1021 canonical FR files missing, no sitemap orphans/unlisted FR files found. That is 3763 sitemap-listed files, NOT new pages, verified HTTP responses or Google indexation. Historical FR release 07925858921569f9dc0e96e577315df18a144b3a root sitemap also lists 175. Reuse selectively.
+
+Added read-only scripts/plan_locale_recovery.py, optional --recovery-plan generator entry, and unit tests integrated after existing CI checks. The planner reconciles actual manifest + both sitemaps, groups by stable canonical path for this live baseline, checks file presence, prioritizes commercial pages, emits review/recovery batches, optionally hashes actual files and inspects HTML with stdlib parser; stable continuation cursor requires matching baseline commit. No files/guards changed by planner. Noncanonical historical FR slugs are handled by the existing historical pilot and must remain reviewed rather than inferred from the live planner. No certification or promotion.
+
+Examples:
+  python3 scripts/plan_locale_recovery.py --root /path/to/live-mirror --summary --sample
+  python3 scripts/plan_locale_recovery.py --root /path/to/live-mirror --summary --counts-only --inspect-batch review --batch-size 30
+  EC_LIVE_ROOT=/path/to/live-mirror node scripts/build_multilingual.mjs --recovery-plan --recovery-inspect=recovery --recovery-batch-size=30
+  EC_LIVE_ROOT=/path/to/live-mirror node scripts/build_multilingual.mjs --recovery-plan --recovery-inspect=recovery --recovery-batch-size=30 --recovery-after=/barrios/botafogo-urca/ --recovery-expected-commit=bff1c4272a6043616b9b3f6029769cda38d65223
+
+Read-only execution of exact planner code against live Hostinger tree; 10 sample groups / 38 files parsed / two FR missing. FR home 1829 body-node chars vs ES 3933; links 23 vs 62; resource refs 24 vs 54 (triage, not a proof of omission or asset loss, dynamic resources not fully measured).
+- Review batch: 30 FR-listed groups, 120 files, 90 hreflang warnings (three base locales lack reciprocal FR); no parser errors; 0.970 s; 882 ES long body node occurrences, 693 unique, 189 repeated.
+- Recovery batch: 30 FR-missing groups, 90 files, 30 missing FR, no parser errors; 0.806 s; 747 / 578 / 169.
+- Cursor test next FR-missing batch: 90 files, 30 missing FR; 0.847 s; 794 / 532 / 262. First /barrios/botafogo/, last /barrios/tijuca/.
+- 4 Python unit tests pass (temporary fixture, no production file modifications); rebased complete generator source passed Node 24 syntax check. New exact-commit CI pending.
+- Times measure static triage only, NOT translation or build. No new translations certified, no new URLs published. Next: actual context-aware segment extraction and verified memory resolution; benchmark Apache-2.0 OPUS-MT es-fr in free standard GitHub runner and verify other pairs individually. Compare FR candidate layouts and dynamic assets against baseline, especially home/tours, then promote only QA-passed groups. Existing four-locale preview now passes prior CI; do not bypass guard.
+

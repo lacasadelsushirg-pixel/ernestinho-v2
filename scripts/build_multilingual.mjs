@@ -14,10 +14,25 @@ import{renderBuziosMirror,mirrorRoutes}from'./build_buzios_mirror.mjs';
 import { regionalRoutes, renderRegionalRoute } from './build_regional_destinations.mjs';
 import{beachEditorial}from'../assets/js/translations/chunks/buzios-beaches-reviewed.js';
 const require=createRequire(import.meta.url);
-const {chromium}=require(process.env.EC_PLAYWRIGHT_PATH || 'playwright-core');
 const root=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..');
 // Abort before staging or copying files when approved editorial content is altered.
 verifyApprovedContent(root);
+// A recovery plan reads the verified live inventory, never builds or publishes.
+if(process.argv.includes('--recovery-plan')){
+ if(!process.env.EC_LIVE_ROOT)throw Error('--recovery-plan requires an explicit EC_LIVE_ROOT');
+ if(process.argv.some(a=>['--full','--update','--french-preview','--plan-only'].includes(a)||a.startsWith('--routes=')))throw Error('--recovery-plan cannot be combined with a build');
+ const inspect=process.argv.find(a=>a.startsWith('--recovery-inspect='))?.split('=')[1];
+ const size=process.argv.find(a=>a.startsWith('--recovery-batch-size='))?.split('=')[1]||'30';
+ const args=[path.join(root,'scripts/plan_locale_recovery.py'),'--root',path.resolve(process.env.EC_LIVE_ROOT),'--summary','--counts-only','--batch-size',size];
+ if(inspect)args.push('--inspect-batch',inspect);
+ const after=process.argv.find(a=>a.startsWith('--recovery-after='))?.slice('--recovery-after='.length);
+ const expected=process.argv.find(a=>a.startsWith('--recovery-expected-commit='))?.slice('--recovery-expected-commit='.length);
+ if(after)args.push('--after',after);
+ if(expected)args.push('--expected-commit',expected);
+ execFileSync('python3',args,{stdio:'inherit'});
+ process.exit(0);
+}
+const {chromium}=require(process.env.EC_PLAYWRIGHT_PATH || 'playwright-core');
 const out=path.resolve(process.env.EC_DIST_ROOT||path.join(root,'dist'));
 const origin='https://www.ernestinhocarioca.com.br';
 const configs=JSON.parse(fs.readFileSync(path.join(root,'vercel.json')));

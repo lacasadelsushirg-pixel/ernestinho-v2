@@ -113,3 +113,9 @@ const fourLocaleQA=spawnSync(process.execPath,['scripts/qa_four_locale_preview.m
 if(fourLocaleQA.stdout)console.log(fourLocaleQA.stdout);
 if(fourLocaleQA.stderr)console.error(fourLocaleQA.stderr);
 if(fourLocaleQA.error||fourLocaleQA.status!==0)throw Error('Four-locale isolated QA failed: '+(fourLocaleQA.error||fourLocaleQA.status));
+
+ // Independent read-only inventory planner unit tests; not a replacement for any gate.
+ const localeRecoveryQA=spawnSync('python3',['scripts/test_locale_recovery_plan.py'],{cwd:root,encoding:'utf8',timeout:30000});
+ if(localeRecoveryQA.stdout)console.log(localeRecoveryQA.stdout);
+ if(localeRecoveryQA.stderr)console.error(localeRecoveryQA.stderr);
+ if(localeRecoveryQA.error||localeRecoveryQA.status!==0)throw Error('Locale recovery plan unit tests failed: '+(localeRecoveryQA.error||localeRecoveryQA.status));
