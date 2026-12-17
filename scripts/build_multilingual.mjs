@@ -1,5 +1,6 @@
 // Build all locale HTML with the existing renderers, never maintain three sources.
 import { verifyApprovedContent } from './guard_approved_content.mjs';
+import { assertFrenchPreviewIsolation, buildFrenchPreviewPlan, emitFrenchPreview, LOCALES, localeRoute } from './french_preview.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
@@ -13,10 +14,25 @@ import{renderBuziosMirror,mirrorRoutes}from'./build_buzios_mirror.mjs';
 import { regionalRoutes, renderRegionalRoute } from './build_regional_destinations.mjs';
 import{beachEditorial}from'../assets/js/translations/chunks/buzios-beaches-reviewed.js';
 const require=createRequire(import.meta.url);
-const {chromium}=require(process.env.EC_PLAYWRIGHT_PATH || 'playwright-core');
 const root=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..');
 // Abort before staging or copying files when approved editorial content is altered.
 verifyApprovedContent(root);
+// A recovery plan reads the verified live inventory, never builds or publishes.
+if(process.argv.includes('--recovery-plan')){
+ if(!process.env.EC_LIVE_ROOT)throw Error('--recovery-plan requires an explicit EC_LIVE_ROOT');
+ if(process.argv.some(a=>['--full','--update','--french-preview','--plan-only'].includes(a)||a.startsWith('--routes=')))throw Error('--recovery-plan cannot be combined with a build');
+ const inspect=process.argv.find(a=>a.startsWith('--recovery-inspect='))?.split('=')[1];
+ const size=process.argv.find(a=>a.startsWith('--recovery-batch-size='))?.split('=')[1]||'30';
+ const args=[path.join(root,'scripts/plan_locale_recovery.py'),'--root',path.resolve(process.env.EC_LIVE_ROOT),'--summary','--counts-only','--batch-size',size];
+ if(inspect)args.push('--inspect-batch',inspect);
+ const after=process.argv.find(a=>a.startsWith('--recovery-after='))?.slice('--recovery-after='.length);
+ const expected=process.argv.find(a=>a.startsWith('--recovery-expected-commit='))?.slice('--recovery-expected-commit='.length);
+ if(after)args.push('--after',after);
+ if(expected)args.push('--expected-commit',expected);
+ execFileSync('python3',args,{stdio:'inherit'});
+ process.exit(0);
+}
+const {chromium}=require(process.env.EC_PLAYWRIGHT_PATH || 'playwright-core');
 const out=path.resolve(process.env.EC_DIST_ROOT||path.join(root,'dist'));
 const origin='https://www.ernestinhocarioca.com.br';
 const configs=JSON.parse(fs.readFileSync(path.join(root,'vercel.json')));
@@ -34,11 +50,13 @@ const indexable=f=>{const route=routeFor(f);if(regionalRouteSet.has(route))retur
 const indexableRoutes=new Set(files.filter(indexable).map(routeFor));
 const frenchHomeSource=path.join(root,'fr','index.html');
 const sourceFrenchHomeIndexable=fs.existsSync(frenchHomeSource)&&!/<meta\b[^>]*(?:http-equiv=["']refresh|name=["'](?:robots|googlebot)["'][^>]*content=["'][^"']*(?:noindex|none))/i.test(fs.readFileSync(frenchHomeSource,'utf8'));
-const prefix=(route,lang)=>lang==='ES'?route:'/'+lang.toLowerCase()+route;
+const prefix=localeRoute;
+const baseLocales=Object.keys(LOCALES).filter(locale=>locale!=='FR');
 const pilot=process.argv.find(a=>a.startsWith('--routes='))?.slice(9).split(',');
 const manualUpdating=process.argv.includes('--update');
 const explicitFull=process.argv.includes('--full');
 const planOnly=process.argv.includes('--plan-only');
+const frenchPreview=process.argv.includes('--french-preview');
 let runtimeAssetOnlyRelease=false;
 let runtimeLodgingCacheRelease=false;
 let runtimeLodgingBaseCommit=null;
@@ -49,6 +67,7 @@ const runtimeLodgingCacheVersion='20261206-ap805-26';
 if(manualUpdating&&!pilot)throw Error('--update requires --routes');
 const liveRoot=path.resolve(process.env.EC_LIVE_ROOT||path.join(root,'../../../public_html'));
 const liveManifestPath=path.join(liveRoot,'locale-manifest.json');
+if(frenchPreview)assertFrenchPreviewIsolation({root,out,liveRoot,explicitOutput:!!process.env.EC_DIST_ROOT,explicitFull,pilot,manualUpdating});
 let liveManifest=null;
 if(!manualUpdating&&!explicitFull){
  try{
@@ -180,13 +199,16 @@ const previous=manualUpdating?JSON.parse(fs.readFileSync(path.join(out,'locale-m
 // Automatic incremental releases inherit the live FR tree and its current
 // indexability exactly. A source-side FR candidate must never become public as
 // a side effect of an unrelated PT/EN build.
-const frenchHomeIndexable=!useLiveIncremental&&sourceFrenchHomeIndexable;
+const frenchHomeIndexable=!frenchPreview&&!useLiveIncremental&&sourceFrenchHomeIndexable;
 const selectedRoutes=pilot?new Set(pilot):useLiveIncremental?incrementalRoutes:null;
-const targets=files.filter(f=>!selectedRoutes||selectedRoutes.has(routeFor(f))).flatMap(f=>['ES','PT','EN'].map(language=>({file:f,route:routeFor(f),language})));
-console.log('Build mode: '+(useLiveIncremental?'incremental':'full')+'; rendering '+targets.length+' of '+(files.length*3)+' locale pages; source '+currentCommit);
+const targets=files.filter(f=>!selectedRoutes||selectedRoutes.has(routeFor(f))).flatMap(f=>baseLocales.map(language=>({file:f,route:routeFor(f),language})));
+const frenchPlan=frenchPreview?buildFrenchPreviewPlan({files,routeFor,root,selectedRoutes,indexableRoutes,origin}):null;
+if(frenchPlan)targets.push(...frenchPlan.targets);
+const renderedScope=useLiveIncremental?targets.length+' of '+previous.routes.filter(row=>!/^\/fr(?:\/|$)/i.test(row.route)).length+' locale pages':targets.length+' locale targets';
+console.log('Build mode: '+(frenchPreview?'isolated French preview':useLiveIncremental?'incremental':'full')+'; rendering '+renderedScope+'; source '+currentCommit);
 if(selectedRoutes)console.log('Selected source routes ('+selectedRoutes.size+'): '+[...selectedRoutes].sort().join(', '));
 if(planOnly){
- console.log(JSON.stringify({mode:useLiveIncremental?'incremental':'full',selectedRoutes:[...(selectedRoutes||[])].sort(),targets:targets.map(target=>prefix(target.route,target.language))}));
+ console.log(JSON.stringify({mode:frenchPreview?'french-preview':useLiveIncremental?'incremental':'full',selectedRoutes:[...(selectedRoutes||[])].sort(),targets:targets.map(target=>target.outputRoute||prefix(target.route,target.language)),...(frenchPlan?{frenchReview:frenchPlan.review.map(({resources,sourceResources,...row})=>row),rejectedFrenchCandidates:frenchPlan.rejected}: {})}));
  process.exit(0);
 }
 // A legacy page shipped two plain-text meta declarations inside <head> without
@@ -256,7 +278,7 @@ function copy(dir,dest){for(const e of fs.readdirSync(dir,{withFileTypes:true}))
  if(useLiveIncremental&&dir===root&&e.name==='fr')continue;
  if(ignore.has(e.name)||e.name.startsWith('.')||['package.json','package-lock.json','AGENTS.md','README.md','vercel.json','sitemap.xml'].includes(e.name))continue;
  const from=path.join(dir,e.name),to=path.join(dest,e.name);
- if(e.isDirectory()){fs.mkdirSync(to,{recursive:true});copy(from,to);}else if(!e.name.endsWith('.html')||isGoogleVerification(from)||path.relative(root,from).split(path.sep)[0]==='fr')fs.copyFileSync(from,to);
+ if(e.isDirectory()){fs.mkdirSync(to,{recursive:true});copy(from,to);}else if(!e.name.endsWith('.html')||isGoogleVerification(from)||(!frenchPreview&&path.relative(root,from).split(path.sep)[0]==='fr'))fs.copyFileSync(from,to);
 }}
 if(runtimeAssetOnlyRelease){
  if(!useLiveIncremental||targets.length!==0||runtimeLodgingBaseCommit!==runtimeLodgingExpectedBase)throw Error('SAFE ABORT: lodging photo asset-only mode lost its incremental zero-route preconditions.');
@@ -302,7 +324,7 @@ if(runtimeAssetOnlyRelease){
  }
  console.log('Verified AP805 cache refresh: 0 locale pages rendered; gallery module/data cache-busted; only 3 existing ES/PT/EN AP805 script URLs updated.');
 }else copy(root,out);
-for(const route of deletedSourceRoutes)for(const language of ['ES','PT','EN']){
+for(const route of deletedSourceRoutes)for(const language of baseLocales){
  const localized=prefix(route,language);
  const destination=path.join(out,localized.endsWith('/')?localized.slice(1)+'index.html':localized.slice(1));
  fs.rmSync(destination,{force:true});
@@ -336,8 +358,13 @@ async function worker(){
   });
  const page=await context.newPage();
  while(next<targets.length){
- const target=targets[next++],route=prefix(target.route,target.language);
+ const target=targets[next++],route=target.outputRoute||prefix(target.route,target.language);
   try{
+   if(target.language==='FR'){
+    if(!frenchPreview)throw Error('FR candidate is not authorized outside isolated preview');
+    manifest.push(emitFrenchPreview({root,out,source:target.route,candidate:target.frenchCandidate,origin,candidateRoute:route,sourceFile:target.file}));
+    continue;
+   }
    if (regionalRouteSet.has(target.route)) {
     const destination = path.join(out, route.slice(1), 'index.html');
     fs.mkdirSync(path.dirname(destination), { recursive: true });
@@ -532,9 +559,14 @@ if(useLiveIncremental&&manifest.some(row=>row.route==='/fr/')){
 }
 
 manifest.sort((a,b)=>a.route.localeCompare(b.route));
-const isPilot=previous?previous.pilot:!!pilot;
+const isPilot=frenchPreview||(previous?previous.pilot:!!pilot);
 const outputManifest=path.join(out,'locale-manifest.json');
 fs.writeFileSync(outputManifest,JSON.stringify({sourceDocuments:files.length,indexablePerLanguage:indexableRoutes.size,generated:manifest.length,pilot:isPilot,sourceCommit:currentCommit,routes:manifest},null,2));
+if(frenchPlan){
+ const emitted=new Map(manifest.filter(row=>row.language==='FR'&&row.preview).map(row=>[row.source,row]));
+ const review=frenchPlan.review.map(row=>{const result=emitted.get(row.contentId);return {...row,qaStatus:result?'preview-emitted-not-reviewed':row.qaStatus};});
+ fs.writeFileSync(path.join(out,'french-review-inventory.json'),JSON.stringify({sourceCommit:currentCommit,preview:true,review,rejected:frenchPlan.rejected},null,2));
+}
 if(!isPilot&&!runtimeAssetOnlyRelease)execFileSync('python3',[path.join(root,'scripts/build_sitemap.py'),'--root',out,'--manifest',outputManifest],{stdio:'inherit'});
 if(runtimeAssetOnlyRelease)console.log('Preserved live sitemap unchanged; no locale routes were added or rendered.');
 console.log(runtimeAssetOnlyRelease?`Complete: asset-only release; ${targets.length} HTML rendered; ${manifest.length} manifest routes preserved.`:`Complete: ${manifest.length} generated HTML; ${indexableRoutes.size} indexable URLs per language.`);
