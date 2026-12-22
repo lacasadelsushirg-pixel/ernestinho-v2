@@ -58,7 +58,7 @@ def render(slug,price=None,remove_deposit=False):
  if price is not None:
   (e,)=doc.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," price ")]');e.text='R$ '+str(price)
  if remove_deposit:
-  (e,)=doc.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," fine ")]')
+  (e,)=doc.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," fine ") and contains(text(),"L’acompte habituel")]')
   e.text=e.text.replace('L’acompte habituel de 50 % est soumis à confirmation ; un supplément de 5 % peut s’appliquer au paiement par carte.','Un supplément de 5 % peut s’appliquer au paiement par carte.')
  # Assertions: styling, images, all fields/IDs, recipient remain untouched.
  before=html.fromstring(raw.decode())
