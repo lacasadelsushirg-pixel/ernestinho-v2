@@ -1,0 +1,17 @@
+{
+  "maletas-rio": {
+    "preview_sha256": "2d9eef885ffa63489153a2efb14431c5c1ed63c147367876c8e024330ae8011f",
+    "candidate_sha256": "300549b877e8dc5e6dc17163d6d2bd7b9196e17d0f61755a8d561141aa1f7f67",
+    "canonical": "https://www.ernestinhocarioca.com.br/fr/consejos/maletas-rio/"
+  },
+  "rodizio": {
+    "preview_sha256": "a21a7737997f5ff907188e7d54836e04081a975809a9aa5cdbd8c92743a1ff58",
+    "candidate_sha256": "68abe17b4107b0aeaf0e706936be6e311f2c9d3304995e5dd6d00d06a23d65fd",
+    "canonical": "https://www.ernestinhocarioca.com.br/fr/consejos/rodizio/"
+  },
+  "souvenirs": {
+    "preview_sha256": "8e5c7516e6bd495c005d352079fa49a23e62002aac6148747f7e0ded09916032",
+    "candidate_sha256": "53af6aeb4a846b39b54823dabca900987b0b920b6c5a68d3fbcc25cade111349",
+    "canonical": "https://www.ernestinhocarioca.com.br/fr/consejos/souvenirs/"
+  }
+}
