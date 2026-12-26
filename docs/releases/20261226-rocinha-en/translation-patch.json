@@ -1,0 +1,31 @@
+{
+  "target": "/en/experiencias/rocinha/index.html",
+  "status": "candidate; not applied or published",
+  "source": "https://www.ernestinhocarioca.com.br/en/experiencias/rocinha/",
+  "instructions": "Apply only to matching visible text and accessibility attributes in current production HTML; review form options and generated WhatsApp text separately. Preserve URLs, scripts, prices, and protected files. Back up before publishing.",
+  "replacements": {
+    "Rocinha: cultura y miradores": "Rocinha: Culture and Viewpoints",
+    "Quiero reservar esta experiencia": "Book this experience",
+    "LA COMUNIDAD": "THE COMMUNITY",
+    "Un Río distinto, lleno de vida": "A Different Side of Rio, Full of Life",
+    "Momentos reales del recorrido por Rocinha": "Real moments from the Rocinha tour",
+    "La aventura empieza subiendo": "The Adventure Begins Uphill",
+    "MIRADORES": "VIEWPOINTS",
+    "La ciudad se abre frente a ti": "The City Unfolds Before You",
+    "CALLES Y BECOS": "STREETS AND ALLEYS",
+    "El valor de escuchar las historias": "The Importance of Listening to Local Stories",
+    "Consultar fecha y disponibilidad": "Check dates and availability",
+    "EXTRA OPCIONAL · VIDEO VIRAL": "OPTIONAL ADD-ON · VIRAL VIDEO",
+    "Tu video de Rocinha desde el cielo": "Your Aerial Video of Rocinha",
+    "El video con dron no está incluido en los R$170 del tour.": "The drone video is not included in the R$170 tour price.",
+    "Consultar tour + dron": "Enquire about the tour and drone video",
+    "RESERVA CON ERNESTINHO": "BOOK WITH ERNESTINHO",
+    "¿Listo para descubrir Rocinha?": "Ready to Discover Rocinha?",
+    "Número de personas": "Number of guests",
+    "Turno preferido": "Preferred time of day",
+    "¿Quieres video viral con dron?": "Would you like a viral-style drone video?",
+    "Observaciones y necesidades especiales": "Comments and special requirements",
+    "Solicitar reserva por WhatsApp": "Request a booking via WhatsApp",
+    "Reservar Rocinha": "Book Rocinha"
+  }
+}
